@@ -102,7 +102,8 @@ const GOUACHE_EMOJI_MAP = {
   "🖼️": "culture.webp",
   "🎨": "culture.webp",
   "🏛️": "culture.webp",
-  "🎧": "culture.webp",
+  "🎧": "tech.webp",
+  "🔋": "tech.webp",
   "🏙️": "culture.webp",
   "🚀": "scifi.webp",
   "🛸": "scifi.webp",
@@ -144,10 +145,10 @@ const GOUACHE_EMOJI_MAP = {
   "⏳": "mystery.webp",
   "🎌": "sushi.webp",
   "🧊": "chores.webp",
-  "🎃": "ramen.webp",
+  "🎃": "soup.webp",
   "🚴": "mountains.webp",
-  "🎱": "boardgames.webp",
-  "⛳": "boardgames.webp",
+  "🎱": "bowling.webp",
+  "⛳": "bowling.webp",
   "🏃‍♂️": "homecare.webp",
   "🪂": "mountains.webp"
 };

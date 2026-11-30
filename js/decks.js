@@ -8615,7 +8615,7 @@ const DECKS = {
             },
             {
                 "id": 6,
-                "emoji": "🎁",
+                "emoji": "🔋",
                 "bg": "from-slate-700 to-zinc-900",
                 "tag": { "de": "Alltagsretter", "en": "Smart Gadget", "es": "Gadget útil", "fr": "Gadget malin", "it": "Gadget utile" },
                 "title": {
