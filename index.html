@@ -524,6 +524,7 @@
             </div>
             <div class="flex flex-wrap gap-2">
                 <button onclick="setPlayerCount(1); startGame('groupgifts')" class="px-3 py-2 rounded-xl surface-raised text-[12px] font-semibold text-primary-role hover:border-[#E05A3A]/50 border border-transparent transition" id="t-seasonal-wichteln">🎅 Wichteln</button>
+                <button onclick="startGame('stocking')" class="px-3 py-2 rounded-xl surface-raised text-[12px] font-semibold text-primary-role hover:border-[#E05A3A]/50 border border-transparent transition" id="t-seasonal-stocking">🥾 Nikolaus-Stiefel</button>
                 <button onclick="startGame('groupgifts')" class="px-3 py-2 rounded-xl surface-raised text-[12px] font-semibold text-primary-role hover:border-[#E05A3A]/50 border border-transparent transition" id="t-seasonal-groupgifts">🎀 Gruppengeschenk</button>
                 <button onclick="startGame('christmasdinner')" class="px-3 py-2 rounded-xl surface-raised text-[12px] font-semibold text-primary-role hover:border-[#E05A3A]/50 border border-transparent transition" id="t-seasonal-xmasdinner">🍽️ Weihnachtsessen</button>
                 <button onclick="startGame('wintermovies')" class="px-3 py-2 rounded-xl surface-raised text-[12px] font-semibold text-primary-role hover:border-[#E05A3A]/50 border border-transparent transition" id="t-seasonal-xmasmovies">❄️ Weihnachtsfilme</button>
@@ -1579,13 +1580,13 @@
         </div>
     </aside>
 
-    <!-- Bundled & Minified App Scripts v70 -->
-    <script src="js/bundle.min.js?v=70" defer></script>
+    <!-- Bundled & Minified App Scripts v71 -->
+    <script src="js/bundle.min.js?v=71" defer></script>
     <script>
         if ('serviceWorker' in navigator) {
             const hadController = !!navigator.serviceWorker.controller;
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=70')
+                navigator.serviceWorker.register('./sw.js?v=71')
                     .then(reg => {
                         reg.update();
                     })

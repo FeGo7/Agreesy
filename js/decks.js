@@ -8423,6 +8423,253 @@ const DECKS = {
                 "actionUrl": "https://www.amazon.de/s?k=Servierbrett+Holz+Tapas+Schalen+Set&tag=f05b1-21"
             }
         ]
+    },
+    "stocking": {
+        "id": "stocking",
+        "category": "trips",
+        "mode": "match",
+        "icon": "🎁",
+        "gradient": "from-rose-600 to-amber-700",
+        "title": {
+            "de": "Nikolaus-Stiefel & Kleinigkeiten",
+            "en": "Stocking Stuffers & Small Gifts",
+            "es": "Regalos para el Calcetín",
+            "fr": "Petits Cadeaux (Chaussette de Noël)",
+            "it": "Regalini per la Calza"
+        },
+        "sub": {
+            "de": "8 Ideen, die perfekt in Stiefel & Socke passen",
+            "en": "8 clever small gifts that fit right in a stocking",
+            "es": "8 detalles ideales que caben en el calcetín o bota",
+            "fr": "8 petites attentions parfaites à glisser dans la chaussette",
+            "it": "8 idee perfette da mettere nella calza o stivale"
+        },
+        "cards": [
+            {
+                "id": 0,
+                "emoji": "🍫",
+                "bg": "from-amber-700 to-rose-800",
+                "tag": { "de": "Süßer Klassiker", "en": "Sweet Classic", "es": "Clásico dulce", "fr": "Classique gourmand", "it": "Classico dolce" },
+                "title": {
+                    "de": "Edle Pralinen & Schoko-Trüffel",
+                    "en": "Artisanal Chocolates & Truffles",
+                    "es": "Bombones y trufas artesanas",
+                    "fr": "Pralines fines et truffes au chocolat",
+                    "it": "Praline e tartufi artigianali"
+                },
+                "desc": {
+                    "de": "Salzkaramell, Pistazie oder dunkle Trüffel – immer sofort vergriffen.",
+                    "en": "Salted caramel, pistachio or dark truffles – always gone first.",
+                    "es": "Caramelo salado, pistacho o trufas negras: nunca fallan.",
+                    "fr": "Caramel beurre salé, pistache ou truffes noires.",
+                    "it": "Caramello salato, pistacchio o tartufi fondenti."
+                },
+                "actionLabel": {
+                    "de": "Edle Pralinen-Boxen ansehen",
+                    "en": "Browse Artisanal Chocolates",
+                    "es": "Ver cajas de bombones",
+                    "fr": "Voir coffrets chocolats",
+                    "it": "Vedi scatole di cioccolatini"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=edle+pralinen+geschenkbox&tag=f05b1-21"
+            },
+            {
+                "id": 1,
+                "emoji": "🎁",
+                "bg": "from-rose-600 to-red-800",
+                "tag": { "de": "Gemütlich", "en": "Cozy Essential", "es": "Acogedor", "fr": "Cocooning", "it": "Comodo & Caldo" },
+                "title": {
+                    "de": "Kuschelsocken & Wärmepads",
+                    "en": "Cozy Merino Socks & Hand Warmers",
+                    "es": "Calcetines térmicos y calentadores",
+                    "fr": "Chaussettes douillettes & chaufferettes",
+                    "it": "Calzini morbidi & scaldamani"
+                },
+                "desc": {
+                    "de": "Warme Füße für Couchabende oder Winterspaziergänge.",
+                    "en": "Warm feet for cozy nights in or crisp winter walks.",
+                    "es": "Pies calentitos para noches de peli o paseos de invierno.",
+                    "fr": "Des pieds bien au chaud pour les soirées d'hiver.",
+                    "it": "Piedi caldi per serate sul divano o passeggiate invernali."
+                },
+                "actionLabel": {
+                    "de": "Kuschelsocken & Thermo-Sets ansehen",
+                    "en": "Browse Cozy Winter Socks",
+                    "es": "Ver calcetines de invierno",
+                    "fr": "Voir chaussettes d'hiver",
+                    "it": "Vedi calze invernali"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=kuschelsocken+merino+geschenk&tag=f05b1-21"
+            },
+            {
+                "id": 2,
+                "emoji": "🎲",
+                "bg": "from-indigo-600 to-blue-800",
+                "tag": { "de": "Spielspaß", "en": "Pocket Fun", "es": "Para jugar", "fr": "Jeu de poche", "it": "Gioco tascabile" },
+                "title": {
+                    "de": "Mini-Kartenspiel für die Tasche",
+                    "en": "Pocket Card Game (Travel Edition)",
+                    "es": "Juego de cartas de bolsillo",
+                    "fr": "Mini jeu de cartes de voyage",
+                    "it": "Mini gioco di carte tascabile"
+                },
+                "desc": {
+                    "de": "Klein genug für jeden Stiefel – perfekt für Restaurant, Zug & Couch.",
+                    "en": "Small enough for any stocking – great for cafés, travel & couch.",
+                    "es": "Cabe en cualquier bota y salva cualquier viaje o sobremesa.",
+                    "fr": "Assez petit pour la chaussette, parfait au café ou en train.",
+                    "it": "Piccolo per la calza, perfetto in viaggio o al bar."
+                },
+                "actionLabel": {
+                    "de": "Beliebte Mini-Kartenspiele ansehen",
+                    "en": "Browse Pocket Card Games",
+                    "es": "Ver juegos de cartas",
+                    "fr": "Voir jeux de cartes",
+                    "it": "Vedi giochi di carte"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=kompaktes+kartenspiel+2+spieler&tag=f05b1-21"
+            },
+            {
+                "id": 3,
+                "emoji": "☕",
+                "bg": "from-amber-600 to-stone-800",
+                "tag": { "de": "Genuss", "en": "Morning Treat", "es": "Desayuno top", "fr": "Pause café", "it": "Pausa gourmet" },
+                "title": {
+                    "de": "Spezialitäten-Kaffee oder Wintertee",
+                    "en": "Specialty Coffee Beans or Winter Tea",
+                    "es": "Café de especialidad o té de invierno",
+                    "fr": "Café de spécialité ou thé d'hiver",
+                    "it": "Caffè specialty o tè invernale"
+                },
+                "desc": {
+                    "de": "250g frisch geröstete Bohnen oder gewürzter Chai für kalte Morgen.",
+                    "en": "A fresh roast bag or spiced chai blend for chilly mornings.",
+                    "es": "Un paquete de café recién tostado o té especiado.",
+                    "fr": "Un café fraîchement torréfié ou un thé épicé.",
+                    "it": "Una confezione di caffè tostato o tè speziato."
+                },
+                "actionLabel": {
+                    "de": "Kaffee- & Tee-Probiersets ansehen",
+                    "en": "Browse Specialty Coffee & Tea",
+                    "es": "Ver café y té gourmet",
+                    "fr": "Voir cafés et thés",
+                    "it": "Vedi caffè e tè"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=spezialitaetenkaffee+probierset+geschenk&tag=f05b1-21"
+            },
+            {
+                "id": 4,
+                "emoji": "🕯️",
+                "bg": "from-teal-600 to-emerald-800",
+                "tag": { "de": "Wellness", "en": "Self-Care", "es": "Bienestar", "fr": "Bien-être", "it": "Relax" },
+                "title": {
+                    "de": "Duftkerze, Badebombe oder Lipbalm",
+                    "en": "Scented Candle, Bath Bomb or Lip Balm",
+                    "es": "Vela aromática, bomba de baño o bálsamo",
+                    "fr": "Bougie parfumée, bombe de bain ou baume",
+                    "it": "Candela profumata, bomba da bagno o balsamo"
+                },
+                "desc": {
+                    "de": "Kleine Spa-Pause für den Winterabend.",
+                    "en": "A mini spa reset for dark winter evenings.",
+                    "es": "Un pequeño respiro spa para las tardes de invierno.",
+                    "fr": "Une mini pause spa pour les soirées d'hiver.",
+                    "it": "Una mini pausa spa per le sere d'inverno."
+                },
+                "actionLabel": {
+                    "de": "Mini-Wellness & Duftkerzen ansehen",
+                    "en": "Browse Candles & Bath Bombs",
+                    "es": "Ver velas y spa",
+                    "fr": "Voir bougies et bains",
+                    "it": "Vedi candele e relax"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=duftkerze+badebombe+geschenkset&tag=f05b1-21"
+            },
+            {
+                "id": 5,
+                "emoji": "🍸",
+                "bg": "from-orange-600 to-rose-700",
+                "tag": { "de": "Feierabend", "en": "Mini Tasting", "es": "Brindis", "fr": "Apéro", "it": "Aperitivo" },
+                "title": {
+                    "de": "Mini-Gin, Likör oder Gewürz-Set",
+                    "en": "Mini Craft Gin, Syrup or Spice Tin",
+                    "es": "Mini ginebra, licor o especias gourmet",
+                    "fr": "Mini gin artisanal, sirop ou épices",
+                    "it": "Mini gin artigianale o spezie gourmet"
+                },
+                "desc": {
+                    "de": "Kleine Probierflasche oder edles Cocktail-/Grillgewürz im Glas.",
+                    "en": "A tasting bottle or artisanal spice/syrup tin for weekend drinks.",
+                    "es": "Botella mini de cata o tarro de especias premium.",
+                    "fr": "Mignonnette de dégustation ou joli pot d'épices.",
+                    "it": "Bottiglietta da degustazione o spezie gourmet."
+                },
+                "actionLabel": {
+                    "de": "Mini-Tasting & Feinkost ansehen",
+                    "en": "Browse Mini Tasting Sets",
+                    "es": "Ver sets mini gourmet",
+                    "fr": "Voir coffrets dégustation",
+                    "it": "Vedi set degustazione"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=gin+miniatur+probierset+geschenk&tag=f05b1-21"
+            },
+            {
+                "id": 6,
+                "emoji": "💡",
+                "bg": "from-slate-700 to-zinc-900",
+                "tag": { "de": "Alltagsretter", "en": "Smart Gadget", "es": "Gadget útil", "fr": "Gadget malin", "it": "Gadget utile" },
+                "title": {
+                    "de": "Mini-Powerbank oder Kabel-Organizer",
+                    "en": "Pocket Powerbank or Tech Cable Pouch",
+                    "es": "Batería mini u organizador de cables",
+                    "fr": "Mini batterie externe ou pochette câbles",
+                    "it": "Mini powerbank o organizer cavi"
+                },
+                "desc": {
+                    "de": "Praktisches Klein-Gadget, das man tatsächlich jeden Tag nutzt.",
+                    "en": "Practical everyday tech upgrade that fits cleanly inside a sock.",
+                    "es": "Un detalle práctico que de verdad se usa todos los días.",
+                    "fr": "Un accessoire malin vraiment utile au quotidien.",
+                    "it": "Un accessorio pratico che si usa davvero ogni giorno."
+                },
+                "actionLabel": {
+                    "de": "Mini-Gadgets & Powerbanks ansehen",
+                    "en": "Browse Mini Tech Gadgets",
+                    "es": "Ver mini gadgets",
+                    "fr": "Voir mini gadgets tech",
+                    "it": "Vedi mini gadget tech"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=mini+powerbank+schluesselanhaenger&tag=f05b1-21"
+            },
+            {
+                "id": 7,
+                "emoji": "🎟️",
+                "bg": "from-fuchsia-700 to-purple-900",
+                "tag": { "de": "Überraschung", "en": "Mini Experience", "es": "Sorpresa", "fr": "Surprise", "it": "Sorpresa" },
+                "title": {
+                    "de": "Rubbellos & Kaffee-/Kino-Gutschein",
+                    "en": "Scratch Card & Coffee / Cinema Voucher",
+                    "es": "Rasca y vale para café o cine",
+                    "fr": "Ticket à gratter & bon café ou ciné",
+                    "it": "Gratta e vinci & buono caffè o cinema"
+                },
+                "desc": {
+                    "de": "Kleines Röllchen mit Vorfreude auf die nächste gemeinsame Pause.",
+                    "en": "Rolled up with anticipation for your next coffee or movie date.",
+                    "es": "Un detalle enrollado para vuestra próxima escapada al cine o café.",
+                    "fr": "Un petit rouleau plein de promesses pour votre prochaine sortie.",
+                    "it": "Un piccolo rotolo per la prossima pausa caffè o cinema insieme."
+                },
+                "actionLabel": {
+                    "de": "Kino- & Erlebnisgutscheine ansehen",
+                    "en": "Browse Voucher & Gift Cards",
+                    "es": "Ver tarjetas regalo",
+                    "fr": "Voir cartes cadeaux",
+                    "it": "Vedi buoni regalo"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=kinogutschein+geschenkkarte&tag=f05b1-21"
+            }
+        ]
     }
 };
 

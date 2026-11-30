@@ -855,6 +855,7 @@ function setLang(lang) {
     setText('t-section-custom-link', t.sectionCustomLink);
     setText('t-seasonal-title', t.seasonalTitle);
     setText('t-seasonal-wichteln', t.seasonalWichteln);
+    setText('t-seasonal-stocking', t.seasonalStocking);
     setText('t-seasonal-groupgifts', t.seasonalGroupgifts);
     setText('t-seasonal-xmasdinner', t.seasonalXmasdinner);
     setText('t-seasonal-xmasmovies', t.seasonalXmasmovies);
