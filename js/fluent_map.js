@@ -131,7 +131,19 @@ const GOUACHE_EMOJI_MAP = {
   "📞": "homecare.webp",
   "🐕": "homecare.webp",
   "🔌": "homecare.webp",
-  "💡": "homecare.webp"
+  "💡": "homecare.webp",
+  "🛍️": "homecare.webp",
+  "🍀": "homecare.webp",
+  "🌇": "city.webp",
+  "🌍": "city.webp",
+  "🏢": "city.webp",
+  "🏦": "city.webp",
+  "🧳": "vacation.webp",
+  "🎄": "gifts.webp",
+  "🔪": "dining.webp",
+  "⏳": "mystery.webp",
+  "🎌": "sushi.webp",
+  "🧊": "cocktails.webp"
 };
 
 function getCardImageSrc(card) {
