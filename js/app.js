@@ -705,9 +705,7 @@ function checkDirectDeckParam() {
     if (targetDeck && DECKS[targetDeck]) {
         localStorage.setItem('agreesy_profile_initialized', 'true');
         closeProfileModal();
-        setTimeout(() => {
-            startGame(targetDeck);
-        }, 80);
+        startGame(targetDeck);
     }
 }
 
