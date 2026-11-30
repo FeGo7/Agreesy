@@ -862,6 +862,18 @@ function setLang(lang) {
     setText('t-seasonal-nye', t.seasonalNye);
     setText('t-roulette-open-btn', t.rouletteOpenBtn);
     setText('t-roulette-title', t.rouletteTitle);
+    setText('t-deck-intro-how-title', t.deckIntroHowTitle);
+    setText('t-deck-intro-step1', t.deckIntroStep1);
+    setText('t-deck-intro-step2', t.deckIntroStep2);
+    setText('t-deck-intro-step3', t.deckIntroStep3);
+    setText('t-deck-intro-mode-label', t.deckIntroModeLabel);
+    setText('t-intro-mode-solo', t.deckIntroModeSolo);
+    setText('t-intro-mode-duo', t.deckIntroModeDuo);
+    setText('t-intro-mode-group', t.deckIntroModeGroup);
+    setText('t-intro-group-size-label', t.deckIntroGroupSize);
+    setText('t-deck-intro-dont-show', t.deckIntroDontShow);
+    setText('t-deck-intro-back-btn', t.deckIntroBackBtn);
+    setText('t-deck-intro-start-btn', t.deckIntroStartBtn);
     setText('t-custom-templates-label', t.customTemplatesLabel || 'Schnellstart-Vorlagen');
     setText('t-desktop-qr-title', t.desktopQrTitle || 'Auf dem Handy öffnen');
     setText('t-desktop-qr-sub', t.desktopQrSub || 'Scannen zum Swipen oder Teilen');
@@ -1424,7 +1436,130 @@ function trackVirtualPath(virtualPath) {
     } catch (e) {}
 }
 
-function startGame(deckId) {
+let pendingIntroDeckId = null;
+
+function isDeckIntroDismissed() {
+    try {
+        return localStorage.getItem('agreesy_skip_deck_intro') === 'true';
+    } catch (e) {
+        return false;
+    }
+}
+
+function setDeckIntroPlayerCount(count) {
+    setPlayerCount(count);
+    updateDeckIntroModeUI();
+}
+
+function setDeckIntroGroupMode() {
+    if (targetPlayerCount < 3) {
+        setPlayerCount(3);
+    }
+    updateDeckIntroModeUI();
+}
+
+function updateDeckIntroModeUI() {
+    const btn1 = document.getElementById('intro-mode-btn-1');
+    const btn2 = document.getElementById('intro-mode-btn-2');
+    const btnGroup = document.getElementById('intro-mode-btn-group');
+    const picker = document.getElementById('intro-group-size-picker');
+    const badge = document.getElementById('intro-group-count-badge');
+
+    const activeCls = "h-9 rounded-full text-[12px] font-bold flex items-center justify-center gap-1 transition-all btn-primary shadow-sm";
+    const inactiveCls = "h-9 rounded-full text-[12px] font-bold flex items-center justify-center gap-1 transition-all text-secondary-role hover:text-primary-role";
+
+    if (btn1) btn1.className = (targetPlayerCount === 1) ? activeCls : inactiveCls;
+    if (btn2) btn2.className = (targetPlayerCount === 2) ? activeCls : inactiveCls;
+    if (btnGroup) btnGroup.className = (targetPlayerCount >= 3) ? activeCls : inactiveCls;
+
+    if (badge) {
+        if (targetPlayerCount >= 3) {
+            badge.innerText = `(${targetPlayerCount})`;
+            badge.classList.remove('hidden');
+        } else {
+            badge.classList.add('hidden');
+        }
+    }
+    if (picker) {
+        picker.classList.toggle('hidden', targetPlayerCount < 3);
+    }
+    document.querySelectorAll('[data-intro-group-n]').forEach((el) => {
+        const n = parseInt(el.getAttribute('data-intro-group-n'), 10);
+        el.className = (n === targetPlayerCount)
+            ? "w-7 h-7 rounded-full text-[12px] font-bold transition-all btn-primary shadow-sm"
+            : "w-7 h-7 rounded-full text-[12px] font-bold transition-all surface text-secondary-role hover:text-primary-role";
+    });
+}
+
+function openDeckIntroModal(deckId) {
+    const deck = DECKS[deckId];
+    if (!deck) return;
+    pendingIntroDeckId = deckId;
+    const t = I18N[currentLang] || I18N.de;
+
+    const titleEl = document.getElementById('deck-intro-title');
+    if (titleEl) {
+        titleEl.innerText = (deck.title && (deck.title[currentLang] || deck.title.de)) || deckId;
+    }
+    const badgeEl = document.getElementById('deck-intro-count-badge');
+    if (badgeEl) {
+        const count = Array.isArray(deck.cards) ? deck.cards.length : 0;
+        badgeEl.innerText = `${count} ${t.deckIntroIdeasWord || 'Ideen'}`;
+    }
+
+    const imgEl = document.getElementById('deck-intro-img');
+    const emojiEl = document.getElementById('deck-intro-emoji');
+    const firstCard = Array.isArray(deck.cards) && deck.cards[0] ? deck.cards[0] : null;
+    const emojiKey = (firstCard && firstCard.emoji) || deck.emoji || '✨';
+    const gouacheAsset = (typeof GOUACHE_EMOJI_MAP !== 'undefined' && GOUACHE_EMOJI_MAP[emojiKey]) ? GOUACHE_EMOJI_MAP[emojiKey] : null;
+    if (imgEl && emojiEl) {
+        if (gouacheAsset) {
+            imgEl.src = `options_gallery/gouache/${gouacheAsset}`;
+            imgEl.classList.remove('hidden');
+            emojiEl.classList.add('hidden');
+        } else {
+            imgEl.classList.add('hidden');
+            emojiEl.innerText = deck.emoji || emojiKey;
+            emojiEl.classList.remove('hidden');
+        }
+    }
+
+    const chk = document.getElementById('deck-intro-skip-checkbox');
+    if (chk) chk.checked = false;
+
+    updateDeckIntroModeUI();
+
+    const modal = document.getElementById('deck-intro-modal');
+    if (modal) modal.classList.remove('hidden');
+}
+
+function closeDeckIntroModal() {
+    pendingIntroDeckId = null;
+    const modal = document.getElementById('deck-intro-modal');
+    if (modal) modal.classList.add('hidden');
+}
+
+function confirmDeckIntro() {
+    const chk = document.getElementById('deck-intro-skip-checkbox');
+    if (chk && chk.checked) {
+        try {
+            localStorage.setItem('agreesy_skip_deck_intro', 'true');
+        } catch (e) {}
+    }
+    const deckId = pendingIntroDeckId;
+    closeDeckIntroModal();
+    if (deckId) {
+        startGame(deckId, { skipIntro: true });
+    }
+}
+
+function startGame(deckId, opts) {
+    if (partnerLikes === null && deckId !== 'custom' && !(opts && opts.skipIntro) && !isDeckIntroDismissed()) {
+        if (DECKS[deckId]) {
+            openDeckIntroModal(deckId);
+            return;
+        }
+    }
     if (partnerLikes !== null && deckId !== currentDeckId) {
         partnerLikes = null;
         partnerRoundCardIds = null;
