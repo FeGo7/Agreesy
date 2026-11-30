@@ -1908,11 +1908,17 @@ function finishSwipingRound() {
         if (soloLikedCards.length === 0) {
             soloLikedCards = [activeRoundCards[0] || deck.cards[0]];
         }
+        const superCard = (mySuperLikeId !== null)
+            ? soloLikedCards.find(c => c.id === mySuperLikeId)
+            : null;
+        if (superCard) {
+            soloLikedCards = [superCard, ...soloLikedCards.filter(c => c.id !== superCard.id)];
+        }
         soloCurrentWinnerIdx = 0;
-        lastMatchMeta = { mode: 'solo', totalLiked: soloLikedCards.length };
+        lastMatchMeta = { mode: 'solo', totalLiked: soloLikedCards.length, isSuperMatch: !!superCard };
 
-        // Wenn nur 1 Karte geliked wurde -> Direkt Gewinner!
-        if (soloLikedCards.length === 1) {
+        // Wenn per Super-Like markiert ODER nur 1 Karte geliked wurde -> Direkt Gewinner!
+        if (superCard || soloLikedCards.length === 1) {
             triggerMatchScreen(soloLikedCards[0]);
             return;
         }
