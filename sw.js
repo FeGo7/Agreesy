@@ -1,5 +1,5 @@
 ﻿// Agreesy Service Worker (Network-First for 100% instant UI updates, Cache for offline)
-const CACHE_NAME = 'agreesy-v67';
+const CACHE_NAME = 'agreesy-v68';
 const ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,7 @@ const ASSETS = [
   './icon.svg',
   './icon-64.webp',
   './icon-192.png',
-  './js/bundle.min.js?v=67',
+  './js/bundle.min.js?v=68',
   './options_gallery/gouache/pasta.webp',
   './options_gallery/gouache/pizza.webp',
   './options_gallery/gouache/sushi.webp',
@@ -26,7 +26,13 @@ const ASSETS = [
   './options_gallery/gouache/eggs.webp',
   './options_gallery/gouache/potatoes.webp',
   './options_gallery/gouache/spa.webp',
-  './options_gallery/gouache/couch.webp'
+  './options_gallery/gouache/couch.webp',
+  './options_gallery/gouache/dumplings.webp',
+  './options_gallery/gouache/mountains.webp',
+  './options_gallery/gouache/roadtrip.webp',
+  './options_gallery/gouache/icecream.webp',
+  './options_gallery/gouache/beer.webp',
+  './options_gallery/gouache/mystery.webp'
 ];
 
 self.addEventListener('install', (event) => {
