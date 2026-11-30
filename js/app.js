@@ -2382,7 +2382,7 @@ function updateWinnerAffiliateLinks(card) {
                 secondaryText.innerText = formatWithDomainTag(t.winnerActivities || 'Erlebnisse & Touren vor Ort', store.gygDomain);
                 secondaryBtn.classList.remove('hidden');
             }
-        } else if (card.targetType === 'gyg') {
+        } else if (card.targetType === 'gyg' || (currentDeckId === 'gifts' && [0, 1, 6, 9].includes(card.id)) || (currentDeckId === 'groupgifts' && card.id === 3) || (currentDeckId === 'nye' && card.id === 6)) {
             actionBtn.href = `https://${store.gygHost}/s/?q=${query}`;
             actionText.innerText = formatWithDomainTag(
                 shortTitle ? `${shortTitle} – ${t.winnerActivities || 'Tickets & Erlebnisse'}` : (t.winnerActivities || 'Tickets & Erlebnisse ansehen'),
@@ -2393,16 +2393,20 @@ function updateWinnerAffiliateLinks(card) {
                 secondaryText.innerText = formatWithDomainTag(t.winnerActivitySecondary || 'Passende Geschenk-Boxen', store.amazonDomain);
                 secondaryBtn.classList.remove('hidden');
             }
-        } else if (card.targetType === 'amazon' || currentDeckId === 'gaming' || currentDeckId === 'boardgames' || currentDeckId === 'christmasdinner' || (currentDeckId === 'gifts' && [3, 4, 5, 7, 8].includes(card.id)) || (currentDeckId === 'groupgifts' && [0, 1, 2, 4, 5, 6].includes(card.id)) || (currentDeckId === 'nye' && [0, 1, 2, 3, 7].includes(card.id))) {
+        } else if (card.targetType === 'amazon' || currentDeckId === 'stocking' || currentDeckId === 'gaming' || currentDeckId === 'boardgames' || currentDeckId === 'christmasdinner' || (currentDeckId === 'gifts' && [3, 4, 5, 7, 8].includes(card.id)) || (currentDeckId === 'groupgifts' && [0, 1, 2, 4, 5, 6].includes(card.id)) || (currentDeckId === 'nye' && [0, 1, 2, 3, 7].includes(card.id))) {
             actionBtn.href = `https://${store.amazonHost}/s?k=${query}&tag=${store.tag}`;
             actionText.innerText = formatWithDomainTag(
                 shortTitle ? `${shortTitle} – ${t.winnerOpenAction || 'Jetzt ansehen'}` : (t.winnerOpenAction || 'Jetzt ansehen'),
                 store.amazonDomain
             );
             if (secondaryBtn && secondaryText) {
-                secondaryBtn.href = `https://${store.amazonHost}/s?k=${store.snackQuery}&tag=${store.tag}`;
-                secondaryText.innerText = formatWithDomainTag(t.winnerSnackBox || 'Passende Snackbox bestellen', store.amazonDomain);
-                secondaryBtn.classList.remove('hidden');
+                if (['movie', 'streaming', 'series'].includes(currentDeckId)) {
+                    secondaryBtn.href = `https://${store.amazonHost}/s?k=${store.snackQuery}&tag=${store.tag}`;
+                    secondaryText.innerText = formatWithDomainTag(t.winnerSnackBox || 'Passende Snackbox bestellen', store.amazonDomain);
+                    secondaryBtn.classList.remove('hidden');
+                } else {
+                    secondaryBtn.classList.add('hidden');
+                }
             }
         } else if (cat === 'food') {
             actionBtn.href = store.foodUrl(query);
