@@ -2116,28 +2116,123 @@ function renderSoloDuelUI() {
     renderSoloDuelCardSlot('b', challenger);
 }
 
-function pickSoloDuelWinner(choice) {
-    playSwipeClick(true);
-    const challenger = soloDuelQueue[soloDuelNextIdx];
-    if (choice === 'b') {
-        soloDuelChamp = challenger;
-    } else if (choice === 'coin') {
-        if (Math.random() < 0.5 && challenger) {
-            soloDuelChamp = challenger;
-        }
-    }
+let isDuelCoinFlipping = false;
 
+function resetDuelVisualState() {
+    const cardA = document.getElementById('duel-card-a');
+    const cardB = document.getElementById('duel-card-b');
+    const coinBtn = document.getElementById('duel-coin-btn');
+    const coinIcon = document.getElementById('duel-coin-icon');
+    [cardA, cardB].forEach((el) => {
+        if (!el) return;
+        el.style.transition = 'transform 240ms ease, opacity 240ms ease, border-color 240ms ease, box-shadow 240ms ease';
+        el.style.transform = '';
+        el.style.opacity = '';
+        el.style.borderColor = '';
+        el.style.boxShadow = '';
+        el.disabled = false;
+    });
+    if (coinBtn) {
+        coinBtn.disabled = false;
+        coinBtn.style.borderColor = '';
+        coinBtn.style.color = '';
+    }
+    if (coinIcon) {
+        coinIcon.style.transform = '';
+    }
+}
+
+function advanceSoloDuel(winnerChoice, challenger) {
+    if (winnerChoice === 'b' && challenger) {
+        soloDuelChamp = challenger;
+    }
     soloDuelNextIdx++;
     if (soloDuelNextIdx < soloDuelQueue.length) {
         renderSoloDuelUI();
     } else {
-        // Solo Champion steht fest! Sortiere ihn auf Platz 1 von soloLikedCards
         const rest = soloLikedCards.filter(c => c.id !== soloDuelChamp.id);
         soloLikedCards = [soloDuelChamp, ...rest];
         soloCurrentWinnerIdx = 0;
         lastMatchMeta = { mode: 'solo', totalLiked: soloLikedCards.length };
         triggerMatchScreen(soloDuelChamp);
     }
+}
+
+function pickSoloDuelWinner(choice) {
+    if (isDuelCoinFlipping) return;
+    playSwipeClick(true);
+    const challenger = soloDuelQueue[soloDuelNextIdx];
+
+    if (choice !== 'coin') {
+        resetDuelVisualState();
+        advanceSoloDuel(choice, challenger);
+        return;
+    }
+
+    isDuelCoinFlipping = true;
+    const t = I18N[currentLang] || I18N.de;
+    const cardA = document.getElementById('duel-card-a');
+    const cardB = document.getElementById('duel-card-b');
+    const coinBtn = document.getElementById('duel-coin-btn');
+    const coinText = document.getElementById('t-duel-coin-btn');
+    const coinIcon = document.getElementById('duel-coin-icon');
+
+    if (cardA) cardA.disabled = true;
+    if (cardB) cardB.disabled = true;
+    if (coinBtn) coinBtn.disabled = true;
+    if (coinText) coinText.innerText = t.duelCoinFlipping || 'Münze fliegt…';
+    if (coinIcon) {
+        coinIcon.style.transform = 'rotateY(720deg) scale(1.25)';
+    }
+
+    const winnerSlot = (Math.random() < 0.5 && challenger) ? 'b' : 'a';
+
+    // Subtle alternating pulse while coin is in the air
+    let tick = 0;
+    const pulseTimer = setInterval(() => {
+        tick++;
+        const highlightA = (tick % 2 === 1);
+        if (cardA) {
+            cardA.style.transform = highlightA ? 'scale(1.015)' : 'scale(0.985)';
+            cardA.style.borderColor = highlightA ? 'rgba(224,90,58,0.55)' : '';
+        }
+        if (cardB) {
+            cardB.style.transform = !highlightA ? 'scale(1.015)' : 'scale(0.985)';
+            cardB.style.borderColor = !highlightA ? 'rgba(224,90,58,0.55)' : '';
+        }
+    }, 115);
+
+    setTimeout(() => {
+        clearInterval(pulseTimer);
+        const winCard = (winnerSlot === 'a') ? cardA : cardB;
+        const loseCard = (winnerSlot === 'a') ? cardB : cardA;
+        if (winCard) {
+            winCard.style.transform = 'scale(1.025)';
+            winCard.style.opacity = '1';
+            winCard.style.borderColor = '#E05A3A';
+            winCard.style.boxShadow = '0 10px 28px rgba(224,90,58,0.22)';
+        }
+        if (loseCard) {
+            loseCard.style.transform = 'scale(0.97)';
+            loseCard.style.opacity = '0.38';
+            loseCard.style.borderColor = '';
+            loseCard.style.boxShadow = '';
+        }
+        if (coinText) {
+            const arrow = (winnerSlot === 'a') ? '↑' : '↓';
+            coinText.innerText = `${t.duelCoinPicked || 'Münze wählt'} ${arrow}`;
+        }
+        if (coinBtn) {
+            coinBtn.style.borderColor = 'rgba(224,90,58,0.55)';
+            coinBtn.style.color = '#E05A3A';
+        }
+    }, 460);
+
+    setTimeout(() => {
+        resetDuelVisualState();
+        isDuelCoinFlipping = false;
+        advanceSoloDuel(winnerSlot, challenger);
+    }, 1150);
 }
 
 function injectPlayer1CustomIdea() {
