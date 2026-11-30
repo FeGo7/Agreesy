@@ -4141,7 +4141,7 @@ const DECKS = {
             },
             {
                 "id": 10,
-                "emoji": "🧺",
+                "emoji": "🌿",
                 "bg": "from-lime-600 to-emerald-900",
                 "tag": {
                     "de": "Sonne & Decke",
@@ -6285,7 +6285,7 @@ const DECKS = {
             },
             {
                 "id": 5,
-                "emoji": "🧺",
+                "emoji": "🍷",
                 "bg": "from-amber-600 to-orange-900",
                 "tag": {
                     "de": "Liebevoll zusammengestellt",
