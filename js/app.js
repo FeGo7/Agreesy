@@ -1434,6 +1434,14 @@ function trackVirtualPath(virtualPath) {
     } catch (e) {}
 }
 
+function trackUmamiEvent(eventName, eventData) {
+    try {
+        if (window.umami && typeof window.umami.track === 'function') {
+            window.umami.track(eventName, eventData || {});
+        }
+    } catch (e) {}
+}
+
 let pendingIntroDeckId = null;
 
 function isDeckIntroDismissed() {
@@ -1529,6 +1537,7 @@ function openDeckIntroModal(deckId) {
 
     const modal = document.getElementById('deck-intro-modal');
     if (modal) modal.classList.remove('hidden');
+    trackUmamiEvent('deck_intro_open', { deck: deckId, lang: currentLang });
 }
 
 function closeDeckIntroModal() {
@@ -1576,6 +1585,12 @@ function startGame(deckId, opts) {
     if (!deck) return;
 
     activeRoundCards = buildActiveRoundCards(deck);
+    trackUmamiEvent('deck_start', {
+        deck: deckId,
+        mode: targetPlayerCount === 1 ? 'solo' : (targetPlayerCount >= 3 ? 'group' : 'duo'),
+        players: targetPlayerCount,
+        lang: currentLang
+    });
     currentCardIndex = 0;
     myLikes = [];
     matchedCard = null;
@@ -2336,6 +2351,11 @@ function sendCounterIdeaFromNoMatch() {
 
 function triggerMatchScreen(card) {
     matchedCard = card;
+    trackUmamiEvent('match_reached', {
+        deck: currentDeckId,
+        mode: (lastMatchMeta && lastMatchMeta.mode) || (targetPlayerCount === 1 ? 'solo' : 'duo'),
+        lang: currentLang
+    });
     const suspenseEl = document.getElementById('screen-suspense');
     if (suspenseEl) {
         suspenseEl.classList.remove('hidden');
@@ -2461,6 +2481,18 @@ function updateWinnerAffiliateLinks(card) {
     const secondaryText = document.getElementById('winner-secondary-deal-text');
 
     if (actionBtn && actionText) {
+        actionBtn.onclick = () => trackUmamiEvent('affiliate_click', {
+            deck: currentDeckId,
+            slot: 'primary',
+            host: actionBtn.hostname || ''
+        });
+        if (secondaryBtn) {
+            secondaryBtn.onclick = () => trackUmamiEvent('affiliate_click', {
+                deck: currentDeckId,
+                slot: 'secondary',
+                host: secondaryBtn.hostname || ''
+            });
+        }
         const cat = deck ? deck.category : 'all';
         const titleStr = card.title[currentLang] || card.title.de || 'Idee';
         const shortTitle = titleStr.length > 24 ? '' : titleStr;
