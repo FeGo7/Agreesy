@@ -512,6 +512,9 @@ window.addEventListener('DOMContentLoaded', () => {
     if (typeof renderDecisionStats === 'function') {
         renderDecisionStats();
     }
+    if (typeof applySeasonalHighlight === 'function') {
+        applySeasonalHighlight();
+    }
 
     // 8. Smart Context Suggestion Pill
     if (typeof initSmartContextPill === 'function') {
@@ -853,6 +856,8 @@ function setLang(lang) {
     setText('t-section-quickstart', t.sectionQuickstart);
     setText('t-section-custom-link', t.sectionCustomLink);
     setText('t-seasonal-title', t.seasonalTitle);
+    setText('t-recent-matches-label', t.recentMatchesLabel);
+    if (typeof applySeasonalHighlight === 'function') applySeasonalHighlight();
     setText('t-seasonal-wichteln', t.seasonalWichteln);
     setText('t-seasonal-stocking', t.seasonalStocking);
     setText('t-seasonal-groupgifts', t.seasonalGroupgifts);
@@ -4184,6 +4189,51 @@ function formatSavedMinutes(totalMin) {
     return rem > 0 ? `${hrs} ${hUnit} ${rem} Min.` : `${hrs} ${hUnit}`;
 }
 
+function applySeasonalHighlight() {
+    const grid = document.getElementById('seasonal-holiday-grid');
+    if (!grid) return;
+    const now = new Date();
+    const m = now.getMonth() + 1;
+    const d = now.getDate();
+
+    const stockingBtn = document.getElementById('t-seasonal-stocking');
+    const nyeBtn = document.getElementById('t-seasonal-nye');
+    const wichtelnBtn = document.getElementById('t-seasonal-wichteln');
+
+    [stockingBtn, nyeBtn, wichtelnBtn].forEach(b => {
+        if (!b) return;
+        b.classList.remove('border-[#E05A3A]/60', 'bg-[#E05A3A]/10');
+        b.classList.add('border-transparent');
+    });
+
+    if (m === 12 && d <= 6 && stockingBtn) {
+        grid.prepend(stockingBtn);
+        stockingBtn.classList.remove('border-transparent');
+        stockingBtn.classList.add('border-[#E05A3A]/60', 'bg-[#E05A3A]/10');
+    } else if (m === 12 && d >= 25 && nyeBtn) {
+        grid.prepend(nyeBtn);
+        nyeBtn.classList.remove('border-transparent');
+        nyeBtn.classList.add('border-[#E05A3A]/60', 'bg-[#E05A3A]/10');
+    } else if (m === 11 || (m === 12 && d >= 7 && d <= 24)) {
+        if (wichtelnBtn) {
+            wichtelnBtn.classList.remove('border-transparent');
+            wichtelnBtn.classList.add('border-[#E05A3A]/60', 'bg-[#E05A3A]/10');
+        }
+    } else if (m >= 1 && m <= 2) {
+        const titleEl = document.getElementById('t-seasonal-title');
+        if (titleEl) {
+            const winterTitles = { de: '❄️ Winter- & Date-Ideen', en: '❄️ Winter & Date Ideas', es: '❄️ Planes de Invierno', fr: '❄️ Idées Hiver & Duo', it: '❄️ Idee Inverno & Coppia' };
+            titleEl.innerText = winterTitles[currentLang] || winterTitles.en;
+        }
+    } else if (m >= 6 && m <= 8) {
+        const titleEl = document.getElementById('t-seasonal-title');
+        if (titleEl) {
+            const summerTitles = { de: '☀️ Sommer, Drinks & Trips', en: '☀️ Summer, Drinks & Trips', es: '☀️ Verano y Escapadas', fr: '☀️ Été, Drinks & Voyages', it: '☀️ Estate, Drink & Viaggi' };
+            titleEl.innerText = summerTitles[currentLang] || summerTitles.en;
+        }
+    }
+}
+
 function renderDecisionStats() {
     const bar = document.getElementById('decision-stats-bar');
     const summaryEl = document.getElementById('decision-stats-summary');
@@ -4206,6 +4256,36 @@ function renderDecisionStats() {
             });
         } else {
             favBox.classList.add('hidden');
+        }
+    }
+
+    const recentBox = document.getElementById('home-recent-matches');
+    const recentList = document.getElementById('home-recent-matches-list');
+    if (recentBox && recentList) {
+        const seen = new Set();
+        const uniqueRecent = [];
+        for (const h of history) {
+            const k = `${h.canonDeckId || h.deckId || 'dinner'}::${h.title || ''}`;
+            if (!seen.has(k) && h.title) {
+                seen.add(k);
+                uniqueRecent.push(h);
+            }
+            if (uniqueRecent.length >= 3) break;
+        }
+        if (uniqueRecent.length > 0) {
+            recentList.innerHTML = '';
+            uniqueRecent.forEach(item => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                const targetDeck = item.canonDeckId || item.deckId || 'dinner';
+                btn.onclick = () => startGame(targetDeck);
+                btn.className = 'min-h-[34px] px-3 py-1.5 rounded-full row-card text-[11.5px] font-semibold text-primary-role inline-flex items-center gap-1.5 shrink-0 hover:border-[#E05A3A]/50 transition-colors';
+                btn.textContent = `${item.emoji || '✨'} ${item.title}`;
+                recentList.appendChild(btn);
+            });
+            recentBox.classList.remove('hidden');
+        } else {
+            recentBox.classList.add('hidden');
         }
     }
 
