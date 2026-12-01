@@ -1,0 +1,4 @@
+.env
+.env.*
+pinterest_assets/
+_combined.tmp.js
