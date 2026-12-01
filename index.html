@@ -363,6 +363,8 @@
         })();
     </script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="b65b286f-6ff8-4653-b4ae-5e22dcd069d9" data-before-send="umamiBeforeSend"></script>
+    <!-- GetYourGuide Analytics -->
+    <script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="WFN4NZP"></script>
 </head>
 <body class="desktop-shell min-h-screen flex flex-col justify-between items-center px-4 py-4 max-w-[420px] md:max-w-[460px] mx-auto relative">
 
@@ -1745,12 +1747,12 @@
         </div>
     </aside>
 
-    <!-- Bundled & Minified App Scripts v84 -->
-    <script src="js/bundle.min.js?v=84" defer></script>
+    <!-- Bundled & Minified App Scripts v85 -->
+    <script src="js/bundle.min.js?v=85" defer></script>
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=84')
+                navigator.serviceWorker.register('./sw.js?v=85')
                     .then(reg => {
                         reg.update();
                     })

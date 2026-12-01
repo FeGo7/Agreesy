@@ -7790,7 +7790,7 @@ const DECKS = {
                     "fr": "Voir les expériences",
                     "it": "Scopri le esperienze"
                 },
-                "actionUrl": "https://www.getyourguide.de/s/?q=Kochkurs+Tasting+Dinner"
+                "actionUrl": "https://www.getyourguide.de/s/?q=Kochkurs+Tasting+Dinner&partner_id=WFN4NZP&utm_medium=online_publisher"
             },
             {
                 "id": 4,
@@ -8145,7 +8145,7 @@ const DECKS = {
                     "fr": "Voir soirées du Réveillon",
                     "it": "Scopri eventi di Capodanno"
                 },
-                "actionUrl": "https://www.getyourguide.de/s/?q=Silvester+Dinner+Bootstour"
+                "actionUrl": "https://www.getyourguide.de/s/?q=Silvester+Dinner+Bootstour&partner_id=WFN4NZP&utm_medium=online_publisher"
             },
             {
                 "id": 7,

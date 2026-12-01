@@ -2563,12 +2563,12 @@ function updateWinnerAffiliateLinks(card) {
                 ? `${shortTitle} (${store.bookingDomain}) *`
                 : `${t.winnerCheckPrices || 'Angebote prüfen'} (${store.bookingDomain}) *`;
             if (secondaryBtn && secondaryText) {
-                secondaryBtn.href = `https://${store.gygHost}/s/?q=${query}`;
+                secondaryBtn.href = `https://${store.gygHost}/s/?q=${query}&partner_id=WFN4NZP&utm_medium=online_publisher`;
                 secondaryText.innerText = formatWithDomainTag(t.winnerActivities || 'Erlebnisse & Touren vor Ort', store.gygDomain);
                 secondaryBtn.classList.remove('hidden');
             }
         } else if (card.targetType === 'gyg' || (currentDeckId === 'gifts' && [0, 1, 6, 9].includes(card.id)) || (currentDeckId === 'groupgifts' && card.id === 3) || (currentDeckId === 'nye' && card.id === 6)) {
-            actionBtn.href = `https://${store.gygHost}/s/?q=${query}`;
+            actionBtn.href = `https://${store.gygHost}/s/?q=${query}&partner_id=WFN4NZP&utm_medium=online_publisher`;
             actionText.innerText = formatWithDomainTag(
                 shortTitle ? `${shortTitle} – ${t.winnerActivities || 'Tickets & Erlebnisse'}` : (t.winnerActivities || 'Tickets & Erlebnisse ansehen'),
                 store.gygDomain
@@ -2624,7 +2624,7 @@ function updateWinnerAffiliateLinks(card) {
                 secondaryBtn.classList.remove('hidden');
             }
         } else if (cat === 'activity') {
-            actionBtn.href = `https://${store.gygHost}/s/?q=${query}`;
+            actionBtn.href = `https://${store.gygHost}/s/?q=${query}&partner_id=WFN4NZP&utm_medium=online_publisher`;
             actionText.innerText = formatWithDomainTag(
                 shortTitle ? `${shortTitle} – ${t.winnerActivities || 'Erlebnisse & Tickets'}` : (t.winnerActivities || 'Erlebnisse & Tickets ansehen'),
                 store.gygDomain
@@ -2699,7 +2699,7 @@ function getStage2ItemTargetLinkAndDomain(item, mediaType, store) {
     }
     if (tType === 'gyg') {
         return {
-            url: `https://${store.gygHost}/s/?q=${encodeURIComponent(item.title)}`,
+            url: `https://${store.gygHost}/s/?q=${encodeURIComponent(item.title)}&partner_id=WFN4NZP&utm_medium=online_publisher`,
             domain: `${store.gygDomain} *`
         };
     }
