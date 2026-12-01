@@ -857,6 +857,37 @@ function setLang(lang) {
     setText('t-section-custom-link', t.sectionCustomLink);
     setText('t-seasonal-title', t.seasonalTitle);
     setText('t-recent-matches-label', t.recentMatchesLabel);
+    setText('t-help-modal-title', t.helpModalTitle);
+    setText('t-help-step1', t.helpStep1);
+    setText('t-help-step2', t.helpStep2);
+    setText('t-help-step3', t.helpStep3);
+    setText('t-help-faq1-q', t.helpFaq1Q);
+    setText('t-help-faq1-a', t.helpFaq1A);
+    setText('t-help-faq2-q', t.helpFaq2Q);
+    setText('t-help-faq2-a', t.helpFaq2A);
+    setText('t-help-guides-label', t.helpGuidesLabel);
+    setText('help-guide-stocking-link', t.helpGuideStocking);
+    setText('help-guide-food-link', t.helpGuideFood);
+    setText('help-guide-all-link', t.helpGuideAll);
+    setText('t-help-close-btn', t.helpCloseBtn);
+    const stockingGuideHref = {
+        de: '/nikolaus-stiefel-ideen',
+        en: '/stocking-stuffer-ideas',
+        es: '/regalos-calcetin-navidad',
+        fr: '/petits-cadeaux-chaussette-noel',
+        it: '/idee-calza-della-befana'
+    };
+    const foodGuideHref = {
+        de: '/was-kochen-heute',
+        en: '/what-to-eat',
+        es: '/que-cenar-hoy',
+        fr: '/que-manger-ce-soir',
+        it: '/cosa-mangiare-stasera'
+    };
+    const sgEl = document.getElementById('help-guide-stocking-link');
+    if (sgEl) sgEl.href = stockingGuideHref[currentLang] || '/stocking-stuffer-ideas';
+    const fgEl = document.getElementById('help-guide-food-link');
+    if (fgEl) fgEl.href = foodGuideHref[currentLang] || '/what-to-eat';
     if (typeof applySeasonalHighlight === 'function') applySeasonalHighlight();
     setText('t-seasonal-wichteln', t.seasonalWichteln);
     setText('t-seasonal-stocking', t.seasonalStocking);
@@ -1438,6 +1469,17 @@ function trackVirtualPath(virtualPath) {
         }
         if (typeof renderDesktopQrCode === 'function') renderDesktopQrCode();
     } catch (e) {}
+}
+
+function openHelpModal() {
+    const modal = document.getElementById('help-faq-modal');
+    if (modal) modal.classList.remove('hidden');
+    trackUmamiEvent('help_faq_open', { lang: currentLang });
+}
+
+function closeHelpModal() {
+    const modal = document.getElementById('help-faq-modal');
+    if (modal) modal.classList.add('hidden');
 }
 
 function trackUmamiEvent(eventName, eventData) {
