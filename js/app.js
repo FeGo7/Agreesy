@@ -607,6 +607,7 @@ function checkIncomingChallenge() {
                 }
 
                 // Jobs & Monte: SOFORTIGER START FÜR NÄCHSTEN SPIELER (Direkt in Karte 1!)
+                trackUmamiEvent('invite_opened', { deck: deckId, type: 'match', lang: currentLang });
                 setTimeout(() => {
                     startGame(deckId);
                 }, 80);
@@ -1436,6 +1437,7 @@ function trackVirtualPath(virtualPath) {
 
 function trackUmamiEvent(eventName, eventData) {
     try {
+        if (navigator.webdriver || localStorage.getItem('umami.disabled') === '1') return;
         if (window.umami && typeof window.umami.track === 'function') {
             window.umami.track(eventName, eventData || {});
         }
@@ -1540,10 +1542,14 @@ function openDeckIntroModal(deckId) {
     trackUmamiEvent('deck_intro_open', { deck: deckId, lang: currentLang });
 }
 
-function closeDeckIntroModal() {
+function closeDeckIntroModal(isStarting) {
+    const dismissedDeck = pendingIntroDeckId;
     pendingIntroDeckId = null;
     const modal = document.getElementById('deck-intro-modal');
     if (modal) modal.classList.add('hidden');
+    if (!isStarting && dismissedDeck) {
+        trackUmamiEvent('deck_intro_dismiss', { deck: dismissedDeck, lang: currentLang });
+    }
 }
 
 function confirmDeckIntro() {
@@ -1554,7 +1560,7 @@ function confirmDeckIntro() {
         } catch (e) {}
     }
     const deckId = pendingIntroDeckId;
-    closeDeckIntroModal();
+    closeDeckIntroModal(true);
     if (deckId) {
         startGame(deckId, { skipIntro: true });
     }
@@ -2189,6 +2195,7 @@ function pickSoloDuelWinner(choice) {
     }
 
     isDuelCoinFlipping = true;
+    trackUmamiEvent('duel_coin_flip', { deck: currentDeckId, lang: currentLang });
     const t = I18N[currentLang] || I18N.de;
     const cardA = document.getElementById('duel-card-a');
     const cardB = document.getElementById('duel-card-b');
@@ -3197,11 +3204,13 @@ function shareViaWhatsApp() {
     const t = I18N[currentLang];
     const challengeMsg = t.waChallengeText || "Ich habe meine Auswahl getroffen. Schau mal rein, wo wir übereinstimmen:";
     const text = encodeURIComponent(`${myName}: ${challengeMsg}\n${url}`);
+    trackUmamiEvent('share_click', { type: 'invite_whatsapp', deck: currentDeckId });
     window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
 }
 
 function sendWinnerToPartner() {
     if (!matchedCard) return;
+    trackUmamiEvent('share_click', { type: 'match_whatsapp', deck: currentDeckId });
     const p1Name = partnerSenderName || (I18N[currentLang]?.choresPlayer1 || "Person 1");
     const p2Name = getUserProfile().name;
     const partiesLabel = (lastMatchMeta && lastMatchMeta.mode === 'solo')
@@ -4019,6 +4028,7 @@ function spinRoulette() {
     if (rouletteSpinning) return;
     const cards = getRouletteSourceCards().filter(c => !rouletteExcludedIds.has(c.id));
     if (cards.length === 0) return;
+    trackUmamiEvent('roulette_spin', { deck: currentDeckId, lang: currentLang });
 
     rouletteSpinning = true;
     const spinBtn = document.getElementById('btn-roulette-spin');
@@ -4267,6 +4277,7 @@ function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
 }
 
 async function shareMatchCardImage(kind) {
+    trackUmamiEvent('share_click', { type: `card_image_${kind || 'match'}`, deck: currentDeckId });
     const t = I18N[currentLang] || I18N.de;
     const canvas = document.createElement('canvas');
     canvas.width = 1080;
