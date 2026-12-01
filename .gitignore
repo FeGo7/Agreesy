@@ -2,5 +2,6 @@
 .env.*
 *gsc*.json
 *.credentials.json
+*backup-code*.txt
 pinterest_assets/
 _combined.tmp.js
