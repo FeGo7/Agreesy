@@ -1,0 +1,35 @@
+name: Push Sitemap to IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - '**.html'
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          node -e "
+            const fs = require('fs');
+            const xml = fs.readFileSync('sitemap.xml', 'utf8');
+            const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1].trim());
+            const key = '8f4c2e9a1b7d40f3a6e5c8d2b1f904a7';
+            fetch('https://api.indexnow.org/indexnow', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json; charset=utf-8' },
+              body: JSON.stringify({
+                host: 'agreesy.com',
+                key,
+                keyLocation: 'https://agreesy.com/' + key + '.txt',
+                urlList: urls
+              })
+            }).then(async r => {
+              console.log('IndexNow status:', r.status, await r.text());
+              if (!r.ok) process.exit(1);
+            });
+          "

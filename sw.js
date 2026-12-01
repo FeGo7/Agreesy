@@ -1,5 +1,5 @@
 ﻿// Agreesy Service Worker (Network-First for 100% instant UI updates, Cache for offline)
-const CACHE_NAME = 'agreesy-v81';
+const CACHE_NAME = 'agreesy-v82';
 const ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,7 @@ const ASSETS = [
   './icon.svg',
   './icon-64.webp',
   './icon-192.png',
-  './js/bundle.min.js?v=81',
+  './js/bundle.min.js?v=82',
   './options_gallery/gouache/pasta.webp',
   './options_gallery/gouache/pizza.webp',
   './options_gallery/gouache/sushi.webp',

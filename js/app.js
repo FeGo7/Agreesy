@@ -4285,32 +4285,37 @@ async function shareMatchCardImage(kind) {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    // 1. Rich Dark Background + Radial Coral/Blue Glow
-    const bgGrad = ctx.createLinearGradient(0, 0, 1080, 1080);
-    bgGrad.addColorStop(0, '#1C2029');
-    bgGrad.addColorStop(1, '#2B3140');
-    ctx.fillStyle = bgGrad;
+    // 1. Warm Editorial Paper (#FAF6F0) + Soft Coral & Sage Radial Glows
+    ctx.fillStyle = '#FAF6F0';
     ctx.fillRect(0, 0, 1080, 1080);
 
-    const glow1 = ctx.createRadialGradient(220, 160, 20, 220, 160, 480);
-    glow1.addColorStop(0, 'rgba(240, 113, 83, 0.24)');
-    glow1.addColorStop(1, 'rgba(240, 113, 83, 0)');
+    const glow1 = ctx.createRadialGradient(180, 140, 20, 180, 140, 520);
+    glow1.addColorStop(0, 'rgba(224, 90, 58, 0.13)');
+    glow1.addColorStop(1, 'rgba(224, 90, 58, 0)');
     ctx.fillStyle = glow1;
     ctx.fillRect(0, 0, 1080, 1080);
 
-    const glow2 = ctx.createRadialGradient(860, 880, 20, 860, 880, 480);
-    glow2.addColorStop(0, 'rgba(56, 152, 255, 0.20)');
-    glow2.addColorStop(1, 'rgba(56, 152, 255, 0)');
+    const glow2 = ctx.createRadialGradient(900, 900, 20, 900, 900, 520);
+    glow2.addColorStop(0, 'rgba(45, 106, 79, 0.12)');
+    glow2.addColorStop(1, 'rgba(45, 106, 79, 0)');
     ctx.fillStyle = glow2;
     ctx.fillRect(0, 0, 1080, 1080);
 
-    // 2. Inner Card Frame
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.045)';
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
-    ctx.lineWidth = 3;
+    // 2. Clean White Editorial Card with Soft Shadow
+    ctx.save();
+    ctx.shadowColor = 'rgba(42, 33, 28, 0.10)';
+    ctx.shadowBlur = 44;
+    ctx.shadowOffsetY = 18;
+    ctx.fillStyle = '#FFFFFF';
     ctx.beginPath();
-    ctx.roundRect(72, 72, 936, 936, 48);
+    ctx.roundRect(68, 68, 944, 944, 48);
     ctx.fill();
+    ctx.restore();
+
+    ctx.strokeStyle = 'rgba(42, 33, 28, 0.09)';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.roundRect(68, 68, 944, 944, 48);
     ctx.stroke();
 
     // 3. Agreesy App Logo + Wordmark Top Left
@@ -4323,39 +4328,39 @@ async function shareMatchCardImage(kind) {
         });
         ctx.save();
         ctx.beginPath();
-        ctx.roundRect(122, 126, 56, 56, 14);
+        ctx.roundRect(122, 122, 54, 54, 14);
         ctx.clip();
-        ctx.drawImage(logoImg, 122, 126, 56, 56);
+        ctx.drawImage(logoImg, 122, 122, 54, 54);
         ctx.restore();
     } catch (e) {
-        ctx.strokeStyle = '#E8ECF2';
+        ctx.strokeStyle = '#2A211C';
         ctx.lineWidth = 6;
         ctx.beginPath();
-        ctx.arc(146, 154, 18, 0, Math.PI * 2);
+        ctx.arc(146, 150, 18, 0, Math.PI * 2);
         ctx.stroke();
-        ctx.strokeStyle = '#F07153';
+        ctx.strokeStyle = '#E05A3A';
         ctx.beginPath();
-        ctx.arc(166, 154, 18, 0, Math.PI * 2);
+        ctx.arc(166, 150, 18, 0, Math.PI * 2);
         ctx.stroke();
     }
 
-    ctx.fillStyle = '#FFFFFF';
-    ctx.font = '700 40px "Plus Jakarta Sans", -apple-system, sans-serif';
+    ctx.fillStyle = '#2A211C';
+    ctx.font = '800 38px "Plus Jakarta Sans", -apple-system, sans-serif';
     ctx.textAlign = 'left';
-    ctx.fillText('agreesy', 202, 168);
-    ctx.fillStyle = '#F07153';
-    ctx.fillText('.', 202 + ctx.measureText('agreesy').width, 168);
+    ctx.fillText('agreesy', 194, 162);
+    ctx.fillStyle = '#E05A3A';
+    ctx.fillText('.', 194 + ctx.measureText('agreesy').width, 162);
 
-    // 4. Determine Content (Match vs. Chores)
+    // 4. Determine Content (Match vs. Chores vs. Wrapped)
     let badgeText = t.shareCardSubtitle || 'GEEINIGT OHNE DISKUSSION';
     let mainEmoji = '✨';
     let mainTitle = 'Match';
     let subText = '';
+    let gouacheSrc = null;
 
     if (kind === 'wrapped') {
         const hist = getDecisionHistory();
         const totalDecisions = hist.length;
-        const savedMinTotal = Math.max(20, hist.reduce((sum, x) => sum + (x.savedMin || 20), 0));
         const pickCounts = {};
         const deckCounts = {};
         hist.forEach(item => {
@@ -4373,6 +4378,7 @@ async function shareMatchCardImage(kind) {
         mainEmoji = '🏆';
         mainTitle = `${totalDecisions}× ${t.shareCardSubtitle || 'Geeinigt ohne Diskussion'}`;
         subText = `${t.wrappedTopPick || 'Lieblings-Treffer'}: ${topPick}  ·  ${t.wrappedTopCategory || 'Häufigstes Thema'}: ${topDeckLabel}`;
+        gouacheSrc = 'options_gallery/gouache/trophy.webp';
     } else if (kind === 'chores') {
         badgeText = (t.choresBadge || 'AUFTEILUNG').toUpperCase();
         mainEmoji = '⚖️';
@@ -4380,6 +4386,7 @@ async function shareMatchCardImage(kind) {
         const volEl = document.getElementById('chores-voluntary-list');
         const items = volEl ? Array.from(volEl.querySelectorAll('div')).map(d => d.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 4) : [];
         subText = items.length ? items.join(' · ') : (t.choresSub || 'Fair aufgeteilt per Agreesy');
+        gouacheSrc = 'options_gallery/gouache/chores.webp';
     } else if (matchedCard) {
         if (lastMatchMeta && lastMatchMeta.isSuperMatch) {
             badgeText = (t.superMatchBadge || '🌟 SUPER-MATCH!').toUpperCase();
@@ -4391,36 +4398,64 @@ async function shareMatchCardImage(kind) {
         mainEmoji = matchedCard.emoji || '✨';
         mainTitle = (matchedCard.title && (matchedCard.title[currentLang] || matchedCard.title.de)) || 'Match';
         subText = (matchedCard.desc && (matchedCard.desc[currentLang] || matchedCard.desc.de)) || '';
+        if (typeof getCardImageSrc === 'function') {
+            gouacheSrc = getCardImageSrc(matchedCard);
+        }
     }
 
-    // Badge Pill Top Right
-    ctx.font = '700 26px "Plus Jakarta Sans", -apple-system, sans-serif';
-    const badgeW = Math.min(480, ctx.measureText(badgeText).width + 52);
-    ctx.fillStyle = 'rgba(240, 113, 83, 0.20)';
-    ctx.strokeStyle = 'rgba(240, 113, 83, 0.55)';
+    // Badge Pill Top Right (Forest Green Match Pill)
+    ctx.font = '800 22px "Plus Jakarta Sans", -apple-system, sans-serif';
+    const badgeW = Math.min(460, ctx.measureText(badgeText).width + 48);
+    ctx.fillStyle = 'rgba(45, 106, 79, 0.11)';
+    ctx.strokeStyle = 'rgba(45, 106, 79, 0.35)';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.roundRect(948 - badgeW, 126, badgeW, 54, 27);
+    ctx.roundRect(952 - badgeW, 122, badgeW, 50, 25);
     ctx.fill();
     ctx.stroke();
-    ctx.fillStyle = '#F48265';
+    ctx.fillStyle = '#2D6A4F';
     ctx.textAlign = 'center';
-    ctx.fillText(badgeText, 948 - badgeW / 2, 162);
+    ctx.fillText(badgeText, 952 - badgeW / 2, 155);
 
-    // 5. Center Emoji + Winner Title + Description
+    // 5. Center Warm Cream Spot + Genuine Gouache Illustration (or Emoji Fallback)
+    ctx.fillStyle = '#FAF6F0';
+    ctx.beginPath();
+    ctx.arc(540, 345, 148, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(42, 33, 28, 0.06)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    let drewGouache = false;
+    if (gouacheSrc) {
+        try {
+            const artImg = await new Promise((resolve, reject) => {
+                const img = new Image();
+                img.onload = () => resolve(img);
+                img.onerror = reject;
+                img.src = gouacheSrc;
+            });
+            ctx.drawImage(artImg, 540 - 115, 345 - 115, 230, 230);
+            drewGouache = true;
+        } catch (e) {}
+    }
+    if (!drewGouache) {
+        ctx.textAlign = 'center';
+        ctx.font = '144px "Apple Color Emoji", "Segoe UI Emoji", sans-serif';
+        ctx.fillText(mainEmoji, 540, 392);
+    }
+
+    // Winner Title (Editorial Fraunces / Georgia Serif) & Subtitle
     ctx.textAlign = 'center';
-    ctx.font = '156px "Apple Color Emoji", "Segoe UI Emoji", sans-serif';
-    ctx.fillText(mainEmoji, 540, 415);
+    ctx.fillStyle = '#2A211C';
+    ctx.font = '800 58px "Fraunces", Georgia, serif';
+    const nextY = wrapCanvasText(ctx, mainTitle, 540, 560, 820, 70, 2);
 
-    ctx.fillStyle = '#FFFFFF';
-    ctx.font = '800 62px "Plus Jakarta Sans", -apple-system, sans-serif';
-    const nextY = wrapCanvasText(ctx, mainTitle, 540, 535, 820, 76, 3);
+    ctx.fillStyle = '#6B5D54';
+    ctx.font = '500 30px "Plus Jakarta Sans", -apple-system, sans-serif';
+    wrapCanvasText(ctx, subText, 540, nextY + 14, 790, 42, 3);
 
-    ctx.fillStyle = '#A9B1C1';
-    ctx.font = '500 32px "Plus Jakarta Sans", -apple-system, sans-serif';
-    wrapCanvasText(ctx, subText, 540, nextY + 18, 800, 44, 3);
-
-    // 6. Stats & Parties Strip
+    // 6. Stats & Parties Pill
     const history = getDecisionHistory();
     const savedMin = Math.max(20, history.reduce((s, x) => s + (x.savedMin || 20), 0));
     const partiesEl = document.getElementById('winner-parties');
@@ -4429,18 +4464,29 @@ async function shareMatchCardImage(kind) {
         ? `${partiesText}  ·  ⏱️ ${formatSavedMinutes(savedMin)}`
         : `⏱️ ${formatSavedMinutes(savedMin)} · ${t.shareCardSubtitle || 'Geeinigt ohne Diskussion'}`;
 
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+    ctx.fillStyle = '#FAF6F0';
+    ctx.strokeStyle = 'rgba(42, 33, 28, 0.08)';
+    ctx.lineWidth = 1.5;
     ctx.beginPath();
-    ctx.roundRect(140, 808, 800, 68, 34);
+    ctx.roundRect(140, 796, 800, 64, 32);
     ctx.fill();
-    ctx.fillStyle = '#E8ECF2';
-    ctx.font = '600 26px "Plus Jakarta Sans", -apple-system, sans-serif';
-    ctx.fillText(statLine.slice(0, 56), 540, 851);
+    ctx.stroke();
+    ctx.fillStyle = '#2A211C';
+    ctx.font = '600 24px "Plus Jakarta Sans", -apple-system, sans-serif';
+    ctx.fillText(statLine.slice(0, 56), 540, 837);
 
-    // 7. Bottom Brand Bar
-    ctx.fillStyle = '#F48265';
-    ctx.font = '700 32px "JetBrains Mono", monospace';
-    ctx.fillText('agreesy.com', 540, 946);
+    // 7. Bottom Brand Deeplink CTA Pill
+    const deeplink = (currentDeckId && currentDeckId !== 'custom')
+        ? `agreesy.com/?deck=${currentDeckId}`
+        : 'agreesy.com';
+    ctx.font = '800 26px "Plus Jakarta Sans", -apple-system, sans-serif';
+    const ctaW = Math.max(320, ctx.measureText(deeplink).width + 76);
+    ctx.fillStyle = '#E05A3A';
+    ctx.beginPath();
+    ctx.roundRect(540 - ctaW / 2, 892, ctaW, 60, 30);
+    ctx.fill();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillText(deeplink, 540, 931);
 
     // 8. Export & Native Share (Fallback: PNG Download)
     canvas.toBlob(async (blob) => {
