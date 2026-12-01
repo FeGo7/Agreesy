@@ -1,4 +1,6 @@
 .env
 .env.*
+*gsc*.json
+*.credentials.json
 pinterest_assets/
 _combined.tmp.js
