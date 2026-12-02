@@ -1,0 +1,54 @@
+name: Social Auto-Post (Make Webhooks)
+
+on:
+  schedule:
+    # 17:30 UTC = 18:30 CET (optimal evening slot for Pinterest & Instagram)
+    - cron: '30 17 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Optional YYYY-MM-DD override (defaults to today UTC)'
+        required: false
+        default: ''
+
+jobs:
+  post-today:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Send today's queue entry to Make webhooks
+        env:
+          MAKE_WEBHOOK_PINTEREST: ${{ secrets.MAKE_WEBHOOK_PINTEREST }}
+          MAKE_WEBHOOK_INSTAGRAM: ${{ secrets.MAKE_WEBHOOK_INSTAGRAM }}
+          INPUT_DATE: ${{ github.event.inputs.date }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const queue = JSON.parse(fs.readFileSync("social_posts/queue.json", "utf8"));
+            const targetDate = process.env.INPUT_DATE?.trim() || new Date().toISOString().slice(0, 10);
+            const entry = queue.find(x => x.date === targetDate);
+            if (!entry) {
+              console.log("No post scheduled for " + targetDate + ". Skipping.");
+              process.exit(0);
+            }
+            console.log("Posting for " + targetDate + " (deck: " + entry.deck + ")");
+            async function send(name, url, payload) {
+              if (!url) throw new Error("Missing secret for " + name);
+              const res = await fetch(url, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload)
+              });
+              const text = await res.text();
+              console.log(name + ": " + res.status + " " + text);
+              if (!res.ok) throw new Error(name + " failed with " + res.status);
+            }
+            (async () => {
+              await send("PINTEREST_WEBHOOK", process.env.MAKE_WEBHOOK_PINTEREST, entry.pinterest);
+              await send("INSTAGRAM_WEBHOOK", process.env.MAKE_WEBHOOK_INSTAGRAM, entry.instagram);
+            })().catch(err => {
+              console.error(err);
+              process.exit(1);
+            });
+          '
