@@ -2559,7 +2559,9 @@ function updateWinnerAffiliateLinks(card) {
 
         // Check if this is a Round 2 card with an explicit targetType ('booking', 'gyg', 'amazon', 'prime')
         if (card.targetType === 'booking') {
-            actionBtn.href = `https://www.booking.com/searchresults.${store.bookingLang}.html?ss=${query}`;
+            actionBtn.href = (currentLang === 'en')
+                ? 'https://tatrck.com/h/0Hu30_ZC0V7N?model=cpa'
+                : `https://www.booking.com/searchresults.${store.bookingLang}.html?ss=${query}`;
             actionText.innerText = shortTitle
                 ? `${shortTitle} (${store.bookingDomain}) *`
                 : `${t.winnerCheckPrices || 'Angebote prüfen'} (${store.bookingDomain}) *`;
@@ -2636,7 +2638,9 @@ function updateWinnerAffiliateLinks(card) {
                 secondaryBtn.classList.remove('hidden');
             }
         } else if (cat === 'trips') {
-            actionBtn.href = `https://www.booking.com/searchresults.${store.bookingLang}.html?ss=${query}`;
+            actionBtn.href = (currentLang === 'en')
+                ? 'https://tatrck.com/h/0Hu30_ZC0V7N?model=cpa'
+                : `https://www.booking.com/searchresults.${store.bookingLang}.html?ss=${query}`;
             actionText.innerText = shortTitle
                 ? `${shortTitle} (${store.bookingDomain}) *`
                 : `${t.winnerCheckPrices || 'Reiseziele ansehen'} (${store.bookingDomain}) *`;
