@@ -35,12 +35,12 @@ const htmlInlined = htmlClean.replace(
 );
 writeFileSync('index.html', htmlInlined, 'utf8');
 
-console.log('4. Concatenating & minifying JS -> js/bundle.min.js (+ sourcemap) ...');
+console.log('4. Concatenating & minifying JS -> js/bundle.min.js ...');
 const combined = JS_FILES.map((f) => `/* === ${f} === */\n` + readFileSync(f, 'utf8')).join('\n;\n');
 writeFileSync('js/_combined.tmp.js', combined, 'utf8');
 try {
   execSync(
-    'npx --yes esbuild js/_combined.tmp.js --minify --sourcemap --outfile=js/bundle.min.js --target=es2020',
+    'npx --yes esbuild js/_combined.tmp.js --minify --outfile=js/bundle.min.js --target=es2020',
     { stdio: 'inherit' }
   );
 } finally {

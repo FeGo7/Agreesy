@@ -4,4 +4,7 @@
 *.credentials.json
 *backup-code*.txt
 pinterest_assets/
+scratch/
+*.zip
+*.map
 _combined.tmp.js
