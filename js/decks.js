@@ -797,52 +797,412 @@ const DECKS = {
         },
         "cards": [
             {
-                "id": 0, "emoji": "🥞", "bg": "from-amber-500 to-orange-600",
-                "tag": { "de": "Süß & Warm", "en": "Sweet & Warm", "es": "Dulce y Caliente", "fr": "Sucré & Chaud", "it": "Dolce e Caldo" },
-                "title": { "de": "Fluffy Pancakes & Waffeln", "en": "Fluffy Pancakes & Waffles", "es": "Tortitas y Gofres", "fr": "Pancakes & Gaufres", "it": "Pancakes e Waffle" },
-                "desc": { "de": "Mit Ahornsirup, frischen Beeren oder geschmolzener Schokolade.", "en": "With maple syrup, fresh berries, or melted chocolate.", "es": "Con sirope de arce, frutos rojos o chocolate fundido.", "fr": "Avec sirop d'érable, fruits rouges ou chocolat fondu.", "it": "Con sciroppo d'acero, frutti di bosco o cioccolato." }
+                "id": 0,
+                "emoji": "🥞",
+                "bg": "from-amber-500 to-orange-600",
+                "tag": {
+                    "de": "Süß & Warm",
+                    "en": "Sweet & Warm",
+                    "es": "Dulce y Caliente",
+                    "fr": "Sucré & Chaud",
+                    "it": "Dolce e Caldo"
+                },
+                "title": {
+                    "de": "Fluffy Pancakes & Waffeln",
+                    "en": "Fluffy Pancakes & Waffles",
+                    "es": "Tortitas y Gofres",
+                    "fr": "Pancakes & Gaufres",
+                    "it": "Pancakes e Waffle"
+                },
+                "desc": {
+                    "de": "Mit Ahornsirup, frischen Beeren oder geschmolzener Schokolade.",
+                    "en": "With maple syrup, fresh berries, or melted chocolate.",
+                    "es": "Con sirope de arce, frutos rojos o chocolate fundido.",
+                    "fr": "Avec sirop d'érable, fruits rouges ou chocolat fondu.",
+                    "it": "Con sciroppo d'acero, frutti di bosco o cioccolato."
+                }
             },
             {
-                "id": 1, "emoji": "🥐", "bg": "from-yellow-500 to-amber-700",
-                "tag": { "de": "Frisch vom Bäcker", "en": "Bakery Run", "es": "Recién Horneado", "fr": "Boulangerie", "it": "Dal Forno" },
-                "title": { "de": "Frische Croissants & Brötchen", "en": "Fresh Croissants & Bakery Run", "es": "Croissants y Pan Recién Hecho", "fr": "Croissants & Pains Frais", "it": "Cornetti e Pane Fresco" },
-                "desc": { "de": "Kurz zum Bäcker flitzen – Butter, Marmelade, Käse & Aufschnitt.", "en": "Quick bakery run – butter, jam, cheese, and warm rolls.", "es": "Pasar por la panadería: mantequilla, mermelada y queso.", "fr": "Un tour à la boulangerie : beurre, confiture et fromage.", "it": "Corsa in pasticceria: burro, marmellata e brioche calde." }
+                "id": 1,
+                "emoji": "🥐",
+                "bg": "from-yellow-500 to-amber-700",
+                "tag": {
+                    "de": "Frisch vom Bäcker",
+                    "en": "Bakery Run",
+                    "es": "Recién Horneado",
+                    "fr": "Boulangerie",
+                    "it": "Dal Forno"
+                },
+                "title": {
+                    "de": "Frische Croissants & Brötchen",
+                    "en": "Fresh Croissants & Bakery Run",
+                    "es": "Croissants y Pan Recién Hecho",
+                    "fr": "Croissants & Pains Frais",
+                    "it": "Cornetti e Pane Fresco"
+                },
+                "desc": {
+                    "de": "Kurz zum Bäcker flitzen – Butter, Marmelade, Käse & Aufschnitt.",
+                    "en": "Quick bakery run – butter, jam, cheese, and warm rolls.",
+                    "es": "Pasar por la panadería: mantequilla, mermelada y queso.",
+                    "fr": "Un tour à la boulangerie : beurre, confiture et fromage.",
+                    "it": "Corsa in pasticceria: burro, marmellata e brioche calde."
+                }
             },
             {
-                "id": 2, "emoji": "🍳", "bg": "from-emerald-600 to-teal-800",
-                "tag": { "de": "Herzhaft", "en": "Savory Classic", "es": "Salado", "fr": "Salé", "it": "Salato" },
-                "title": { "de": "Rührei, Shakshuka & Avocado-Brot", "en": "Eggs, Shakshuka & Avocado Toast", "es": "Huevos, Shakshuka y Tostadas", "fr": "Œufs, Shakshuka & Avocado Toast", "it": "Uova, Shakshuka e Avocado Toast" },
-                "desc": { "de": "Sättigend, proteinreich und in 12 Minuten auf dem Tisch.", "en": "Protein-packed, hearty, and ready in 12 minutes.", "es": "Nutritivo, sabroso y listo en 12 minutos.", "fr": "Gourmand, riche en protéines et prêt en 12 min.", "it": "Sostanzioso, proteico e pronto in 12 minuti." }
+                "id": 2,
+                "emoji": "🍳",
+                "bg": "from-emerald-600 to-teal-800",
+                "tag": {
+                    "de": "Herzhaft",
+                    "en": "Savory Classic",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Rührei, Shakshuka & Avocado-Brot",
+                    "en": "Eggs, Shakshuka & Avocado Toast",
+                    "es": "Huevos, Shakshuka y Tostadas",
+                    "fr": "Œufs, Shakshuka & Avocado Toast",
+                    "it": "Uova, Shakshuka e Avocado Toast"
+                },
+                "desc": {
+                    "de": "Sättigend, proteinreich und in 12 Minuten auf dem Tisch.",
+                    "en": "Protein-packed, hearty, and ready in 12 minutes.",
+                    "es": "Nutritivo, sabroso y listo en 12 minutos.",
+                    "fr": "Gourmand, riche en protéines et prêt en 12 min.",
+                    "it": "Sostanzioso, proteico e pronto in 12 minuti."
+                }
             },
             {
-                "id": 3, "emoji": "🥣", "bg": "from-rose-500 to-pink-700",
-                "tag": { "de": "Leicht & Frisch", "en": "Light & Fresh", "es": "Ligero y Fresco", "fr": "Léger & Frais", "it": "Leggero e Fresco" },
-                "title": { "de": "Smoothie Bowl, Porridge & Müsli", "en": "Smoothie Bowl, Porridge & Granola", "es": "Smoothie Bowl, Porridge y Muesli", "fr": "Smoothie Bowl, Porridge & Granola", "it": "Smoothie Bowl, Porridge e Muesli" },
-                "desc": { "de": "Mit Joghurt, knusprigem Granola, Banane und Nussmus.", "en": "Topped with yogurt, crunchy granola, banana, and nut butter.", "es": "Con yogur, granola crujiente, plátano y crema de frutos secos.", "fr": "Avec yaourt, granola croquant, banane et purée d'amande.", "it": "Con yogurt, granola croccante, banana e frutta secca." }
+                "id": 3,
+                "emoji": "🥣",
+                "bg": "from-rose-500 to-pink-700",
+                "tag": {
+                    "de": "Leicht & Frisch",
+                    "en": "Light & Fresh",
+                    "es": "Ligero y Fresco",
+                    "fr": "Léger & Frais",
+                    "it": "Leggero e Fresco"
+                },
+                "title": {
+                    "de": "Smoothie Bowl, Porridge & Müsli",
+                    "en": "Smoothie Bowl, Porridge & Granola",
+                    "es": "Smoothie Bowl, Porridge y Muesli",
+                    "fr": "Smoothie Bowl, Porridge & Granola",
+                    "it": "Smoothie Bowl, Porridge e Muesli"
+                },
+                "desc": {
+                    "de": "Mit Joghurt, knusprigem Granola, Banane und Nussmus.",
+                    "en": "Topped with yogurt, crunchy granola, banana, and nut butter.",
+                    "es": "Con yogur, granola crujiente, plátano y crema de frutos secos.",
+                    "fr": "Avec yaourt, granola croquant, banane et purée d'amande.",
+                    "it": "Con yogurt, granola croccante, banana e frutta secca."
+                }
             },
             {
-                "id": 4, "emoji": "🥪", "bg": "from-sky-600 to-blue-800",
-                "tag": { "de": "Auf die Hand", "en": "Handheld", "es": "Para Llevar", "fr": "Sur le Pouce", "it": "Al Volo" },
-                "title": { "de": "Herzhafte Bagels & Stullen", "en": "Loaded Bagels & Sandwiches", "es": "Bagels y Tostadas Rellenas", "fr": "Bagels & Tartines Garnies", "it": "Bagel e Toast Farciti" },
-                "desc": { "de": "Mit Frischkäse, Lachs, Putenbrust oder gegrilltem Gemüse.", "en": "With cream cheese, smoked salmon, egg, or roasted veggies.", "es": "Con queso crema, salmón, huevo o verduras asadas.", "fr": "Avec fromage frais, saumon fumé, œuf ou légumes grillés.", "it": "Con formaggio spalmabile, salmone, uovo o verdure." }
+                "id": 4,
+                "emoji": "🥪",
+                "bg": "from-sky-600 to-blue-800",
+                "tag": {
+                    "de": "Auf die Hand",
+                    "en": "Handheld",
+                    "es": "Para Llevar",
+                    "fr": "Sur le Pouce",
+                    "it": "Al Volo"
+                },
+                "title": {
+                    "de": "Herzhafte Bagels & Stullen",
+                    "en": "Loaded Bagels & Sandwiches",
+                    "es": "Bagels y Tostadas Rellenas",
+                    "fr": "Bagels & Tartines Garnies",
+                    "it": "Bagel e Toast Farciti"
+                },
+                "desc": {
+                    "de": "Mit Frischkäse, Lachs, Putenbrust oder gegrilltem Gemüse.",
+                    "en": "With cream cheese, smoked salmon, egg, or roasted veggies.",
+                    "es": "Con queso crema, salmón, huevo o verduras asadas.",
+                    "fr": "Avec fromage frais, saumon fumé, œuf ou légumes grillés.",
+                    "it": "Con formaggio spalmabile, salmone, uovo o verdure."
+                }
             },
             {
-                "id": 5, "emoji": "☕", "bg": "from-stone-700 to-stone-900",
-                "tag": { "de": "Ausgehen", "en": "Go Out", "es": "Salir a Desayunar", "fr": "Sortir au Café", "it": "Al Bar" },
-                "title": { "de": "Im Lieblingscafé brunchen gehen", "en": "Brunch Out at a Cozy Café", "es": "Ir de Brunch a una Cafetería", "fr": "Bruncher dans un Café Cosy", "it": "Brunch Fuori al Bar" },
-                "desc": { "de": "Cappuccino, Eggs Benedict & Co. – ohne selbst abzuwaschen.", "en": "Specialty coffee, Eggs Benedict & zero dishes to wash.", "es": "Buen café, huevos benedictinos y cero platos por fregar.", "fr": "Bon café, œufs Bénédicte et zéro vaisselle à faire.", "it": "Cappuccino speciale, uova Benedict e zero piatti." }
+                "id": 5,
+                "emoji": "☕",
+                "bg": "from-stone-700 to-stone-900",
+                "tag": {
+                    "de": "Ausgehen",
+                    "en": "Go Out",
+                    "es": "Salir a Desayunar",
+                    "fr": "Sortir au Café",
+                    "it": "Al Bar"
+                },
+                "title": {
+                    "de": "Im Lieblingscafé brunchen gehen",
+                    "en": "Brunch Out at a Cozy Café",
+                    "es": "Ir de Brunch a una Cafetería",
+                    "fr": "Bruncher dans un Café Cosy",
+                    "it": "Brunch Fuori al Bar"
+                },
+                "desc": {
+                    "de": "Cappuccino, Eggs Benedict & Co. – ohne selbst abzuwaschen.",
+                    "en": "Specialty coffee, Eggs Benedict & zero dishes to wash.",
+                    "es": "Buen café, huevos benedictinos y cero platos por fregar.",
+                    "fr": "Bon café, œufs Bénédicte et zéro vaisselle à faire.",
+                    "it": "Cappuccino speciale, uova Benedict e zero piatti."
+                }
             },
             {
-                "id": 6, "emoji": "🥖", "bg": "from-orange-600 to-red-800",
-                "tag": { "de": "Gemütlich", "en": "Slow Morning", "es": "Sin Prisas", "fr": "Matinée Douce", "it": "Colazione Lenta" },
-                "title": { "de": "Großer Sonntags-Brunch am Tisch", "en": "Big Table Brunch Spread", "es": "Gran Brunch en Casa", "fr": "Grand Brunch à Table", "it": "Grande Brunch in Casa" },
-                "desc": { "de": "Alles auf den Tisch: Obst, Käseplatte, O-Saft, Aufbackbrötchen & Ei.", "en": "Everything on the table: fruit, cheese, fresh juice, rolls & eggs.", "es": "De todo en la mesa: fruta, queso, zumo natural y huevos.", "fr": "Tout sur la table : fruits, fromage, jus frais et œufs.", "it": "Tutto in tavola: frutta, formaggi, spremuta e uova." }
+                "id": 6,
+                "emoji": "🥖",
+                "bg": "from-orange-600 to-red-800",
+                "tag": {
+                    "de": "Gemütlich",
+                    "en": "Slow Morning",
+                    "es": "Sin Prisas",
+                    "fr": "Matinée Douce",
+                    "it": "Colazione Lenta"
+                },
+                "title": {
+                    "de": "Großer Sonntags-Brunch am Tisch",
+                    "en": "Big Table Brunch Spread",
+                    "es": "Gran Brunch en Casa",
+                    "fr": "Grand Brunch à Table",
+                    "it": "Grande Brunch in Casa"
+                },
+                "desc": {
+                    "de": "Alles auf den Tisch: Obst, Käseplatte, O-Saft, Aufbackbrötchen & Ei.",
+                    "en": "Everything on the table: fruit, cheese, fresh juice, rolls & eggs.",
+                    "es": "De todo en la mesa: fruta, queso, zumo natural y huevos.",
+                    "fr": "Tout sur la table : fruits, fromage, jus frais et œufs.",
+                    "it": "Tutto in tavola: frutta, formaggi, spremuta e uova."
+                }
             },
             {
-                "id": 7, "emoji": "🧁", "bg": "from-fuchsia-600 to-purple-800",
-                "tag": { "de": "Blitz-Start", "en": "Quick Bite", "es": "Rápido", "fr": "Express", "it": "Veloce" },
-                "title": { "de": "Schneller Kaffee & Teilchen to go", "en": "Quick Coffee & Pastry to Go", "es": "Café Rápido y Bollería", "fr": "Café & Viennoiserie Express", "it": "Caffè e Brioche al Volo" },
-                "desc": { "de": "Kein großes Tamtam – Wachmacher und was Kleines auf die Hand.", "en": "Keep it simple – good coffee and a sweet bite in 5 minutes.", "es": "Sin complicaciones: un buen café y algo dulce en 5 minutos.", "fr": "Simple et efficace : un bon café et une gourmandise en 5 min.", "it": "Senza complicazioni: caffè e dolce in 5 minuti." }
+                "id": 7,
+                "emoji": "🧁",
+                "bg": "from-fuchsia-600 to-purple-800",
+                "tag": {
+                    "de": "Blitz-Start",
+                    "en": "Quick Bite",
+                    "es": "Rápido",
+                    "fr": "Express",
+                    "it": "Veloce"
+                },
+                "title": {
+                    "de": "Schneller Kaffee & Teilchen to go",
+                    "en": "Quick Coffee & Pastry to Go",
+                    "es": "Café Rápido y Bollería",
+                    "fr": "Café & Viennoiserie Express",
+                    "it": "Caffè e Brioche al Volo"
+                },
+                "desc": {
+                    "de": "Kein großes Tamtam – Wachmacher und was Kleines auf die Hand.",
+                    "en": "Keep it simple – good coffee and a sweet bite in 5 minutes.",
+                    "es": "Sin complicaciones: un buen café y algo dulce en 5 minutos.",
+                    "fr": "Simple et efficace : un bon café et une gourmandise en 5 min.",
+                    "it": "Senza complicazioni: caffè e dolce in 5 minuti."
+                }
+            },
+            {
+                "id": 8,
+                "emoji": "🥑",
+                "tag": {
+                    "de": "Herzhaft",
+                    "en": "Savory",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Avocado-Toast & Pochiertes Ei",
+                    "en": "Avocado Toast & Poached Egg",
+                    "es": "Tostada de Aguacate",
+                    "fr": "Toast Avocat & Œuf",
+                    "it": "Toast Avocado e Uovo"
+                },
+                "desc": {
+                    "de": "Knuspriges Sauerteigbrot mit Chili & Limette",
+                    "en": "Crispy sourdough with chili flakes & lime",
+                    "es": "Pan crujiente con chile y lima",
+                    "fr": "Pain au levain, piment et citron vert",
+                    "it": "Pane croccante con lime e peperoncino"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🥐",
+                "tag": {
+                    "de": "Süß",
+                    "en": "Sweet",
+                    "es": "Dulce",
+                    "fr": "Sucré",
+                    "it": "Dolce"
+                },
+                "title": {
+                    "de": "Zimtschnecken & Cappuccino",
+                    "en": "Cinnamon Rolls & Cappuccino",
+                    "es": "Rollos de Canela",
+                    "fr": "Roulés à la Cannelle",
+                    "it": "Girelle alla Cannella"
+                },
+                "desc": {
+                    "de": "Warm aus dem Ofen mit feinem Frosting",
+                    "en": "Warm from the oven with cream icing",
+                    "es": "Recién horneados y glaseados",
+                    "fr": "Tout chauds avec glaçage léger",
+                    "it": "Appena sfornate con glassa"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🥣",
+                "tag": {
+                    "de": "Leicht",
+                    "en": "Light",
+                    "es": "Ligero",
+                    "fr": "Léger",
+                    "it": "Leggero"
+                },
+                "title": {
+                    "de": "Açaí- & Beeren-Bowl",
+                    "en": "Açaí & Berry Bowl",
+                    "es": "Bol de Açaí y Frutos Rojos",
+                    "fr": "Bol Açaí & Baies",
+                    "it": "Bowl Açaí e Frutti di Bosco"
+                },
+                "desc": {
+                    "de": "Mit knusprigem Granola, Banane & Chiasamen",
+                    "en": "With crunchy granola, banana & chia",
+                    "es": "Con granola crujiente, plátano y chía",
+                    "fr": "Avec granola croquant et banane",
+                    "it": "Con granola croccante e banana"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🍳",
+                "tag": {
+                    "de": "Würzig",
+                    "en": "Spicy",
+                    "es": "Especiado",
+                    "fr": "Épicé",
+                    "it": "Speziato"
+                },
+                "title": {
+                    "de": "Shakshuka aus der Pfanne",
+                    "en": "Skillet Shakshuka",
+                    "es": "Shakshuka a la Sartén",
+                    "fr": "Shakshuka Poêlée",
+                    "it": "Shakshuka in Padella"
+                },
+                "desc": {
+                    "de": "Tomaten, Paprika & Eier mit warmem Fladenbrot",
+                    "en": "Simmered tomatoes, peppers & warm pita",
+                    "es": "Tomate especiado con huevo y pan pita",
+                    "fr": "Tomates mijotées, œufs et pain pita",
+                    "it": "Pomodori speziati, uova e pane pita"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🧀",
+                "tag": {
+                    "de": "Klassiker",
+                    "en": "Classic",
+                    "es": "Clásico",
+                    "fr": "Classique",
+                    "it": "Classico"
+                },
+                "title": {
+                    "de": "Brötchenkorb & Käseauswahl",
+                    "en": "Bakery Rolls & Cheese Board",
+                    "es": "Panecillos y Tabla de Quesos",
+                    "fr": "Petits Pains & Fromages",
+                    "it": "Panini e Tagliere di Formaggi"
+                },
+                "desc": {
+                    "de": "Frische Semmeln, Butter, Camembert & Trauben",
+                    "en": "Fresh rolls, brie, gouda & sweet grapes",
+                    "es": "Panecillos recién hechos y quesos",
+                    "fr": "Pains frais, brie et raisins",
+                    "it": "Panini caldi, formaggi e uva"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🥪",
+                "tag": {
+                    "de": "Herzhaft",
+                    "en": "Savory",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Bagel mit Lachs & Frischkäse",
+                    "en": "Smoked Salmon Cream Cheese Bagel",
+                    "es": "Bagel de Salmón y Queso",
+                    "fr": "Bagel Saumon & Cream Cheese",
+                    "it": "Bagel Salmone e Formaggio"
+                },
+                "desc": {
+                    "de": "Mit Kapern, Dill und roter Zwiebel",
+                    "en": "With capers, fresh dill & red onion",
+                    "es": "Con alcaparras, eneldo y cebolla roja",
+                    "fr": "Avec câpres, aneth et oignon rouge",
+                    "it": "Con capperi, aneto e cipolla rossa"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🍓",
+                "tag": {
+                    "de": "Süß",
+                    "en": "Sweet",
+                    "es": "Dulce",
+                    "fr": "Sucré",
+                    "it": "Dolce"
+                },
+                "title": {
+                    "de": "French Toast mit Beeren",
+                    "en": "Brioche French Toast & Berries",
+                    "es": "Tostadas Francesas",
+                    "fr": "Pain Perdu aux Fruits",
+                    "it": "French Toast ai Frutti"
+                },
+                "desc": {
+                    "de": "Karamellisiertes Brioche mit Ahornsirup",
+                    "en": "Caramelized brioche with maple syrup",
+                    "es": "Brioche dorado con sirope de arce",
+                    "fr": "Brioche dorée au sirop d’érable",
+                    "it": "Brioche dorata con sciroppo d’acero"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "☕",
+                "tag": {
+                    "de": "Herzhaft",
+                    "en": "Savory",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Frühstücks-Burrito",
+                    "en": "Loaded Breakfast Burrito",
+                    "es": "Burrito de Desayuno",
+                    "fr": "Burrito du Matin",
+                    "it": "Burrito per Colazione"
+                },
+                "desc": {
+                    "de": "Rührei, Bohnen, Käse & Salsa im Wrap",
+                    "en": "Scrambled eggs, beans, cheese & salsa",
+                    "es": "Huevos revueltos, queso y salsa",
+                    "fr": "Œufs brouillés, fromage et salsa",
+                    "it": "Uova strapazzate, formaggio e salsa"
+                }
             }
         ]
     },
@@ -868,52 +1228,412 @@ const DECKS = {
         },
         "cards": [
             {
-                "id": 0, "emoji": "🥗", "bg": "from-emerald-600 to-green-800",
-                "tag": { "de": "Leicht & Knackig", "en": "Light & Crisp", "es": "Ligero y Fresco", "fr": "Léger & Frais", "it": "Leggero e Fresco" },
-                "title": { "de": "Bunte Bowl oder frischer Salat", "en": "Fresh Poke Bowl or Crispy Salad", "es": "Bowl Fresco o Ensalada Completa", "fr": "Poke Bowl ou Salade Croquante", "it": "Poke Bowl o Insalatona" },
-                "desc": { "de": "Macht satt ohne Mittagstief – mit Avocado, Feta oder Hähnchen.", "en": "Filling without the afternoon slump – avocado, feta, or chicken.", "es": "Saciante sin pesadez: con aguacate, queso o pollo.", "fr": "Rassasiant sans coup de barre : avocat, feta ou poulet.", "it": "Sazia senza appesantire: avocado, feta o pollo." }
+                "id": 0,
+                "emoji": "🥗",
+                "bg": "from-emerald-600 to-green-800",
+                "tag": {
+                    "de": "Leicht & Knackig",
+                    "en": "Light & Crisp",
+                    "es": "Ligero y Fresco",
+                    "fr": "Léger & Frais",
+                    "it": "Leggero e Fresco"
+                },
+                "title": {
+                    "de": "Bunte Bowl oder frischer Salat",
+                    "en": "Fresh Poke Bowl or Crispy Salad",
+                    "es": "Bowl Fresco o Ensalada Completa",
+                    "fr": "Poke Bowl ou Salade Croquante",
+                    "it": "Poke Bowl o Insalatona"
+                },
+                "desc": {
+                    "de": "Macht satt ohne Mittagstief – mit Avocado, Feta oder Hähnchen.",
+                    "en": "Filling without the afternoon slump – avocado, feta, or chicken.",
+                    "es": "Saciante sin pesadez: con aguacate, queso o pollo.",
+                    "fr": "Rassasiant sans coup de barre : avocat, feta ou poulet.",
+                    "it": "Sazia senza appesantire: avocado, feta o pollo."
+                }
             },
             {
-                "id": 1, "emoji": "🥪", "bg": "from-amber-600 to-orange-700",
-                "tag": { "de": "10 Min Pause", "en": "10-Min Break", "es": "Pausa de 10 min", "fr": "Pause 10 min", "it": "Pausa 10 min" },
-                "title": { "de": "Warmes Panini, Sandwich oder Bagel", "en": "Warm Panini, Club Sandwich or Bagel", "es": "Panini Caliente o Sándwich Club", "fr": "Panini Chaud, Club ou Bagel", "it": "Panino Caldo, Club o Bagel" },
-                "desc": { "de": "Außen knusprig getoastet, innen geschmolzener Käse & frische Sauce.", "en": "Crispy toasted outside with melted cheese and crisp greens.", "es": "Tostado por fuera con queso fundido y salsa fresca.", "fr": "Croustillant à l'extérieur, fromage fondant à l'intérieur.", "it": "Croccante fuori, formaggio fuso e salse dentro." }
+                "id": 1,
+                "emoji": "🥪",
+                "bg": "from-amber-600 to-orange-700",
+                "tag": {
+                    "de": "10 Min Pause",
+                    "en": "10-Min Break",
+                    "es": "Pausa de 10 min",
+                    "fr": "Pause 10 min",
+                    "it": "Pausa 10 min"
+                },
+                "title": {
+                    "de": "Warmes Panini, Sandwich oder Bagel",
+                    "en": "Warm Panini, Club Sandwich or Bagel",
+                    "es": "Panini Caliente o Sándwich Club",
+                    "fr": "Panini Chaud, Club ou Bagel",
+                    "it": "Panino Caldo, Club o Bagel"
+                },
+                "desc": {
+                    "de": "Außen knusprig getoastet, innen geschmolzener Käse & frische Sauce.",
+                    "en": "Crispy toasted outside with melted cheese and crisp greens.",
+                    "es": "Tostado por fuera con queso fundido y salsa fresca.",
+                    "fr": "Croustillant à l'extérieur, fromage fondant à l'intérieur.",
+                    "it": "Croccante fuori, formaggio fuso e salse dentro."
+                }
             },
             {
-                "id": 2, "emoji": "🍜", "bg": "from-red-600 to-rose-800",
-                "tag": { "de": "Warm & Würzig", "en": "Warm & Savory", "es": "Caliente", "fr": "Chaud & Épicé", "it": "Caldo e Saporito" },
-                "title": { "de": "Ramen, Pho oder schnelle Suppe", "en": "Ramen, Pho or Noodle Soup", "es": "Ramen, Pho o Sopa Caliente", "fr": "Ramen, Pho ou Soupe de Nouilles", "it": "Ramen, Pho o Zuppa Calda" },
-                "desc": { "de": "Wohltuende Brühe, Nudeln und frische Kräuter – perfekt zwischendurch.", "en": "Comforting broth, noodles, and herbs – hits the spot.", "es": "Caldo reconfortante, fideos y hierbas frescas.", "fr": "Bouillon réconfortant, nouilles et herbes fraîches.", "it": "Brodo caldo, noodles ed erbe fresche." }
+                "id": 2,
+                "emoji": "🍜",
+                "bg": "from-red-600 to-rose-800",
+                "tag": {
+                    "de": "Warm & Würzig",
+                    "en": "Warm & Savory",
+                    "es": "Caliente",
+                    "fr": "Chaud & Épicé",
+                    "it": "Caldo e Saporito"
+                },
+                "title": {
+                    "de": "Ramen, Pho oder schnelle Suppe",
+                    "en": "Ramen, Pho or Noodle Soup",
+                    "es": "Ramen, Pho o Sopa Caliente",
+                    "fr": "Ramen, Pho ou Soupe de Nouilles",
+                    "it": "Ramen, Pho o Zuppa Calda"
+                },
+                "desc": {
+                    "de": "Wohltuende Brühe, Nudeln und frische Kräuter – perfekt zwischendurch.",
+                    "en": "Comforting broth, noodles, and herbs – hits the spot.",
+                    "es": "Caldo reconfortante, fideos y hierbas frescas.",
+                    "fr": "Bouillon réconfortant, nouilles et herbes fraîches.",
+                    "it": "Brodo caldo, noodles ed erbe fresche."
+                }
             },
             {
-                "id": 3, "emoji": "🌯", "bg": "from-teal-600 to-cyan-800",
-                "tag": { "de": "Schnell & Satt", "en": "Fast & Filling", "es": "Rápido", "fr": "Rapide", "it": "Veloce" },
-                "title": { "de": "Wraps, Burrito oder Falafel-Tasche", "en": "Wraps, Burrito or Falafel Pocket", "es": "Wrap, Burrito o Falafel", "fr": "Wrap, Burrito ou Falafel", "it": "Wrap, Burrito o Falafel" },
-                "desc": { "de": "Praktisch am Schreibtisch oder unterwegs – knusprig und würzig.", "en": "Easy to eat at your desk or on the go.", "es": "Cómodo, sabroso y perfecto para seguir el día.", "fr": "Pratique au bureau ou à emporter.", "it": "Pratico in pausa pranzo o da asporto." }
+                "id": 3,
+                "emoji": "🌯",
+                "bg": "from-teal-600 to-cyan-800",
+                "tag": {
+                    "de": "Schnell & Satt",
+                    "en": "Fast & Filling",
+                    "es": "Rápido",
+                    "fr": "Rapide",
+                    "it": "Veloce"
+                },
+                "title": {
+                    "de": "Wraps, Burrito oder Falafel-Tasche",
+                    "en": "Wraps, Burrito or Falafel Pocket",
+                    "es": "Wrap, Burrito o Falafel",
+                    "fr": "Wrap, Burrito ou Falafel",
+                    "it": "Wrap, Burrito o Falafel"
+                },
+                "desc": {
+                    "de": "Praktisch am Schreibtisch oder unterwegs – knusprig und würzig.",
+                    "en": "Easy to eat at your desk or on the go.",
+                    "es": "Cómodo, sabroso y perfecto para seguir el día.",
+                    "fr": "Pratique au bureau ou à emporter.",
+                    "it": "Pratico in pausa pranzo o da asporto."
+                }
             },
             {
-                "id": 4, "emoji": "🍝", "bg": "from-orange-500 to-red-700",
-                "tag": { "de": "15 Min Küche", "en": "15-Min Cook", "es": "15 min en casa", "fr": "Cuisine 15 min", "it": "15 min in cucina" },
-                "title": { "de": "Schnelle 15-Minuten-Pasta", "en": "Quick 15-Minute Lunch Pasta", "es": "Pasta Rápida de 15 Minutos", "fr": "Pâtes Express en 15 Minutes", "it": "Pasta Veloce 15 Minuti" },
-                "desc": { "de": "Aglio e Olio, Pesto oder Tomaten-Mozzarella – ohne Aufwand.", "en": "Aglio e olio, pesto, or tomato-mozzarella – effortless.", "es": "Aglio e olio, pesto o tomate y mozzarella.", "fr": "Aglio e olio, pesto ou tomate-mozzarella.", "it": "Aglio e olio, pesto o pomodoro e mozzarella." }
+                "id": 4,
+                "emoji": "🍝",
+                "bg": "from-orange-500 to-red-700",
+                "tag": {
+                    "de": "15 Min Küche",
+                    "en": "15-Min Cook",
+                    "es": "15 min en casa",
+                    "fr": "Cuisine 15 min",
+                    "it": "15 min in cucina"
+                },
+                "title": {
+                    "de": "Schnelle 15-Minuten-Pasta",
+                    "en": "Quick 15-Minute Lunch Pasta",
+                    "es": "Pasta Rápida de 15 Minutos",
+                    "fr": "Pâtes Express en 15 Minutes",
+                    "it": "Pasta Veloce 15 Minuti"
+                },
+                "desc": {
+                    "de": "Aglio e Olio, Pesto oder Tomaten-Mozzarella – ohne Aufwand.",
+                    "en": "Aglio e olio, pesto, or tomato-mozzarella – effortless.",
+                    "es": "Aglio e olio, pesto o tomate y mozzarella.",
+                    "fr": "Aglio e olio, pesto ou tomate-mozzarella.",
+                    "it": "Aglio e olio, pesto o pomodoro e mozzarella."
+                }
             },
             {
-                "id": 5, "emoji": "🍛", "bg": "from-yellow-600 to-amber-800",
-                "tag": { "de": "Soulfood", "en": "Comfort Lunch", "es": "Reconfortante", "fr": "Gourmand", "it": "Gusto Pieno" },
-                "title": { "de": "Warmes Curry oder Reisgericht", "en": "Warm Curry or Rice Bowl", "es": "Curry Caliente o Arroz Salteado", "fr": "Curry Chaud ou Bol de Riz", "it": "Curry Caldo o Riso Saltato" },
-                "desc": { "de": "Cremiges Kokos-Curry oder gebratener Reis mit knackigem Gemüse.", "en": "Creamy coconut curry or wok fried rice with veggies.", "es": "Curry cremoso de coco o arroz salteado con verduras.", "fr": "Curry crémeux ou riz sauté aux légumes.", "it": "Curry cremoso o riso saltato con verdure." }
+                "id": 5,
+                "emoji": "🍛",
+                "bg": "from-yellow-600 to-amber-800",
+                "tag": {
+                    "de": "Soulfood",
+                    "en": "Comfort Lunch",
+                    "es": "Reconfortante",
+                    "fr": "Gourmand",
+                    "it": "Gusto Pieno"
+                },
+                "title": {
+                    "de": "Warmes Curry oder Reisgericht",
+                    "en": "Warm Curry or Rice Bowl",
+                    "es": "Curry Caliente o Arroz Salteado",
+                    "fr": "Curry Chaud ou Bol de Riz",
+                    "it": "Curry Caldo o Riso Saltato"
+                },
+                "desc": {
+                    "de": "Cremiges Kokos-Curry oder gebratener Reis mit knackigem Gemüse.",
+                    "en": "Creamy coconut curry or wok fried rice with veggies.",
+                    "es": "Curry cremoso de coco o arroz salteado con verduras.",
+                    "fr": "Curry crémeux ou riz sauté aux légumes.",
+                    "it": "Curry cremoso o riso saltato con verdure."
+                }
             },
             {
-                "id": 6, "emoji": "🍕", "bg": "from-rose-600 to-orange-700",
-                "tag": { "de": "Gönnung", "en": "Treat", "es": "Capricho", "fr": "Plaisir", "it": "Sfizio" },
-                "title": { "de": "Pizza-Slice oder Flammkuchen", "en": "Pizza Slice or Crispy Flatbread", "es": "Porción de Pizza o Tarte Flambée", "fr": "Part de Pizza ou Flammekueche", "it": "Pizza al Taglio o Focaccia" },
-                "desc": { "de": "Schnell auf die Hand oder fix im Ofen gebacken.", "en": "Quick slice on the go or crispy from the oven.", "es": "Rápido para llevar o crujiente al horno.", "fr": "Rapide à emporter ou croustillant au four.", "it": "Veloce al taglio o croccante al forno." }
+                "id": 6,
+                "emoji": "🍕",
+                "bg": "from-rose-600 to-orange-700",
+                "tag": {
+                    "de": "Gönnung",
+                    "en": "Treat",
+                    "es": "Capricho",
+                    "fr": "Plaisir",
+                    "it": "Sfizio"
+                },
+                "title": {
+                    "de": "Pizza-Slice oder Flammkuchen",
+                    "en": "Pizza Slice or Crispy Flatbread",
+                    "es": "Porción de Pizza o Tarte Flambée",
+                    "fr": "Part de Pizza ou Flammekueche",
+                    "it": "Pizza al Taglio o Focaccia"
+                },
+                "desc": {
+                    "de": "Schnell auf die Hand oder fix im Ofen gebacken.",
+                    "en": "Quick slice on the go or crispy from the oven.",
+                    "es": "Rápido para llevar o crujiente al horno.",
+                    "fr": "Rapide à emporter ou croustillant au four.",
+                    "it": "Veloce al taglio o croccante al forno."
+                }
             },
             {
-                "id": 7, "emoji": "🍚", "bg": "from-indigo-600 to-slate-800",
-                "tag": { "de": "Außer Haus", "en": "Local Spot", "es": "Menú del Día", "fr": "À Emporter", "it": "Fuori Casa" },
-                "title": { "de": "Mittagstisch / Imbiss um die Ecke", "en": "Local Lunch Special / Takeout", "es": "Menú del Día / Comida para Llevar", "fr": "Plat du Jour / Traiteur du Coin", "it": "Menù del Giorno / Takeaway" },
-                "desc": { "de": "Kurz frische Luft schnappen und was Warmes mitbringen.", "en": "Step out for fresh air and grab a fresh lunch special.", "es": "Salir a tomar el aire y traer algo rico.", "fr": "Prendre l'air et ramener un bon plat chaud.", "it": "Prendere aria fresca e portare via qualcosa di buono." }
+                "id": 7,
+                "emoji": "🍚",
+                "bg": "from-indigo-600 to-slate-800",
+                "tag": {
+                    "de": "Außer Haus",
+                    "en": "Local Spot",
+                    "es": "Menú del Día",
+                    "fr": "À Emporter",
+                    "it": "Fuori Casa"
+                },
+                "title": {
+                    "de": "Mittagstisch / Imbiss um die Ecke",
+                    "en": "Local Lunch Special / Takeout",
+                    "es": "Menú del Día / Comida para Llevar",
+                    "fr": "Plat du Jour / Traiteur du Coin",
+                    "it": "Menù del Giorno / Takeaway"
+                },
+                "desc": {
+                    "de": "Kurz frische Luft schnappen und was Warmes mitbringen.",
+                    "en": "Step out for fresh air and grab a fresh lunch special.",
+                    "es": "Salir a tomar el aire y traer algo rico.",
+                    "fr": "Prendre l'air et ramener un bon plat chaud.",
+                    "it": "Prendere aria fresca e portare via qualcosa di buono."
+                }
+            },
+            {
+                "id": 8,
+                "emoji": "🍜",
+                "tag": {
+                    "de": "Warm",
+                    "en": "Warm",
+                    "es": "Caliente",
+                    "fr": "Chaud",
+                    "it": "Caldo"
+                },
+                "title": {
+                    "de": "Schnelle Ramen-Suppe",
+                    "en": "Quick Ramen Bowl",
+                    "es": "Ramen Rápido",
+                    "fr": "Bol de Ramen Express",
+                    "it": "Ramen Veloce"
+                },
+                "desc": {
+                    "de": "Würzige Brühe mit Ei, Nudeln & Frühlingszwiebeln",
+                    "en": "Rich broth with soft egg & noodles",
+                    "es": "Caldo sabroso con huevo y fideos",
+                    "fr": "Bouillon parfumé, œuf et nouilles",
+                    "it": "Brodo saporito con uovo e noodles"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🥙",
+                "tag": {
+                    "de": "Frisch",
+                    "en": "Fresh",
+                    "es": "Fresco",
+                    "fr": "Frais",
+                    "it": "Fresco"
+                },
+                "title": {
+                    "de": "Falafel-Wrap mit Hummus",
+                    "en": "Falafel & Hummus Wrap",
+                    "es": "Wrap de Falafel y Hummus",
+                    "fr": "Wrap Falafel & Houmous",
+                    "it": "Wrap Falafel e Hummus"
+                },
+                "desc": {
+                    "de": "Knusprige Kichererbsenbällchen & Tahini-Soße",
+                    "en": "Crispy falafel, pickled veggies & tahini",
+                    "es": "Falafel crujiente con salsa tahini",
+                    "fr": "Falafels croustillants et sauce tahini",
+                    "it": "Falafel croccanti con salsa tahina"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🍣",
+                "tag": {
+                    "de": "Leicht",
+                    "en": "Light",
+                    "es": "Ligero",
+                    "fr": "Léger",
+                    "it": "Leggero"
+                },
+                "title": {
+                    "de": "Poke Bowl mit Lachs oder Tofu",
+                    "en": "Salmon or Tofu Poke Bowl",
+                    "es": "Poke Bowl de Salmón o Tofu",
+                    "fr": "Poke Bowl Saumon ou Tofu",
+                    "it": "Poke Bowl Salmone o Tofu"
+                },
+                "desc": {
+                    "de": "Reis, Edamame, Mango, Gurke & Sesamdressing",
+                    "en": "Sushi rice, edamame, mango & sesame",
+                    "es": "Arroz, edamame, mango y sésamo",
+                    "fr": "Riz, edamame, mangue et sésame",
+                    "it": "Riso, edamame, mango e sesamo"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🍝",
+                "tag": {
+                    "de": "Sattmacher",
+                    "en": "Hearty",
+                    "es": "Contundente",
+                    "fr": "Généreux",
+                    "it": "Sostanzioso"
+                },
+                "title": {
+                    "de": "Pasta Pesto & Kirschtomaten",
+                    "en": "Pesto Pasta & Cherry Tomatoes",
+                    "es": "Pasta al Pesto y Cherry",
+                    "fr": "Pâtes au Pesto & Tomates",
+                    "it": "Pasta al Pesto e Pomodorini"
+                },
+                "desc": {
+                    "de": "In 12 Minuten fertig, mit frischem Parmesan",
+                    "en": "Ready in 12 mins with shaved parmesan",
+                    "es": "Lista en 12 min con parmesano",
+                    "fr": "Prêt en 12 min avec parmesan",
+                    "it": "Pronta in 12 min con parmigiano"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🍲",
+                "tag": {
+                    "de": "Warm",
+                    "en": "Warm",
+                    "es": "Caliente",
+                    "fr": "Chaud",
+                    "it": "Caldo"
+                },
+                "title": {
+                    "de": "Tomatensuppe & Grilled Cheese",
+                    "en": "Tomato Soup & Grilled Cheese",
+                    "es": "Sopa de Tomate y Sándwich",
+                    "fr": "Soupe Tomate & Grilled Cheese",
+                    "it": "Zuppa di Pomodoro e Toast"
+                },
+                "desc": {
+                    "de": "Cremige Suppe zum Eintunken des Käsetoasts",
+                    "en": "Velvety soup with crispy melted toast",
+                    "es": "Crema caliente con sándwich fundido",
+                    "fr": "Velouté chaud et toast au fromage",
+                    "it": "Vellutata calda con toast filante"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🥗",
+                "tag": {
+                    "de": "Salat",
+                    "en": "Salad",
+                    "es": "Ensalada",
+                    "fr": "Salade",
+                    "it": "Insalata"
+                },
+                "title": {
+                    "de": "Caesar Salad mit Knusper-Hähnchen",
+                    "en": "Crispy Chicken Caesar Salad",
+                    "es": "Ensalada César Crujiente",
+                    "fr": "Salade César Croustillante",
+                    "it": "Caesar Salad Croccante"
+                },
+                "desc": {
+                    "de": "Römersalat, Croutons & cremiges Dressing",
+                    "en": "Romaine, garlic croutons & parmesan",
+                    "es": "Lechuga romana, picatostes y queso",
+                    "fr": "Laitue romaine, croûtons et parmesan",
+                    "it": "Lattuga romana, crostini e parmigiano"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🌮",
+                "tag": {
+                    "de": "Streetfood",
+                    "en": "Street Food",
+                    "es": "Callejero",
+                    "fr": "Street Food",
+                    "it": "Street Food"
+                },
+                "title": {
+                    "de": "Taco-Teller für die Mittagspause",
+                    "en": "Quick Lunch Tacos",
+                    "es": "Tacos de Mediodía",
+                    "fr": "Tacos du Midi",
+                    "it": "Tacos per Pranzo"
+                },
+                "desc": {
+                    "de": "2–3 Tacos mit Limette, Koriander & Guacamole",
+                    "en": "2–3 soft tacos with lime & guacamole",
+                    "es": "Tacos suaves con lima y guacamole",
+                    "fr": "Tacos garnis avec citron vert",
+                    "it": "Tacos morbidi con lime e guacamole"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🥟",
+                "tag": {
+                    "de": "Asiatisch",
+                    "en": "Asian",
+                    "es": "Asiático",
+                    "fr": "Asiatique",
+                    "it": "Asiatico"
+                },
+                "title": {
+                    "de": "Gedämpfte Dumplings & Edamame",
+                    "en": "Steamed Dumplings & Edamame",
+                    "es": "Dumplings al Vapor",
+                    "fr": "Raviolis Vapeur & Edamame",
+                    "it": "Ravioli al Vapore ed Edamame"
+                },
+                "desc": {
+                    "de": "Leicht, aromatisch und perfekt für zwischendurch",
+                    "en": "Light, savory & zero afternoon slump",
+                    "es": "Ligeros y llenos de sabor",
+                    "fr": "Légers et pleins de saveurs",
+                    "it": "Leggeri e ricchi di gusto"
+                }
             }
         ]
     },
@@ -939,52 +1659,412 @@ const DECKS = {
         },
         "cards": [
             {
-                "id": 0, "emoji": "🧀", "bg": "from-amber-500 to-orange-700",
-                "tag": { "de": "Herzhaft & Knusprig", "en": "Savory & Crispy", "es": "Salado", "fr": "Salé & Croquant", "it": "Salato e Croccante" },
-                "title": { "de": "Nachos mit Käse-Dip & Salsa", "en": "Loaded Nachos with Cheese Dip & Salsa", "es": "Nachos con Queso Fundido y Salsa", "fr": "Nachos au Fromage Fondu & Salsa", "it": "Nachos con Salsa al Formaggio" },
-                "desc": { "de": "Warm überbacken mit Jalapeños, Guacamole oder Sour Cream.", "en": "Warm tortilla chips with jalapeños, guac, or sour cream.", "es": "Con jalapeños, guacamole o crema agria.", "fr": "Chauds et gratinés avec jalapeños ou guacamole.", "it": "Caldi con jalapeños, guacamole o panna acida." }
+                "id": 0,
+                "emoji": "🧀",
+                "bg": "from-amber-500 to-orange-700",
+                "tag": {
+                    "de": "Herzhaft & Knusprig",
+                    "en": "Savory & Crispy",
+                    "es": "Salado",
+                    "fr": "Salé & Croquant",
+                    "it": "Salato e Croccante"
+                },
+                "title": {
+                    "de": "Nachos mit Käse-Dip & Salsa",
+                    "en": "Loaded Nachos with Cheese Dip & Salsa",
+                    "es": "Nachos con Queso Fundido y Salsa",
+                    "fr": "Nachos au Fromage Fondu & Salsa",
+                    "it": "Nachos con Salsa al Formaggio"
+                },
+                "desc": {
+                    "de": "Warm überbacken mit Jalapeños, Guacamole oder Sour Cream.",
+                    "en": "Warm tortilla chips with jalapeños, guac, or sour cream.",
+                    "es": "Con jalapeños, guacamole o crema agria.",
+                    "fr": "Chauds et gratinés avec jalapeños ou guacamole.",
+                    "it": "Caldi con jalapeños, guacamole o panna acida."
+                }
             },
             {
-                "id": 1, "emoji": "🍦", "bg": "from-pink-500 to-rose-700",
-                "tag": { "de": "Eiszeit", "en": "Ice Cream", "es": "Helado", "fr": "Glace", "it": "Gelato" },
-                "title": { "de": "Eisbecher oder Pint auf der Couch", "en": "Ice Cream Pint or Sundae", "es": "Tarrina de Helado en el Sofá", "fr": "Pot de Glace sur le Canapé", "it": "Gelato sul Divano" },
-                "desc": { "de": "Zwei Löffel, ein großer Becher Cookie Dough oder Schoko-Fudge.", "en": "Two spoons, one tub of cookie dough or chocolate fudge.", "es": "Dos cucharas y un buen bote de helado.", "fr": "Deux cuillères, un grand pot bien gourmand.", "it": "Due cucchiaini e una vaschetta di gelato." }
+                "id": 1,
+                "emoji": "🍦",
+                "bg": "from-pink-500 to-rose-700",
+                "tag": {
+                    "de": "Eiszeit",
+                    "en": "Ice Cream",
+                    "es": "Helado",
+                    "fr": "Glace",
+                    "it": "Gelato"
+                },
+                "title": {
+                    "de": "Eisbecher oder Pint auf der Couch",
+                    "en": "Ice Cream Pint or Sundae",
+                    "es": "Tarrina de Helado en el Sofá",
+                    "fr": "Pot de Glace sur le Canapé",
+                    "it": "Gelato sul Divano"
+                },
+                "desc": {
+                    "de": "Zwei Löffel, ein großer Becher Cookie Dough oder Schoko-Fudge.",
+                    "en": "Two spoons, one tub of cookie dough or chocolate fudge.",
+                    "es": "Dos cucharas y un buen bote de helado.",
+                    "fr": "Deux cuillères, un grand pot bien gourmand.",
+                    "it": "Due cucchiaini e una vaschetta di gelato."
+                }
             },
             {
-                "id": 2, "emoji": "🍿", "bg": "from-yellow-500 to-amber-700",
-                "tag": { "de": "Kino-Feeling", "en": "Movie Night", "es": "Cine en Casa", "fr": "Soirée Ciné", "it": "Serata Film" },
-                "title": { "de": "Warmes Popcorn, Chips & Flips", "en": "Warm Popcorn, Crisps & Salty Mix", "es": "Palomitas Calientes y Patatas", "fr": "Popcorn Chaud & Chips", "it": "Popcorn Caldi e Patatine" },
-                "desc": { "de": "Süß oder salzig – Hauptsache es raschelt ordentlich.", "en": "Sweet or salted – crispy comfort straight from the bowl.", "es": "Dulces o saladas, lo importante es picar.", "fr": "Sucré ou salé, l'essentiel est que ça croustille.", "it": "Dolci o salati, l'importante è sgranocchiare." }
+                "id": 2,
+                "emoji": "🍿",
+                "bg": "from-yellow-500 to-amber-700",
+                "tag": {
+                    "de": "Kino-Feeling",
+                    "en": "Movie Night",
+                    "es": "Cine en Casa",
+                    "fr": "Soirée Ciné",
+                    "it": "Serata Film"
+                },
+                "title": {
+                    "de": "Warmes Popcorn, Chips & Flips",
+                    "en": "Warm Popcorn, Crisps & Salty Mix",
+                    "es": "Palomitas Calientes y Patatas",
+                    "fr": "Popcorn Chaud & Chips",
+                    "it": "Popcorn Caldi e Patatine"
+                },
+                "desc": {
+                    "de": "Süß oder salzig – Hauptsache es raschelt ordentlich.",
+                    "en": "Sweet or salted – crispy comfort straight from the bowl.",
+                    "es": "Dulces o saladas, lo importante es picar.",
+                    "fr": "Sucré ou salé, l'essentiel est que ça croustille.",
+                    "it": "Dolci o salati, l'importante è sgranocchiare."
+                }
             },
             {
-                "id": 3, "emoji": "🧁", "bg": "from-purple-600 to-fuchsia-800",
-                "tag": { "de": "Süßer Zahn", "en": "Sweet Tooth", "es": "Muy Dulce", "fr": "Douceur", "it": "Dolcezza" },
-                "title": { "de": "Schokolade, Cookies oder Brownies", "en": "Chocolate, Warm Cookies or Brownies", "es": "Chocolate, Galletas o Brownies", "fr": "Chocolat, Cookies ou Brownies", "it": "Cioccolato, Biscotti o Brownies" },
-                "desc": { "de": "Saftig, schokoladig und perfekt zu Tee, Milch oder Kakao.", "en": "Gooey, chocolatey, and perfect with tea or cold milk.", "es": "Tiernos, con mucho chocolate y perfectos para el antojo.", "fr": "Fondants et chocolatés pour calmer l'envie de sucré.", "it": "Morbidi e cioccolatosi per una pausa dolce." }
+                "id": 3,
+                "emoji": "🧁",
+                "bg": "from-purple-600 to-fuchsia-800",
+                "tag": {
+                    "de": "Süßer Zahn",
+                    "en": "Sweet Tooth",
+                    "es": "Muy Dulce",
+                    "fr": "Douceur",
+                    "it": "Dolcezza"
+                },
+                "title": {
+                    "de": "Schokolade, Cookies oder Brownies",
+                    "en": "Chocolate, Warm Cookies or Brownies",
+                    "es": "Chocolate, Galletas o Brownies",
+                    "fr": "Chocolat, Cookies ou Brownies",
+                    "it": "Cioccolato, Biscotti o Brownies"
+                },
+                "desc": {
+                    "de": "Saftig, schokoladig und perfekt zu Tee, Milch oder Kakao.",
+                    "en": "Gooey, chocolatey, and perfect with tea or cold milk.",
+                    "es": "Tiernos, con mucho chocolate y perfectos para el antojo.",
+                    "fr": "Fondants et chocolatés pour calmer l'envie de sucré.",
+                    "it": "Morbidi e cioccolatosi per una pausa dolce."
+                }
             },
             {
-                "id": 4, "emoji": "🥞", "bg": "from-orange-500 to-red-700",
-                "tag": { "de": "Warm & Süß", "en": "Warm Treat", "es": "Recién Hecho", "fr": "Chaud & Sucré", "it": "Caldo e Dolce" },
-                "title": { "de": "Frische Waffeln oder Crêpes", "en": "Fresh Waffles or Sweet Crêpes", "es": "Gofres o Crêpes Recién Hechos", "fr": "Gaufres ou Crêpes Maison", "it": "Waffle o Crêpes Calde" },
-                "desc": { "de": "Mit Nuss-Nougat-Creme, Zimt-Zucker oder heißen Kirschen.", "en": "With hazelnut spread, cinnamon sugar, or warm berries.", "es": "Con crema de cacao, azúcar y canela o fruta.", "fr": "Avec pâte à tartiner, sucre cannelle ou fruits.", "it": "Con crema alla nocciola, zucchero o frutti caldi." }
+                "id": 4,
+                "emoji": "🥞",
+                "bg": "from-orange-500 to-red-700",
+                "tag": {
+                    "de": "Warm & Süß",
+                    "en": "Warm Treat",
+                    "es": "Recién Hecho",
+                    "fr": "Chaud & Sucré",
+                    "it": "Caldo e Dolce"
+                },
+                "title": {
+                    "de": "Frische Waffeln oder Crêpes",
+                    "en": "Fresh Waffles or Sweet Crêpes",
+                    "es": "Gofres o Crêpes Recién Hechos",
+                    "fr": "Gaufres ou Crêpes Maison",
+                    "it": "Waffle o Crêpes Calde"
+                },
+                "desc": {
+                    "de": "Mit Nuss-Nougat-Creme, Zimt-Zucker oder heißen Kirschen.",
+                    "en": "With hazelnut spread, cinnamon sugar, or warm berries.",
+                    "es": "Con crema de cacao, azúcar y canela o fruta.",
+                    "fr": "Avec pâte à tartiner, sucre cannelle ou fruits.",
+                    "it": "Con crema alla nocciola, zucchero o frutti caldi."
+                }
             },
             {
-                "id": 5, "emoji": "🥔", "bg": "from-amber-600 to-stone-800",
-                "tag": { "de": "Fingerfood", "en": "Finger Food", "es": "Para Picar", "fr": "Finger Food", "it": "Sfizioso" },
-                "title": { "de": "Pommes, Wedges oder Ofen-Fingerfood", "en": "Crispy Fries, Wedges or Finger Food", "es": "Patatas Gajo o Finger Food al Horno", "fr": "Frites, Wedges ou Finger Food", "it": "Patatine, Wedges o Finger Food" },
-                "desc": { "de": "Knusprig aus Ofen oder Airfryer mit Ketchup, Mayo & Aioli.", "en": "Crispy from the oven or airfryer with garlic aioli & dips.", "es": "Crujientes al horno con tus salsas favoritas.", "fr": "Croustillantes au four avec sauces maison.", "it": "Croccanti al forno con maionese e salse." }
+                "id": 5,
+                "emoji": "🥔",
+                "bg": "from-amber-600 to-stone-800",
+                "tag": {
+                    "de": "Fingerfood",
+                    "en": "Finger Food",
+                    "es": "Para Picar",
+                    "fr": "Finger Food",
+                    "it": "Sfizioso"
+                },
+                "title": {
+                    "de": "Pommes, Wedges oder Ofen-Fingerfood",
+                    "en": "Crispy Fries, Wedges or Finger Food",
+                    "es": "Patatas Gajo o Finger Food al Horno",
+                    "fr": "Frites, Wedges ou Finger Food",
+                    "it": "Patatine, Wedges o Finger Food"
+                },
+                "desc": {
+                    "de": "Knusprig aus Ofen oder Airfryer mit Ketchup, Mayo & Aioli.",
+                    "en": "Crispy from the oven or airfryer with garlic aioli & dips.",
+                    "es": "Crujientes al horno con tus salsas favoritas.",
+                    "fr": "Croustillantes au four avec sauces maison.",
+                    "it": "Croccanti al forno con maionese e salse."
+                }
             },
             {
-                "id": 6, "emoji": "🫒", "bg": "from-emerald-600 to-teal-800",
-                "tag": { "de": "Savory Board", "en": "Grazing Board", "es": "Tabla de Picoteo", "fr": "Planche Apéro", "it": "Tagliere" },
-                "title": { "de": "Käse-, Oliven- & Antipasti-Platte", "en": "Cheese, Olives & Tapas Board", "es": "Tabla de Quesos, Olivas y Tapas", "fr": "Planche Fromage, Olives & Tapas", "it": "Tagliere di Formaggi e Olive" },
-                "desc": { "de": "Trauben, Cracker, Parmesan, Oliven und ein gutes Glas dazu.", "en": "Grapes, crackers, aged cheese, olives, and a good drink.", "es": "Uvas, picos, queso curado y aceitunas para compartir.", "fr": "Raisin, crackers, fromage affiné et olives à partager.", "it": "Uva, cracker, formaggi, olive e un buon calice." }
+                "id": 6,
+                "emoji": "🫒",
+                "bg": "from-emerald-600 to-teal-800",
+                "tag": {
+                    "de": "Savory Board",
+                    "en": "Grazing Board",
+                    "es": "Tabla de Picoteo",
+                    "fr": "Planche Apéro",
+                    "it": "Tagliere"
+                },
+                "title": {
+                    "de": "Käse-, Oliven- & Antipasti-Platte",
+                    "en": "Cheese, Olives & Tapas Board",
+                    "es": "Tabla de Quesos, Olivas y Tapas",
+                    "fr": "Planche Fromage, Olives & Tapas",
+                    "it": "Tagliere di Formaggi e Olive"
+                },
+                "desc": {
+                    "de": "Trauben, Cracker, Parmesan, Oliven und ein gutes Glas dazu.",
+                    "en": "Grapes, crackers, aged cheese, olives, and a good drink.",
+                    "es": "Uvas, picos, queso curado y aceitunas para compartir.",
+                    "fr": "Raisin, crackers, fromage affiné et olives à partager.",
+                    "it": "Uva, cracker, formaggi, olive e un buon calice."
+                }
             },
             {
-                "id": 7, "emoji": "🍊", "bg": "from-rose-500 to-orange-600",
-                "tag": { "de": "Frisch & Leicht", "en": "Fresh & Light", "es": "Fresco", "fr": "Frais & Léger", "it": "Fresco" },
-                "title": { "de": "Obstteller mit Schoko-Dip oder Nüssen", "en": "Fresh Fruit Plate with Chocolate or Nuts", "es": "Fruta Fresca con Chocolate o Frutos Secos", "fr": "Assiette de Fruits & Chocolat", "it": "Frutta Fresca con Cioccolato o Noci" },
-                "desc": { "de": "Äpfel, Mandarinen, Trauben & Erdnussbutter oder dunkle Schoki.", "en": "Crisp fruit slices with dark chocolate or peanut butter.", "es": "Fruta cortada con chocolate negro o frutos secos.", "fr": "Fruits frais avec chocolat noir ou beurre de cacahuète.", "it": "Frutta tagliata con cioccolato fondente o noci." }
+                "id": 7,
+                "emoji": "🍊",
+                "bg": "from-rose-500 to-orange-600",
+                "tag": {
+                    "de": "Frisch & Leicht",
+                    "en": "Fresh & Light",
+                    "es": "Fresco",
+                    "fr": "Frais & Léger",
+                    "it": "Fresco"
+                },
+                "title": {
+                    "de": "Obstteller mit Schoko-Dip oder Nüssen",
+                    "en": "Fresh Fruit Plate with Chocolate or Nuts",
+                    "es": "Fruta Fresca con Chocolate o Frutos Secos",
+                    "fr": "Assiette de Fruits & Chocolat",
+                    "it": "Frutta Fresca con Cioccolato o Noci"
+                },
+                "desc": {
+                    "de": "Äpfel, Mandarinen, Trauben & Erdnussbutter oder dunkle Schoki.",
+                    "en": "Crisp fruit slices with dark chocolate or peanut butter.",
+                    "es": "Fruta cortada con chocolate negro o frutos secos.",
+                    "fr": "Fruits frais avec chocolat noir ou beurre de cacahuète.",
+                    "it": "Frutta tagliata con cioccolato fondente o noci."
+                }
+            },
+            {
+                "id": 8,
+                "emoji": "🧀",
+                "tag": {
+                    "de": "Herzhaft",
+                    "en": "Savory",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Nachos mit geschmolzenem Käse",
+                    "en": "Loaded Cheesy Nachos",
+                    "es": "Nachos con Queso Fundido",
+                    "fr": "Nachos au Fromage Fondu",
+                    "it": "Nachos con Formaggio"
+                },
+                "desc": {
+                    "de": "Knusprige Tortilla-Chips mit Salsa & Jalapeños",
+                    "en": "Crispy tortilla chips, salsa & jalapeños",
+                    "es": "Totopos crujientes con salsa",
+                    "fr": "Chips de maïs, salsa et jalapeños",
+                    "it": "Chips croccanti con salsa e jalapeños"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🍦",
+                "tag": {
+                    "de": "Eis",
+                    "en": "Ice Cream",
+                    "es": "Helado",
+                    "fr": "Glace",
+                    "it": "Gelato"
+                },
+                "title": {
+                    "de": "Cookie-Dough-Eis aus dem Becher",
+                    "en": "Cookie Dough Ice Cream Pint",
+                    "es": "Helado Cookie Dough",
+                    "fr": "Glace Cookie Dough",
+                    "it": "Gelato Cookie Dough"
+                },
+                "desc": {
+                    "de": "Zwei Löffel, ein Becher, null Diskussion",
+                    "en": "Two spoons, one pint, zero regrets",
+                    "es": "Dos cucharas y un bote entero",
+                    "fr": "Deux cuillères, un pot entier",
+                    "it": "Due cucchiai e un barattolo"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🍓",
+                "tag": {
+                    "de": "Frisch",
+                    "en": "Fresh",
+                    "es": "Fresco",
+                    "fr": "Frais",
+                    "it": "Fresco"
+                },
+                "title": {
+                    "de": "Obstteller mit Schokodip",
+                    "en": "Fresh Fruit & Chocolate Dip",
+                    "es": "Fruta con Chocolate",
+                    "fr": "Fruits Frais & Chocolat",
+                    "it": "Frutta e Cioccolato"
+                },
+                "desc": {
+                    "de": "Erdbeeren, Apfelspalten & geschmolzene Schokolade",
+                    "en": "Strawberries, apple slices & melted dark choc",
+                    "es": "Fresas, manzana y chocolate fundido",
+                    "fr": "Fraises, pommes et chocolat fondu",
+                    "it": "Fragole, mele e cioccolato fuso"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🥨",
+                "tag": {
+                    "de": "Salzig",
+                    "en": "Salty",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Brezel-Sticks & Kräuter-Dip",
+                    "en": "Pretzel Bites & Herb Dip",
+                    "es": "Bocados de Pretzel",
+                    "fr": "Bretzels & Sauce aux Herbes",
+                    "it": "Pretzel con Salsa alle Erbe"
+                },
+                "desc": {
+                    "de": "Salzig, knusprig und ideal für nebenbei",
+                    "en": "Salty, crunchy & made for sharing",
+                    "es": "Salados y crujientes para compartir",
+                    "fr": "Salés et croquants à partager",
+                    "it": "Salati e croccanti da condividere"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🍫",
+                "tag": {
+                    "de": "Süß",
+                    "en": "Sweet",
+                    "es": "Dulce",
+                    "fr": "Sucré",
+                    "it": "Dolce"
+                },
+                "title": {
+                    "de": "Warmer Schoko-Brownie",
+                    "en": "Warm Fudgy Brownie",
+                    "es": "Brownie de Chocolate Tibio",
+                    "fr": "Brownie Fondant Tiède",
+                    "it": "Brownie Caldo al Cioccolato"
+                },
+                "desc": {
+                    "de": "Außen knusprig, innen herrlich saftig",
+                    "en": "Crackly top, gooey chocolate center",
+                    "es": "Crujiente por fuera y fundente dentro",
+                    "fr": "Croustillant dehors, fondant dedans",
+                    "it": "Croccante fuori, morbido dentro"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🥖",
+                "tag": {
+                    "de": "Herzhaft",
+                    "en": "Savory",
+                    "es": "Salado",
+                    "fr": "Salé",
+                    "it": "Salato"
+                },
+                "title": {
+                    "de": "Bruschetta & Oliven-Mix",
+                    "en": "Bruschetta & Olives Plate",
+                    "es": "Bruschetta y Aceitunas",
+                    "fr": "Bruschetta & Olives",
+                    "it": "Bruschetta e Olive"
+                },
+                "desc": {
+                    "de": "Geröstetes Baguette mit Knoblauch & Tomate",
+                    "en": "Toasted baguette with garlic & tomato",
+                    "es": "Pan tostado con ajo y tomate",
+                    "fr": "Pain grillé à l’ail et tomates",
+                    "it": "Pane tostato con aglio e pomodoro"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🧁",
+                "tag": {
+                    "de": "Süß",
+                    "en": "Sweet",
+                    "es": "Dulce",
+                    "fr": "Sucré",
+                    "it": "Dolce"
+                },
+                "title": {
+                    "de": "Zimt-Waffeln mit Puderzucker",
+                    "en": "Warm Cinnamon Waffles",
+                    "es": "Gofres de Canela",
+                    "fr": "Gaufres à la Cannelle",
+                    "it": "Waffle alla Cannella"
+                },
+                "desc": {
+                    "de": "Schnell gemacht und duftet nach Jahrmarkt",
+                    "en": "Quick, fluffy & smells amazing",
+                    "es": "Rápidos, esponjosos y aromáticos",
+                    "fr": "Rapides, moelleux et parfumés",
+                    "it": "Veloci, soffici e profumati"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🥜",
+                "tag": {
+                    "de": "Knusprig",
+                    "en": "Crunchy",
+                    "es": "Crujiente",
+                    "fr": "Croquant",
+                    "it": "Croccante"
+                },
+                "title": {
+                    "de": "Geröstete Cashews & Erdnuss-Mix",
+                    "en": "Honey Roasted Nut Mix",
+                    "es": "Frutos Secos Tostados",
+                    "fr": "Mélange de Noix Grillées",
+                    "it": "Mix di Frutta Secca Tostata"
+                },
+                "desc": {
+                    "de": "Leicht gesalzen oder mit Honig-Meersalz-Note",
+                    "en": "Lightly salted or honey sea-salt crunch",
+                    "es": "Ligeramente salados o con miel",
+                    "fr": "Légèrement salés ou au miel",
+                    "it": "Leggermente salati o al miele"
+                }
             }
         ]
     },
@@ -6747,6 +7827,206 @@ const DECKS = {
                     "it": "Glacette vino su Amazon"
                 },
                 "actionUrl": "https://www.amazon.de/s?k=weinkuehler+edelstahl&tag=f05b1-21"
+            },
+            {
+                "id": 8,
+                "emoji": "🍸",
+                "tag": {
+                    "de": "Klassiker",
+                    "en": "Classic",
+                    "es": "Clásico",
+                    "fr": "Classique",
+                    "it": "Classico"
+                },
+                "title": {
+                    "de": "Negroni (oder Negroni Sbagliato)",
+                    "en": "Negroni / Sbagliato",
+                    "es": "Negroni Sbagliato",
+                    "fr": "Negroni Sbagliato",
+                    "it": "Negroni Sbagliato"
+                },
+                "desc": {
+                    "de": "Bittersüß mit Campari, Wermut & Orangenzeste",
+                    "en": "Bittersweet Campari, vermouth & orange peel",
+                    "es": "Amargo suave con Campari y naranja",
+                    "fr": "Amer doux au Campari et orange",
+                    "it": "Amaro elegante con Campari e arancia"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🥃",
+                "tag": {
+                    "de": "Stark",
+                    "en": "Strong",
+                    "es": "Fuerte",
+                    "fr": "Corsé",
+                    "it": "Deciso"
+                },
+                "title": {
+                    "de": "Whiskey Sour mit Zitrone",
+                    "en": "Classic Whiskey Sour",
+                    "es": "Whiskey Sour Clásico",
+                    "fr": "Whiskey Sour Classique",
+                    "it": "Whiskey Sour Classico"
+                },
+                "desc": {
+                    "de": "Samtig-sauer auf Eis mit Angostura-Note",
+                    "en": "Velvety citrus balance over ice",
+                    "es": "Equilibrio cítrico y suave con hielo",
+                    "fr": "Équilibre citronné sur glace",
+                    "it": "Equilibrio agrumato con ghiaccio"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🍹",
+                "tag": {
+                    "de": "Fruchtig",
+                    "en": "Fruity",
+                    "es": "Afrutado",
+                    "fr": "Fruité",
+                    "it": "Fruttato"
+                },
+                "title": {
+                    "de": "Passionfruit Martini (Pornstar)",
+                    "en": "Passionfruit Martini",
+                    "es": "Martini de Maracuyá",
+                    "fr": "Martini Fruit de la Passion",
+                    "it": "Martini al Frutto della Passione"
+                },
+                "desc": {
+                    "de": "Exotische Maracuja mit einem kleinen Prosecco-Shot",
+                    "en": "Exotic passionfruit with a prosecco sidecar",
+                    "es": "Maracuyá exótico con toque de prosecco",
+                    "fr": "Fruit de la passion et touche de prosecco",
+                    "it": "Frutto della passione con prosecco"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🍋",
+                "tag": {
+                    "de": "Spritzig",
+                    "en": "Zesty",
+                    "es": "Cítrico",
+                    "fr": "Acidulé",
+                    "it": "Agrumato"
+                },
+                "title": {
+                    "de": "Paloma (Tequila & Grapefruit)",
+                    "en": "Paloma Grapefruit Fizz",
+                    "es": "Paloma de Pomelo",
+                    "fr": "Paloma Pamplemousse",
+                    "it": "Paloma al Pompelmo"
+                },
+                "desc": {
+                    "de": "Erfrischend herb mit Salzrand & Limette",
+                    "en": "Crisp pink grapefruit, tequila & salt rim",
+                    "es": "Pomelo rosa, tequila y borde de sal",
+                    "fr": "Pamplemousse rose, tequila et sel",
+                    "it": "Pompelmo rosa, tequila e sale"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🥂",
+                "tag": {
+                    "de": "Prickelnd",
+                    "en": "Sparkling",
+                    "es": "Espumoso",
+                    "fr": "Pétillant",
+                    "it": "Frizzante"
+                },
+                "title": {
+                    "de": "Hugo Spritz mit Holunderblüte",
+                    "en": "Elderflower Hugo Spritz",
+                    "es": "Hugo Spritz de Saúco",
+                    "fr": "Hugo Spritz Sureau",
+                    "it": "Hugo Spritz al Sambuco"
+                },
+                "desc": {
+                    "de": "Leicht, blumig mit frischer Minze & Limette",
+                    "en": "Light elderflower, mint & sparkling wine",
+                    "es": "Flor de saúco, menta y burbujas",
+                    "fr": "Fleur de sureau, menthe et bulles",
+                    "it": "Fiori di sambuco, menta e bollicine"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🌿",
+                "tag": {
+                    "de": "Alkoholfrei",
+                    "en": "Mocktail",
+                    "es": "Sin Alcohol",
+                    "fr": "Sans Alcool",
+                    "it": "Analcolico"
+                },
+                "title": {
+                    "de": "Virgin Basil Smash / Berry Spritz",
+                    "en": "Zero-Proof Berry Basil Spritz",
+                    "es": "Spritz Sin Alcohol de Frutos",
+                    "fr": "Spritz Sans Alcool Basilic",
+                    "it": "Spritz Analcolico ai Frutti"
+                },
+                "desc": {
+                    "de": "Voller Bar-Geschmack, 0,0 % Alkohol",
+                    "en": "Full cocktail bar flavor, 0.0% alcohol",
+                    "es": "Todo el sabor de bar sin alcohol",
+                    "fr": "Toute la saveur sans alcool",
+                    "it": "Tutto il gusto con 0,0% alcol"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🍊",
+                "tag": {
+                    "de": "Warm & Würzig",
+                    "en": "Spiced",
+                    "es": "Especiado",
+                    "fr": "Épicé",
+                    "it": "Speziato"
+                },
+                "title": {
+                    "de": "Old Fashioned mit Orangenschale",
+                    "en": "Smoky Orange Old Fashioned",
+                    "es": "Old Fashioned con Naranja",
+                    "fr": "Old Fashioned à l’Orange",
+                    "it": "Old Fashioned all’Arancia"
+                },
+                "desc": {
+                    "de": "Bourbon, Zuckerwürfel, Bitters & großer Eiswürfel",
+                    "en": "Bourbon, bitters & big clear ice cube",
+                    "es": "Bourbon, amargos y piel de naranja",
+                    "fr": "Bourbon, bitters et zeste d’orange",
+                    "it": "Bourbon, bitter e scorza d’arancia"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🍸",
+                "tag": {
+                    "de": "Cremig",
+                    "en": "Creamy",
+                    "es": "Cremoso",
+                    "fr": "Crémeux",
+                    "it": "Cremoso"
+                },
+                "title": {
+                    "de": "Amaretto Sour",
+                    "en": "Amaretto Sour",
+                    "es": "Amaretto Sour",
+                    "fr": "Amaretto Sour",
+                    "it": "Amaretto Sour"
+                },
+                "desc": {
+                    "de": "Mandel-Aroma trifft frischen Zitronensaft",
+                    "en": "Sweet almond liqueur meets fresh lemon",
+                    "es": "Licor de almendra con limón fresco",
+                    "fr": "Liqueur d’amande et citron frais",
+                    "it": "Liquore alla mandorla e limone fresco"
+                }
             }
         ]
     },
@@ -7042,6 +8322,206 @@ const DECKS = {
                     "it": "Ordina messicano a domicilio"
                 },
                 "actionUrl": "https://www.lieferando.de/lieferservice/essen/mexikanisch"
+            },
+            {
+                "id": 8,
+                "emoji": "🍛",
+                "tag": {
+                    "de": "Cremig",
+                    "en": "Creamy",
+                    "es": "Cremoso",
+                    "fr": "Crémeux",
+                    "it": "Cremoso"
+                },
+                "title": {
+                    "de": "Kichererbsen-Spinat-Kokos-Curry",
+                    "en": "Chickpea Spinach Coconut Curry",
+                    "es": "Curry de Garbanzos y Coco",
+                    "fr": "Curry Pois Chiches & Coco",
+                    "it": "Curry di Ceci e Cocco"
+                },
+                "desc": {
+                    "de": "Wärmend, proteinreich und mit Basmatireis",
+                    "en": "Warming, protein-rich & fragrant basmati",
+                    "es": "Reconfortante con arroz basmati",
+                    "fr": "Réconfortant avec riz basmati",
+                    "it": "Caldo e profumato con riso basmati"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🍝",
+                "tag": {
+                    "de": "Italienisch",
+                    "en": "Italian",
+                    "es": "Italiano",
+                    "fr": "Italien",
+                    "it": "Italiano"
+                },
+                "title": {
+                    "de": "Cremige Cashew-Alfredo-Pasta",
+                    "en": "Creamy Cashew Alfredo Pasta",
+                    "es": "Pasta Alfredo Vegana",
+                    "fr": "Pâtes Alfredo Véganes",
+                    "it": "Pasta Alfredo Vegana"
+                },
+                "desc": {
+                    "de": "Mit gebratenen Champignons, Knoblauch & Petersilie",
+                    "en": "With roasted mushrooms, garlic & herbs",
+                    "es": "Con champiñones salteados y ajo",
+                    "fr": "Aux champignons sautés et ail",
+                    "it": "Con funghi saltati e aglio"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🌮",
+                "tag": {
+                    "de": "Mexikanisch",
+                    "en": "Mexican",
+                    "es": "Mexicano",
+                    "fr": "Mexicain",
+                    "it": "Messicano"
+                },
+                "title": {
+                    "de": "Süßkartoffel-Black-Bean-Tacos",
+                    "en": "Sweet Potato & Black Bean Tacos",
+                    "es": "Tacos de Boniato y Frijoles",
+                    "fr": "Tacos Patate Douce & Haricots",
+                    "it": "Tacos Patata Dolce e Fagioli"
+                },
+                "desc": {
+                    "de": "Mit Limetten-Avocado-Creme und Koriander",
+                    "en": "With zesty avocado crema & cilantro",
+                    "es": "Con crema de aguacate y cilantro",
+                    "fr": "Avec crème d’avocat et coriandre",
+                    "it": "Con crema di avocado e coriandolo"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🍜",
+                "tag": {
+                    "de": "Asiatisch",
+                    "en": "Asian",
+                    "es": "Asiático",
+                    "fr": "Asiatique",
+                    "it": "Asiatico"
+                },
+                "title": {
+                    "de": "Erdnuss-Sesam-Udon-Nudeln",
+                    "en": "Peanut Sesame Udon Noodles",
+                    "es": "Fideos Udon con Cacahuete",
+                    "fr": "Nouilles Udon Cacahuète",
+                    "it": "Udon al Burro di Arachidi"
+                },
+                "desc": {
+                    "de": "Sämige Erdnusssoße mit Pak Choi & Frühlingszwiebeln",
+                    "en": "Glossy peanut sauce, bok choy & sesame",
+                    "es": "Salsa de cacahuete y pak choi",
+                    "fr": "Sauce cacahuète crémeuse et pak choi",
+                    "it": "Salsa di arachidi e pak choi"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🍔",
+                "tag": {
+                    "de": "Fast Food",
+                    "en": "Comfort",
+                    "es": "Reconfortante",
+                    "fr": "Gourmand",
+                    "it": "Comfort"
+                },
+                "title": {
+                    "de": "Knuspriger Austernpilz-Burger",
+                    "en": "Crispy Oyster Mushroom Burger",
+                    "es": "Burger de Setas Crujientes",
+                    "fr": "Burger Pleurotes Panés",
+                    "it": "Burger di Funghi Croccanti"
+                },
+                "desc": {
+                    "de": "Mit Trüffel-Mayo, Rucola & Brioche-Bun",
+                    "en": "With vegan garlic mayo, arugula & fries",
+                    "es": "Con mayonesa vegana y rúcula",
+                    "fr": "Avec mayo végane et roquette",
+                    "it": "Con maionese vegana e rucola"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🥗",
+                "tag": {
+                    "de": "Mediterran",
+                    "en": "Mediterranean",
+                    "es": "Mediterráneo",
+                    "fr": "Méditerranéen",
+                    "it": "Mediterraneo"
+                },
+                "title": {
+                    "de": "Ofengemüse-Quinoa-Bowl mit Tahini",
+                    "en": "Roasted Veggie & Tahini Bowl",
+                    "es": "Bol de Verduras Asadas",
+                    "fr": "Bol Légumes Rôtis & Tahini",
+                    "it": "Bowl Verdure Arrosto e Tahina"
+                },
+                "desc": {
+                    "de": "Gerösteter Kürbis, Rote Bete & Zitronen-Tahini",
+                    "en": "Roasted squash, chickpeas & lemon tahini",
+                    "es": "Calabaza asada, garbanzos y tahini",
+                    "fr": "Courge rôtie, pois chiches et tahini",
+                    "it": "Zucca arrosto, ceci e tahina"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🥟",
+                "tag": {
+                    "de": "Asiatisch",
+                    "en": "Asian",
+                    "es": "Asiático",
+                    "fr": "Asiatique",
+                    "it": "Asiatico"
+                },
+                "title": {
+                    "de": "Knusprige Gemüse-Gyoza & Reis",
+                    "en": "Crispy Veggie Gyoza & Rice",
+                    "es": "Gyoza de Verduras",
+                    "fr": "Gyoza aux Légumes",
+                    "it": "Gyoza alle Verdure"
+                },
+                "desc": {
+                    "de": "Mit Soja-Ingwer-Dip und Gurkensalat",
+                    "en": "With soy-ginger dip & sesame cucumber",
+                    "es": "Con salsa de soja y jengibre",
+                    "fr": "Avec sauce soja-gingembre",
+                    "it": "Con salsa di soia e zenzero"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🍲",
+                "tag": {
+                    "de": "Deftig",
+                    "en": "Hearty",
+                    "es": "Contundente",
+                    "fr": "Mijoté",
+                    "it": "Sostanzioso"
+                },
+                "title": {
+                    "de": "Linsen-Bolognese mit Tagliatelle",
+                    "en": "Rich Lentil Bolognese",
+                    "es": "Boloñesa de Lentejas",
+                    "fr": "Bolognaise aux Lentilles",
+                    "it": "Ragù di Lenticchie"
+                },
+                "desc": {
+                    "de": "Langsam geschmort mit Rotwein & Kräutern",
+                    "en": "Slow-simmered with herbs & garlic",
+                    "es": "Cocida a fuego lento con hierbas",
+                    "fr": "Mijotée doucement aux herbes",
+                    "it": "Cotta lentamente con erbe aromatiche"
+                }
             }
         ]
     },
@@ -7337,6 +8817,206 @@ const DECKS = {
                     "it": "Guarda Wonka su Prime Video"
                 },
                 "actionUrl": "https://www.amazon.de/s?k=Wonka+Film&i=instant-video&tag=f05b1-21"
+            },
+            {
+                "id": 8,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Kult",
+                    "en": "Cult Classic",
+                    "es": "Clásico",
+                    "fr": "Culte",
+                    "it": "Cult"
+                },
+                "title": {
+                    "de": "Kevin – Allein in New York",
+                    "en": "Home Alone 2: Lost in New York",
+                    "es": "Solo en Casa 2",
+                    "fr": "Maman, j’ai encore raté l’avion",
+                    "it": "Mamma, ho riperso l’aereo"
+                },
+                "desc": {
+                    "de": "Hotel-Luxus, Taubenfrau & das verschneite New York",
+                    "en": "Plaza Hotel chaos & snowy New York magic",
+                    "es": "Caos navideño en el Hotel Plaza",
+                    "fr": "Le Plaza Hotel et la magie de Noël",
+                    "it": "Caos natalizio a New York"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Animation",
+                    "en": "Animated",
+                    "es": "Animación",
+                    "fr": "Animation",
+                    "it": "Animazione"
+                },
+                "title": {
+                    "de": "Klaus (Netflix-Meisterwerk)",
+                    "en": "Klaus (Animated Masterpiece)",
+                    "es": "Klaus (Animación)",
+                    "fr": "Klaus (Chef-d’œuvre animé)",
+                    "it": "Klaus (Capolavoro animato)"
+                },
+                "desc": {
+                    "de": "Herzerwärmende, wunderschön gezeichnete Weihnachtsstimmung",
+                    "en": "Heartwarming, gorgeously hand-drawn magic",
+                    "es": "Conmovedora magia navideña animada",
+                    "fr": "Magie de Noël dessinée à la main",
+                    "it": "Magia natalizia disegnata a mano"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Fantasy",
+                    "en": "Fantasy",
+                    "es": "Fantasía",
+                    "fr": "Fantastique",
+                    "it": "Fantasy"
+                },
+                "title": {
+                    "de": "Die Chroniken von Narnia",
+                    "en": "The Chronicles of Narnia",
+                    "es": "Las Crónicas de Narnia",
+                    "fr": "Le Monde de Narnia",
+                    "it": "Le Cronache di Narnia"
+                },
+                "desc": {
+                    "de": "Durch den Kleiderschrank in den ewigen Winter",
+                    "en": "Through the wardrobe into snowy magic",
+                    "es": "A través del armario al invierno eterno",
+                    "fr": "À travers l’armoire vers l’hiver",
+                    "it": "Attraverso l’armadio nell’inverno"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Komödie",
+                    "en": "Comedy",
+                    "es": "Comedia",
+                    "fr": "Comédie",
+                    "it": "Commedia"
+                },
+                "title": {
+                    "de": "Buddy – Der Weihnachtself",
+                    "en": "Elf (Will Ferrell)",
+                    "es": "Elf",
+                    "fr": "Elfe",
+                    "it": "Elf"
+                },
+                "desc": {
+                    "de": "Zuckersüße Chaos-Komödie mit unendlich viel Weihnachtsfreude",
+                    "en": "Pure holiday cheer & slapstick laughs",
+                    "es": "Pura alegría navideña y risas",
+                    "fr": "Comédie déjantée pleine de joie",
+                    "it": "Commedia esilarante piena di gioia"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Romantik",
+                    "en": "Romance",
+                    "es": "Romance",
+                    "fr": "Romance",
+                    "it": "Romantico"
+                },
+                "title": {
+                    "de": "Last Christmas (mit Emilia Clarke)",
+                    "en": "Last Christmas",
+                    "es": "Last Christmas",
+                    "fr": "Last Christmas",
+                    "it": "Last Christmas"
+                },
+                "desc": {
+                    "de": "Verschneites London, George Michael & ein Twist",
+                    "en": "Snowy London, George Michael & sweet twist",
+                    "es": "Londres nevado y romance navideño",
+                    "fr": "Londres sous la neige et romance",
+                    "it": "Londra innevata e grande twist"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Familie",
+                    "en": "Family",
+                    "es": "Familia",
+                    "fr": "Famille",
+                    "it": "Famiglia"
+                },
+                "title": {
+                    "de": "Der Polarexpress",
+                    "en": "The Polar Express",
+                    "es": "Polar Express",
+                    "fr": "Le Pôle Express",
+                    "it": "Polar Express"
+                },
+                "desc": {
+                    "de": "Nostalgische Zugfahrt zum Nordpol mit heißer Schoki",
+                    "en": "Nostalgic train ride to the North Pole",
+                    "es": "Viaje mágico al Polo Norte",
+                    "fr": "Voyage magique vers le Pôle Nord",
+                    "it": "Viaggio magico verso il Polo Nord"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Spannung",
+                    "en": "Mystery",
+                    "es": "Misterio",
+                    "fr": "Mystère",
+                    "it": "Mistero"
+                },
+                "title": {
+                    "de": "Knives Out (Winter-Krimi)",
+                    "en": "Knives Out (Cozy Whodunit)",
+                    "es": "Puñales por la Espalda",
+                    "fr": "À couteaux tirés",
+                    "it": "Cena con delitto – Knives Out"
+                },
+                "desc": {
+                    "de": "Dicke Strickpullover, altes Herrenhaus & clevere Wendungen",
+                    "en": "Chunky sweaters, mansion & sharp mystery",
+                    "es": "Mansión clásica y misterio brillante",
+                    "fr": "Manoir, pulls d’hiver et enquête",
+                    "it": "Villa storica, maglioni e giallo"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Klassiker",
+                    "en": "Classic",
+                    "es": "Clásico",
+                    "fr": "Classique",
+                    "it": "Classico"
+                },
+                "title": {
+                    "de": "Drei Haselnüsse für Aschenbrödel",
+                    "en": "Three Wishes for Cinderella",
+                    "es": "Tres Avellanas para Cenicienta",
+                    "fr": "Trois Noisettes pour Cendrillon",
+                    "it": "Tre Nocciole per Cenerentola"
+                },
+                "desc": {
+                    "de": "Zeitloser Winter-Märchenklassiker im Schnee",
+                    "en": "Timeless snowy fairytale classic",
+                    "es": "Cuento invernal clásico e inolvidable",
+                    "fr": "Conte d’hiver féerique et intemporel",
+                    "it": "Fiaba invernale senza tempo"
+                }
             }
         ]
     },
@@ -7632,6 +9312,206 @@ const DECKS = {
                     "it": "Vedi giochi di quiz e parole"
                 },
                 "actionUrl": "https://www.amazon.de/s?k=Quizspiel+Wortspiel+Erwachsene+Bestseller&tag=f05b1-21"
+            },
+            {
+                "id": 8,
+                "emoji": "🃏",
+                "tag": {
+                    "de": "Party-Hit",
+                    "en": "Party Hit",
+                    "es": "Fiesta",
+                    "fr": "Ambiance",
+                    "it": "Festa"
+                },
+                "title": {
+                    "de": "Codenames (Wörter & Teamgeist)",
+                    "en": "Codenames (Word Spy)",
+                    "es": "Codenames",
+                    "fr": "Codenames",
+                    "it": "Codenames"
+                },
+                "desc": {
+                    "de": "Zwei Teams, geniale Assoziationen & „Aha!“-Momente",
+                    "en": "Two teams, clever clues & intense guesses",
+                    "es": "Dos equipos e ingeniosas pistas",
+                    "fr": "Deux équipes et indices malins",
+                    "it": "Due squadre e indizi geniali"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🎲",
+                "tag": {
+                    "de": "Strategie",
+                    "en": "Strategy",
+                    "es": "Estrategia",
+                    "fr": "Stratégie",
+                    "it": "Strategia"
+                },
+                "title": {
+                    "de": "Azul (Wunderschöne Fliesen)",
+                    "en": "Azul (Tile Drafting)",
+                    "es": "Azul",
+                    "fr": "Azul",
+                    "it": "Azul"
+                },
+                "desc": {
+                    "de": "Leicht zu lernen, wunderschöne Optik & taktischer Tiefgang",
+                    "en": "Easy to learn, tactile tiles & clever depth",
+                    "es": "Fácil de aprender y muy táctico",
+                    "fr": "Facile à apprendre, joli et tactique",
+                    "it": "Facile da imparare, bello e tattico"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🃏",
+                "tag": {
+                    "de": "Lustig",
+                    "en": "Hilarious",
+                    "es": "Divertido",
+                    "fr": "Hilarant",
+                    "it": "Esilarante"
+                },
+                "title": {
+                    "de": "Just One (Kooperativ)",
+                    "en": "Just One (Co-op Party)",
+                    "es": "Just One",
+                    "fr": "Just One",
+                    "it": "Just One"
+                },
+                "desc": {
+                    "de": "Alle geben heimlich 1 Hinweis – doppelte fliegen raus!",
+                    "en": "Secret 1-word clues — duplicates cancel out!",
+                    "es": "Pistas de 1 palabra, ¡las repetidas se anulan!",
+                    "fr": "Indices secrets en 1 mot, les doublons sautent !",
+                    "it": "Indizi di 1 parola, i doppioni spariscono!"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🎲",
+                "tag": {
+                    "de": "Duell",
+                    "en": "2-Player",
+                    "es": "Para 2",
+                    "fr": "À deux",
+                    "it": "Per 2"
+                },
+                "title": {
+                    "de": "7 Wonders Duel (oder Patchwork)",
+                    "en": "7 Wonders Duel / Patchwork",
+                    "es": "7 Wonders Duel",
+                    "fr": "7 Wonders Duel",
+                    "it": "7 Wonders Duel"
+                },
+                "desc": {
+                    "de": "Perfekt abgestimmt für exakt zwei Spieler",
+                    "en": "Tightly balanced specifically for 2 players",
+                    "es": "Diseñado a medida para dos jugadores",
+                    "fr": "Équilibré spécialement pour 2 joueurs",
+                    "it": "Bilanciato alla perfezione per 2 giocatori"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🕵️",
+                "tag": {
+                    "de": "Social Deduction",
+                    "en": "Bluffing",
+                    "es": "Farol",
+                    "fr": "Bluff",
+                    "it": "Bluff"
+                },
+                "title": {
+                    "de": "Werwölfe / Secret Hitler",
+                    "en": "Werewolf / Social Deduction",
+                    "es": "Hombres Lobo",
+                    "fr": "Loups-Garous",
+                    "it": "Lupus in Tabula"
+                },
+                "desc": {
+                    "de": "Wer lügt hier eiskalt in die Runde?",
+                    "en": "Who at the table is bluffing brilliantly?",
+                    "es": "¿Quién está mintiendo en la mesa?",
+                    "fr": "Qui autour de la table bluffe le mieux ?",
+                    "it": "Chi sta bluffando al tavolo?"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🎲",
+                "tag": {
+                    "de": "Gemütlich",
+                    "en": "Cozy",
+                    "es": "Acogedor",
+                    "fr": "Cosy",
+                    "it": "Rilassante"
+                },
+                "title": {
+                    "de": "Flügelschlag (Natur & Vögel)",
+                    "en": "Wingspan (Engine Builder)",
+                    "es": "Wingspan",
+                    "fr": "Wingspan",
+                    "it": "Wingspan"
+                },
+                "desc": {
+                    "de": "Entspanntes Aufbauen, tolle Karten & zero Gemeinheit",
+                    "en": "Relaxing engine-building & gorgeous art",
+                    "es": "Relajante, precioso y sin ataques directos",
+                    "fr": "Détendu, magnifique et sans coups bas",
+                    "it": "Rilassante, splendido e senza cattiverie"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🃏",
+                "tag": {
+                    "de": "Schnell",
+                    "en": "Fast",
+                    "es": "Rápido",
+                    "fr": "Rapide",
+                    "it": "Veloce"
+                },
+                "title": {
+                    "de": "Uno / Exploding Kittens",
+                    "en": "Exploding Kittens / Uno",
+                    "es": "Exploding Kittens",
+                    "fr": "Exploding Kittens",
+                    "it": "Exploding Kittens"
+                },
+                "desc": {
+                    "de": "5 Minuten erklärt, sofort Schadenfreude & Tempo",
+                    "en": "2-minute rules, instant chaos & laughs",
+                    "es": "Reglas en 2 minutos y risas aseguradas",
+                    "fr": "Règles en 2 min, chaos et fous rires",
+                    "it": "Regole in 2 min e risate immediate"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🧩",
+                "tag": {
+                    "de": "Rätsel",
+                    "en": "Escape",
+                    "es": "Escape",
+                    "fr": "Escape",
+                    "it": "Escape"
+                },
+                "title": {
+                    "de": "EXIT – Das Spiel (Escape Room)",
+                    "en": "EXIT: The Game (Escape Box)",
+                    "es": "EXIT: El Juego",
+                    "fr": "EXIT: Le Jeu",
+                    "it": "EXIT: Il Gioco"
+                },
+                "desc": {
+                    "de": "Gemeinsam Codes knacken & Rätsel lösen im Wohnzimmer",
+                    "en": "Crack codes & solve riddles together",
+                    "es": "Descifrad códigos en equipo en casa",
+                    "fr": "Résolvez des énigmes ensemble au salon",
+                    "it": "Risolvete enigmi insieme in salotto"
+                }
             }
         ]
     },
@@ -7927,6 +9807,214 @@ const DECKS = {
                     "it": "Vedi fughe weekend"
                 },
                 "actionUrl": "https://www.booking.com/searchresults.de.html?ss=Wellness+Hotel"
+            },
+            {
+                "id": 8,
+                "emoji": "☕",
+                "tag": {
+                    "de": "Genuss",
+                    "en": "Gourmet",
+                    "es": "Gourmet",
+                    "fr": "Gourmet",
+                    "it": "Gourmet"
+                },
+                "title": {
+                    "de": "Spezialitäten-Kaffee & Schoko-Box",
+                    "en": "Artisan Coffee & Chocolate Box",
+                    "es": "Caja de Café y Chocolate",
+                    "fr": "Coffret Café & Chocolat",
+                    "it": "Box Caffè e Cioccolato"
+                },
+                "desc": {
+                    "de": "Frische Rösterei-Bohnen mit edlen Pralinen (~20–30 €)",
+                    "en": "Small-batch roast & artisan truffles",
+                    "es": "Café de especialidad y bombones",
+                    "fr": "Café artisanal et chocolats fins",
+                    "it": "Caffè artigianale e praline"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 9,
+                "emoji": "🎟️",
+                "tag": {
+                    "de": "Erlebnis",
+                    "en": "Experience",
+                    "es": "Experiencia",
+                    "fr": "Expérience",
+                    "it": "Esperienza"
+                },
+                "title": {
+                    "de": "Escape Room oder Stadt-Krimi-Tour",
+                    "en": "Escape Room / Mystery Walk",
+                    "es": "Escape Room en Grupo",
+                    "fr": "Escape Game en Groupe",
+                    "it": "Escape Room di Gruppo"
+                },
+                "desc": {
+                    "de": "Gemeinsamer Adrenalin-Abend für alle zusammen",
+                    "en": "Shared puzzle adventure for the whole crew",
+                    "es": "Aventura de enigmas para todo el grupo",
+                    "fr": "Aventure d’énigmes à vivre ensemble",
+                    "it": "Avventura di squadra da vivere insieme"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 10,
+                "emoji": "🎧",
+                "tag": {
+                    "de": "Technik",
+                    "en": "Tech",
+                    "es": "Tecnología",
+                    "fr": "Tech",
+                    "it": "Tech"
+                },
+                "title": {
+                    "de": "Kompakter Bluetooth-Speaker",
+                    "en": "Compact Bluetooth Speaker",
+                    "es": "Altavoz Bluetooth Portátil",
+                    "fr": "Enceinte Bluetooth Compacte",
+                    "it": "Cassa Bluetooth Compatta"
+                },
+                "desc": {
+                    "de": "Starker Sound für Küche, Balkon & Picknick",
+                    "en": "Crisp portable sound for home & trips",
+                    "es": "Sonido potente para casa o viajes",
+                    "fr": "Son puissant pour la maison ou dehors",
+                    "it": "Audio potente per casa e gite"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 11,
+                "emoji": "🕯️",
+                "tag": {
+                    "de": "Gemütlich",
+                    "en": "Cozy",
+                    "es": "Acogedor",
+                    "fr": "Cosy",
+                    "it": "Cosy"
+                },
+                "title": {
+                    "de": "Kuscheldecke & Duftkerzen-Set",
+                    "en": "Chunky Throw Blanket & Candle",
+                    "es": "Manta Suave y Vela Aromática",
+                    "fr": "Plaid Doux & Bougie Parfumée",
+                    "it": "Plaid Morbido e Candela"
+                },
+                "desc": {
+                    "de": "Sofortiges Winter-Wohlfühlpaket fürs Sofa",
+                    "en": "Instant winter hygge upgrade for the couch",
+                    "es": "Comodidad invernal para el sofá",
+                    "fr": "Confort d’hiver immédiat pour le canapé",
+                    "it": "Calore invernale per il divano"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 12,
+                "emoji": "🎭",
+                "tag": {
+                    "de": "Live",
+                    "en": "Live Show",
+                    "es": "Espectáculo",
+                    "fr": "Spectacle",
+                    "it": "Spettacolo"
+                },
+                "title": {
+                    "de": "Comedy-Club- oder Kino-Gutschein",
+                    "en": "Comedy Club / Cinema Voucher",
+                    "es": "Entradas de Comedia o Cine",
+                    "fr": "Billets Comédie ou Cinéma",
+                    "it": "Biglietti Comedy o Cinema"
+                },
+                "desc": {
+                    "de": "Garantierter gemeinsamer Abend ohne Staubfänger",
+                    "en": "Guaranteed night out, zero clutter",
+                    "es": "Noche divertida sin acumular trastos",
+                    "fr": "Soirée garantie sans encombrer",
+                    "it": "Serata garantita senza oggetti inutili"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 13,
+                "emoji": "🍝",
+                "tag": {
+                    "de": "Küche",
+                    "en": "Kitchen",
+                    "es": "Cocina",
+                    "fr": "Cuisine",
+                    "it": "Cucina"
+                },
+                "title": {
+                    "de": "Pasta-Maker-Set oder Pizza-Stein",
+                    "en": "Pasta Maker / Pizza Stone Set",
+                    "es": "Kit de Pasta o Piedra de Pizza",
+                    "fr": "Kit Pâtes ou Pierre à Pizza",
+                    "it": "Kit Pasta o Pietra per Pizza"
+                },
+                "desc": {
+                    "de": "Perfekt für gemeinsame Kochabende",
+                    "en": "Made for fun homemade dinner nights",
+                    "es": "Ideal para cenas caseras en grupo",
+                    "fr": "Parfait pour cuisiner ensemble",
+                    "it": "Perfetto per serate cucina insieme"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 14,
+                "emoji": "📸",
+                "tag": {
+                    "de": "Erinnerung",
+                    "en": "Memories",
+                    "es": "Recuerdos",
+                    "fr": "Souvenirs",
+                    "it": "Ricordi"
+                },
+                "title": {
+                    "de": "Sofortbildkamera + Film-Pack",
+                    "en": "Instant Camera + Film Pack",
+                    "es": "Cámara Instantánea + Carrete",
+                    "fr": "Appareil Photo Instantané",
+                    "it": "Fotocamera Istantanea + Pellicola"
+                },
+                "desc": {
+                    "de": "Gemeinsam zusammenlegen für echte Foto-Momente",
+                    "en": "Pool together for real analog snapshots",
+                    "es": "Regalo grupal para fotos reales",
+                    "fr": "Cadeau commun pour vrais souvenirs",
+                    "it": "Regalo di gruppo per foto vere"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 15,
+                "emoji": "🍷",
+                "tag": {
+                    "de": "Erlebnis",
+                    "en": "Tasting",
+                    "es": "Cata",
+                    "fr": "Dégustation",
+                    "it": "Degustazione"
+                },
+                "title": {
+                    "de": "Wein-, Gin- oder Craft-Beer-Tasting",
+                    "en": "Wine / Gin / Craft Beer Tasting",
+                    "es": "Cata de Vinos o Cerveza",
+                    "fr": "Dégustation Vin ou Bière",
+                    "it": "Degustazione Vini o Birre"
+                },
+                "desc": {
+                    "de": "Entweder vor Ort als Event oder als Verkostungs-Box",
+                    "en": "Guided tasting tour or curated tasting box",
+                    "es": "Cata guiada o caja de degustación",
+                    "fr": "Dégustation guidée ou coffret",
+                    "it": "Degustazione guidata o box"
+                },
+                "targetType": "gyg"
             }
         ]
     },
@@ -7955,7 +10043,13 @@ const DECKS = {
                 "id": 0,
                 "emoji": "🧀",
                 "bg": "from-amber-600 to-orange-700",
-                "tag": { "de": "Silvester-Klassiker", "en": "NYE Classic", "es": "Clásico", "fr": "Classique", "it": "Classico" },
+                "tag": {
+                    "de": "Silvester-Klassiker",
+                    "en": "NYE Classic",
+                    "es": "Clásico",
+                    "fr": "Classique",
+                    "it": "Classico"
+                },
                 "title": {
                     "de": "Raclette- oder Fondue-Abend",
                     "en": "Raclette or Fondue Dinner Night",
@@ -7983,7 +10077,13 @@ const DECKS = {
                 "id": 1,
                 "emoji": "🎲",
                 "bg": "from-indigo-600 to-violet-700",
-                "tag": { "de": "Bis Mitternacht", "en": "Until Midnight", "es": "Hasta Medianoche", "fr": "Jusqu'à Minuit", "it": "Fino a Mezzanotte" },
+                "tag": {
+                    "de": "Bis Mitternacht",
+                    "en": "Until Midnight",
+                    "es": "Hasta Medianoche",
+                    "fr": "Jusqu'à Minuit",
+                    "it": "Fino a Mezzanotte"
+                },
                 "title": {
                     "de": "Spieleabend & Hitster-Marathon",
                     "en": "Board Game & Music Party Marathon",
@@ -8011,7 +10111,13 @@ const DECKS = {
                 "id": 2,
                 "emoji": "🍸",
                 "bg": "from-pink-600 to-rose-700",
-                "tag": { "de": "Hausparty & Drinks", "en": "House Party", "es": "Fiesta en Casa", "fr": "Soirée Maison", "it": "Festa in Casa" },
+                "tag": {
+                    "de": "Hausparty & Drinks",
+                    "en": "House Party",
+                    "es": "Fiesta en Casa",
+                    "fr": "Soirée Maison",
+                    "it": "Festa in Casa"
+                },
                 "title": {
                     "de": "Cocktail- & Motto-Hausparty",
                     "en": "Cocktail & Theme House Party",
@@ -8039,7 +10145,13 @@ const DECKS = {
                 "id": 3,
                 "emoji": "🛋️",
                 "bg": "from-rose-600 to-purple-800",
-                "tag": { "de": "Gemütlich zu zweit", "en": "Cozy for Two", "es": "Acogedor en Pareja", "fr": "Cocooning à Deux", "it": "Intimo in Due" },
+                "tag": {
+                    "de": "Gemütlich zu zweit",
+                    "en": "Cozy for Two",
+                    "es": "Acogedor en Pareja",
+                    "fr": "Cocooning à Deux",
+                    "it": "Intimo in Due"
+                },
                 "title": {
                     "de": "Gemütliches Silvester zu zweit",
                     "en": "Cozy New Year's Eve for Two",
@@ -8067,7 +10179,13 @@ const DECKS = {
                 "id": 4,
                 "emoji": "🏙️",
                 "bg": "from-sky-600 to-indigo-800",
-                "tag": { "de": "Städtetrip", "en": "City Break", "es": "Escapada Urbana", "fr": "City-Trip", "it": "Città d'Arte" },
+                "tag": {
+                    "de": "Städtetrip",
+                    "en": "City Break",
+                    "es": "Escapada Urbana",
+                    "fr": "City-Trip",
+                    "it": "Città d'Arte"
+                },
                 "title": {
                     "de": "Silvester-Städtetrip in Europa",
                     "en": "European New Year's City Break",
@@ -8095,7 +10213,13 @@ const DECKS = {
                 "id": 5,
                 "emoji": "🏔️",
                 "bg": "from-emerald-700 to-slate-800",
-                "tag": { "de": "Berge & Kamin", "en": "Cabin & Snow", "es": "Montaña y Chimenea", "fr": "Chalet & Neige", "it": "Baita & Neve" },
+                "tag": {
+                    "de": "Berge & Kamin",
+                    "en": "Cabin & Snow",
+                    "es": "Montaña y Chimenea",
+                    "fr": "Chalet & Neige",
+                    "it": "Baita & Neve"
+                },
                 "title": {
                     "de": "Hütten-Silvester in den Bergen",
                     "en": "Cozy Mountain Cabin NYE",
@@ -8123,7 +10247,13 @@ const DECKS = {
                 "id": 6,
                 "emoji": "🍽️",
                 "bg": "from-amber-700 to-zinc-900",
-                "tag": { "de": "Schick ausgehen", "en": "Dress Up & Go Out", "es": "Cena de Gala", "fr": "Sortie Chic", "it": "Cenone & Evento" },
+                "tag": {
+                    "de": "Schick ausgehen",
+                    "en": "Dress Up & Go Out",
+                    "es": "Cena de Gala",
+                    "fr": "Sortie Chic",
+                    "it": "Cenone & Evento"
+                },
                 "title": {
                     "de": "Silvester-Gala, Dinner oder Bootstour",
                     "en": "NYE Gala Dinner, Show or River Cruise",
@@ -8151,7 +10281,13 @@ const DECKS = {
                 "id": 7,
                 "emoji": "🧖‍♀️",
                 "bg": "from-teal-600 to-cyan-800",
-                "tag": { "de": "Null Stress", "en": "Zero Stress", "es": "Cero Estrés", "fr": "Zéro Stress", "it": "Zero Stress" },
+                "tag": {
+                    "de": "Null Stress",
+                    "en": "Zero Stress",
+                    "es": "Cero Estrés",
+                    "fr": "Zéro Stress",
+                    "it": "Zero Stress"
+                },
                 "title": {
                     "de": "Anti-Silvester: Wellness, Sauna & Ausschlafen",
                     "en": "Anti-NYE: Spa, Sauna & Early Sleep",
@@ -8174,6 +10310,208 @@ const DECKS = {
                     "it": "Vedi set home spa"
                 },
                 "actionUrl": "https://www.amazon.de/s?k=Home+Spa+Wellness+Sauna+Set&tag=f05b1-21"
+            },
+            {
+                "id": 8,
+                "emoji": "🥂",
+                "tag": {
+                    "de": "Elegant",
+                    "en": "Classy",
+                    "es": "Elegante",
+                    "fr": "Chic",
+                    "it": "Elegante"
+                },
+                "title": {
+                    "de": "Champagner- & Tapas-Abend zu zweit",
+                    "en": "Champagne & Tapas for Two",
+                    "es": "Champán y Tapas en Pareja",
+                    "fr": "Champagne & Tapas à Deux",
+                    "it": "Champagne e Tapas per Due"
+                },
+                "desc": {
+                    "de": "Feine Häppchen, gute Musik & entspanntes Anstoßen",
+                    "en": "Curated small plates, music & midnight toast",
+                    "es": "Picoteo fino, música y brindis tranquilo",
+                    "fr": "Petites assiettes et toast de minuit",
+                    "it": "Stuzzichini raffinati e brindisi"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🎲",
+                "tag": {
+                    "de": "Spiele",
+                    "en": "Games",
+                    "es": "Juegos",
+                    "fr": "Jeux",
+                    "it": "Giochi"
+                },
+                "title": {
+                    "de": "Großer Silvester-Spiele-Marathon",
+                    "en": "NYE Board & Party Game Marathon",
+                    "es": "Maratón de Juegos de Fin de Año",
+                    "fr": "Marathon Jeux du Nouvel An",
+                    "it": "Maratona di Giochi di Capodanno"
+                },
+                "desc": {
+                    "de": "3–4 schnelle Partyspiele bis zum Countdown",
+                    "en": "3–4 fast party games right up to midnight",
+                    "es": "Juegos rápidos hasta las campanadas",
+                    "fr": "Jeux d’ambiance jusqu’à minuit",
+                    "it": "Giochi veloci fino alla mezzanotte"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🎬",
+                "tag": {
+                    "de": "Gemütlich",
+                    "en": "Cozy",
+                    "es": "Acogedor",
+                    "fr": "Cosy",
+                    "it": "Rilassante"
+                },
+                "title": {
+                    "de": "Film-Trilogie im Pyjama",
+                    "en": "Pajama Movie Trilogy Night",
+                    "es": "Maratón de Películas en Pijama",
+                    "fr": "Soirée Ciné en Pyjama",
+                    "it": "Maratona Film in Pigiama"
+                },
+                "desc": {
+                    "de": "Null Stress, null Gedränge – einfach nur einkuscheln",
+                    "en": "Zero crowds, zero FOMO — pure couch comfort",
+                    "es": "Sin aglomeraciones, puro sofá",
+                    "fr": "Zéro foule, juste du confort sur le canapé",
+                    "it": "Zero folla, solo puro relax sul divano"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🎭",
+                "tag": {
+                    "de": "Kultur",
+                    "en": "Culture",
+                    "es": "Cultura",
+                    "fr": "Culture",
+                    "it": "Cultura"
+                },
+                "title": {
+                    "de": "Silvesterkonzert, Theater oder Comedy",
+                    "en": "NYE Concert, Theater or Comedy",
+                    "es": "Concierto o Teatro de Nochevieja",
+                    "fr": "Concert ou Théâtre du 31",
+                    "it": "Concerto o Teatro di Capodanno"
+                },
+                "desc": {
+                    "de": "Ein besonderer Abend mit Ticket statt Böller",
+                    "en": "Special live show before midnight drinks",
+                    "es": "Espectáculo especial antes de medianoche",
+                    "fr": "Spectacle spécial avant minuit",
+                    "it": "Spettacolo speciale prima di mezzanotte"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 12,
+                "emoji": "🍣",
+                "tag": {
+                    "de": "Essen",
+                    "en": "Foodie",
+                    "es": "Gastronómico",
+                    "fr": "Gourmand",
+                    "it": "Gourmet"
+                },
+                "title": {
+                    "de": "Homemade Sushi-Rolling-Party",
+                    "en": "DIY Sushi Rolling Party",
+                    "es": "Fiesta Casera de Sushi",
+                    "fr": "Atelier Sushi Maison",
+                    "it": "Sushi Party Fatto in Casa"
+                },
+                "desc": {
+                    "de": "Gemeinsam rollen, probieren & nebenbei anstoßen",
+                    "en": "Roll together, snack & sip bubbly",
+                    "es": "Preparad sushi juntos mientras brindáis",
+                    "fr": "Préparez des sushis ensemble",
+                    "it": "Preparate il sushi insieme brindando"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "📸",
+                "tag": {
+                    "de": "Rückblick",
+                    "en": "Recap",
+                    "es": "Recuerdos",
+                    "fr": "Rétrospective",
+                    "it": "Ricordi"
+                },
+                "title": {
+                    "de": "Jahresrückblick-Quiz & Foto-Show",
+                    "en": "Year-in-Review Quiz & Photos",
+                    "es": "Quiz del Año y Fotos",
+                    "fr": "Quiz Bilan de l’Année & Photos",
+                    "it": "Quiz dell’Anno e Foto"
+                },
+                "desc": {
+                    "de": "Die lustigsten Handyfotos des Jahres auf dem TV zeigen",
+                    "en": "Cast the year’s best camera-roll moments to TV",
+                    "es": "Repasad las mejores fotos del año",
+                    "fr": "Projetez vos meilleures photos de l’année",
+                    "it": "Rivivete le foto migliori dell’anno"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🧖‍♀️",
+                "tag": {
+                    "de": "Wellness",
+                    "en": "Wellness",
+                    "es": "Bienestar",
+                    "fr": "Bien-être",
+                    "it": "Benessere"
+                },
+                "title": {
+                    "de": "Thermalbad / Wellness-Auszeit über Silvester",
+                    "en": "NYE Spa & Thermal Escape",
+                    "es": "Escapada Spa de Fin de Año",
+                    "fr": "Escapade Spa du Nouvel An",
+                    "it": "Fuga Spa di Capodanno"
+                },
+                "desc": {
+                    "de": "Ins neue Jahr völlig tiefenentspannt starten",
+                    "en": "Enter the new year completely recharged",
+                    "es": "Empieza el año totalmente relajado",
+                    "fr": "Démarrez l’année détendus",
+                    "it": "Iniziate l’anno super rilassati"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 15,
+                "emoji": "🍸",
+                "tag": {
+                    "de": "Drinks",
+                    "en": "Cocktails",
+                    "es": "Cócteles",
+                    "fr": "Cocktails",
+                    "it": "Cocktail"
+                },
+                "title": {
+                    "de": "Cocktail-Tasting-Bar zu Hause",
+                    "en": "DIY Home Cocktail Bar",
+                    "es": "Barra de Cócteles en Casa",
+                    "fr": "Bar à Cocktails Maison",
+                    "it": "Cocktail Bar Fatto in Casa"
+                },
+                "desc": {
+                    "de": "Jeder mixt seinen Signature-Drink für die Runde",
+                    "en": "Everyone mixes one signature drink to share",
+                    "es": "Cada uno prepara su cóctel estrella",
+                    "fr": "Chacun prépare son cocktail signature",
+                    "it": "Ognuno prepara il proprio cocktail"
+                }
             }
         ]
     },
@@ -8202,7 +10540,13 @@ const DECKS = {
                 "id": 0,
                 "emoji": "🌭",
                 "bg": "from-amber-600 to-red-700",
-                "tag": { "de": "Heiligabend-Tradition", "en": "Zero-Stress Classic", "es": "Sin Estrés", "fr": "Sans Stress", "it": "Zero Stress" },
+                "tag": {
+                    "de": "Heiligabend-Tradition",
+                    "en": "Zero-Stress Classic",
+                    "es": "Sin Estrés",
+                    "fr": "Sans Stress",
+                    "it": "Zero Stress"
+                },
                 "title": {
                     "de": "Kartoffelsalat & Würstchen (Null Stress)",
                     "en": "Simple Comfort Classic (Zero Kitchen Stress)",
@@ -8230,7 +10574,13 @@ const DECKS = {
                 "id": 1,
                 "emoji": "🧀",
                 "bg": "from-orange-500 to-amber-700",
-                "tag": { "de": "Gesellig am Tisch", "en": "Tabletop Feast", "es": "En la Mesa", "fr": "Convivial", "it": "Conviviale" },
+                "tag": {
+                    "de": "Gesellig am Tisch",
+                    "en": "Tabletop Feast",
+                    "es": "En la Mesa",
+                    "fr": "Convivial",
+                    "it": "Conviviale"
+                },
                 "title": {
                     "de": "Weihnachts-Raclette oder Fondue",
                     "en": "Festive Raclette or Fondue Feast",
@@ -8258,7 +10608,13 @@ const DECKS = {
                 "id": 2,
                 "emoji": "🍗",
                 "bg": "from-red-700 to-amber-800",
-                "tag": { "de": "Großer Festtagsbraten", "en": "Traditional Roast", "es": "Asado Festivo", "fr": "Rôti de Fête", "it": "Arrosto delle Feste" },
+                "tag": {
+                    "de": "Großer Festtagsbraten",
+                    "en": "Traditional Roast",
+                    "es": "Asado Festivo",
+                    "fr": "Rôti de Fête",
+                    "it": "Arrosto delle Feste"
+                },
                 "title": {
                     "de": "Ente, Gans oder Festtagsbraten mit Klößen",
                     "en": "Roast Goose, Duck or Turkey with Sides",
@@ -8286,7 +10642,13 @@ const DECKS = {
                 "id": 3,
                 "emoji": "🥩",
                 "bg": "from-rose-700 to-slate-800",
-                "tag": { "de": "Edel & Besonders", "en": "Fine Dining", "es": "Gourmet", "fr": "Gastronomique", "it": "Gourmet" },
+                "tag": {
+                    "de": "Edel & Besonders",
+                    "en": "Fine Dining",
+                    "es": "Gourmet",
+                    "fr": "Gastronomique",
+                    "it": "Gourmet"
+                },
                 "title": {
                     "de": "Rinderfilet, Beef Wellington oder Lachs im Blätterteig",
                     "en": "Beef Wellington, Tenderloin or Salmon en Croûte",
@@ -8314,7 +10676,13 @@ const DECKS = {
                 "id": 4,
                 "emoji": "🍲",
                 "bg": "from-emerald-600 to-teal-800",
-                "tag": { "de": "Entspannt vorbereiten", "en": "Make-Ahead Menu", "es": "Preparar Antes", "fr": "Préparé à l'Avance", "it": "Prepara Prima" },
+                "tag": {
+                    "de": "Entspannt vorbereiten",
+                    "en": "Make-Ahead Menu",
+                    "es": "Preparar Antes",
+                    "fr": "Préparé à l'Avance",
+                    "it": "Prepara Prima"
+                },
                 "title": {
                     "de": "Vorbereitbares 3-Gänge-Weihnachtsmenü",
                     "en": "Make-Ahead 3-Course Christmas Menu",
@@ -8342,7 +10710,13 @@ const DECKS = {
                 "id": 5,
                 "emoji": "🌱",
                 "bg": "from-green-600 to-emerald-800",
-                "tag": { "de": "Veggie & Vegan", "en": "Festive Plant-Based", "es": "Veggie y Vegano", "fr": "Végétarien & Vegan", "it": "Veggie & Vegano" },
+                "tag": {
+                    "de": "Veggie & Vegan",
+                    "en": "Festive Plant-Based",
+                    "es": "Veggie y Vegano",
+                    "fr": "Végétarien & Vegan",
+                    "it": "Veggie & Vegano"
+                },
                 "title": {
                     "de": "Festliches Veggie- / Veganes Weihnachtsmenü",
                     "en": "Festive Veggie or Vegan Holiday Feast",
@@ -8370,7 +10744,13 @@ const DECKS = {
                 "id": 6,
                 "emoji": "🍝",
                 "bg": "from-red-600 to-orange-600",
-                "tag": { "de": "La Dolce Vita", "en": "Italian Feast", "es": "Festín Italiano", "fr": "Festin Italien", "it": "Tradizione Italiana" },
+                "tag": {
+                    "de": "La Dolce Vita",
+                    "en": "Italian Feast",
+                    "es": "Festín Italiano",
+                    "fr": "Festin Italien",
+                    "it": "Tradizione Italiana"
+                },
                 "title": {
                     "de": "Italienisches Weihnachtsmahl",
                     "en": "Italian Christmas Feast (Lasagna & Tiramisu)",
@@ -8398,7 +10778,13 @@ const DECKS = {
                 "id": 7,
                 "emoji": "🥘",
                 "bg": "from-purple-600 to-rose-700",
-                "tag": { "de": "Jeder bringt was mit", "en": "Potluck Buffet", "es": "Buffet Compartido", "fr": "Buffet Partagé", "it": "Buffet Condiviso" },
+                "tag": {
+                    "de": "Jeder bringt was mit",
+                    "en": "Potluck Buffet",
+                    "es": "Buffet Compartido",
+                    "fr": "Buffet Partagé",
+                    "it": "Buffet Condiviso"
+                },
                 "title": {
                     "de": "Festliches Tapas-, Antipasti- & Fingerfood-Buffet",
                     "en": "Festive Tapas, Grazing Board & Buffet",
@@ -8421,6 +10807,206 @@ const DECKS = {
                     "it": "Vedi taglieri e accessori buffet"
                 },
                 "actionUrl": "https://www.amazon.de/s?k=Servierbrett+Holz+Tapas+Schalen+Set&tag=f05b1-21"
+            },
+            {
+                "id": 8,
+                "emoji": "🥩",
+                "tag": {
+                    "de": "Festlich",
+                    "en": "Festive",
+                    "es": "Festivo",
+                    "fr": "Festif",
+                    "it": "Festivo"
+                },
+                "title": {
+                    "de": "Rinderfilet Wellington im Blätterteig",
+                    "en": "Beef Wellington",
+                    "es": "Solomillo Wellington",
+                    "fr": "Filet de Bœuf Wellington",
+                    "it": "Filetto alla Wellington"
+                },
+                "desc": {
+                    "de": "Zartes Filet mit Pilz-Duxelles – echtes Showstopper-Gericht",
+                    "en": "Tender beef & mushroom duxelles in pastry",
+                    "es": "Solomillo tierno en hojaldre crujiente",
+                    "fr": "Filet tendre en croûte feuilletée",
+                    "it": "Filetto tenero in crosta sfoglia"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🐟",
+                "tag": {
+                    "de": "Leicht",
+                    "en": "Light",
+                    "es": "Ligero",
+                    "fr": "Léger",
+                    "it": "Leggero"
+                },
+                "title": {
+                    "de": "Lachsfilet auf der Zedernholzplanke / Ofenlachs",
+                    "en": "Herb-Crusted Oven Salmon",
+                    "es": "Salmón al Horno con Hierbas",
+                    "fr": "Saumon Rôti aux Herbes",
+                    "it": "Salmone al Forno alle Erbe"
+                },
+                "desc": {
+                    "de": "Mit Zitronenbutter, Dill & knusprigen Ofenkartoffeln",
+                    "en": "With lemon-dill butter & roasted potatoes",
+                    "es": "Con mantequilla de limón y patatas",
+                    "fr": "Beurre citron-aneth et pommes rôties",
+                    "it": "Con burro al limone e patate arrosto"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "🍝",
+                "tag": {
+                    "de": "Italienisch",
+                    "en": "Italian",
+                    "es": "Italiano",
+                    "fr": "Italien",
+                    "it": "Italiano"
+                },
+                "title": {
+                    "de": "Trüffel-Pasta oder Lasagne al Forno",
+                    "en": "Truffle Pasta / Baked Lasagna",
+                    "es": "Pasta con Trufa o Lasaña",
+                    "fr": "Pâtes à la Truffe ou Lasagnes",
+                    "it": "Pasta al Tartufo o Lasagne"
+                },
+                "desc": {
+                    "de": "Festlich, unkompliziert & von allen geliebt",
+                    "en": "Festive, effortless & loved by everyone",
+                    "es": "Festivo, sencillo y gusta a todos",
+                    "fr": "Festif, simple et adoré de tous",
+                    "it": "Festivo, semplice e amato da tutti"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🍲",
+                "tag": {
+                    "de": "Vorbereitbar",
+                    "en": "Make-Ahead",
+                    "es": "Anticipado",
+                    "fr": "Préparé d’avance",
+                    "it": "Da preparare prima"
+                },
+                "title": {
+                    "de": "Boeuf Bourguignon (oder Pilz-Ragout)",
+                    "en": "Boeuf Bourguignon / Mushroom Stew",
+                    "es": "Estofado Festivo",
+                    "fr": "Bœuf Bourguignon",
+                    "it": "Stufato Festivo al Vino"
+                },
+                "desc": {
+                    "de": "Am Vortag gekocht – am Heiligabend null Küchenstress",
+                    "en": "Cooked the day before — zero stress on the night",
+                    "es": "Hecho el día antes, cero estrés",
+                    "fr": "Préparé la veille, zéro stress le soir J",
+                    "it": "Cotto il giorno prima, zero stress"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🧀",
+                "tag": {
+                    "de": "Gesellig",
+                    "en": "Social",
+                    "es": "Para compartir",
+                    "fr": "Convivial",
+                    "it": "Conviviale"
+                },
+                "title": {
+                    "de": "Tapas-, Antipasti- & Fingerfood-Tafel",
+                    "en": "Festive Grazing & Tapas Table",
+                    "es": "Mesa de Tapas y Antipasti",
+                    "fr": "Grande Table Tapas & Antipasti",
+                    "it": "Tavola di Tapas e Antipasti"
+                },
+                "desc": {
+                    "de": "Viele kleine Schalen – jeder nimmt, was er liebt",
+                    "en": "Abundant grazing platters for easy sharing",
+                    "es": "Mil platitos para picar sin parar",
+                    "fr": "Grands plateaux à partager facilement",
+                    "it": "Tanti piattini sfiziosi da condividere"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🌿",
+                "tag": {
+                    "de": "Vegetarisch",
+                    "en": "Vegetarian",
+                    "es": "Vegetariano",
+                    "fr": "Végétarien",
+                    "it": "Vegetariano"
+                },
+                "title": {
+                    "de": "Gefüllter Nussbraten mit Preiselbeeren",
+                    "en": "Festive Nut Roast & Cranberry Glaze",
+                    "es": "Asado Vegetal Navideño",
+                    "fr": "Rôti Végétarien aux Noix",
+                    "it": "Arrosto Vegetariano alle Noci"
+                },
+                "desc": {
+                    "de": "Herzhaft gewürzt mit Rotkohl & Bratensoße",
+                    "en": "Savory herbs, red cabbage & rich gravy",
+                    "es": "Con lombarda y salsa navideña",
+                    "fr": "Aux herbes, chou rouge et sauce",
+                    "it": "Con cavolo rosso e salsa ricca"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🍜",
+                "tag": {
+                    "de": "Überraschend",
+                    "en": "Different",
+                    "es": "Diferente",
+                    "fr": "Original",
+                    "it": "Originale"
+                },
+                "title": {
+                    "de": "Asiatischer Hot Pot direkt am Tisch",
+                    "en": "Tabletop Asian Hot Pot",
+                    "es": "Hot Pot Asiático en la Mesa",
+                    "fr": "Fondue Chinoise / Hot Pot",
+                    "it": "Hot Pot Asiatico al Tavolo"
+                },
+                "desc": {
+                    "de": "Gemeinsam Brühe, Gemüse, Nudeln & Fleisch garen",
+                    "en": "Simmer broth, veggies & noodles together",
+                    "es": "Cocina juntos en el caldo caliente",
+                    "fr": "Chacun cuit ses ingrédients au bouillon",
+                    "it": "Cuocete insieme nel brodo caldo"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🍗",
+                "tag": {
+                    "de": "Klassiker",
+                    "en": "Classic",
+                    "es": "Clásico",
+                    "fr": "Classique",
+                    "it": "Classico"
+                },
+                "title": {
+                    "de": "Wiener Würstchen & Kartoffelsalat (Tradition)",
+                    "en": "Traditional Sausage & Potato Salad",
+                    "es": "Salchichas y Ensalada de Patata",
+                    "fr": "Saucisses & Salade de Pommes",
+                    "it": "Wurstel e Insalata di Patate"
+                },
+                "desc": {
+                    "de": "Schnell, nostalgisch und perfekt vor der Bescherung",
+                    "en": "Classic, nostalgic & zero kitchen chaos",
+                    "es": "Clásico, rápido y sin líos en la cocina",
+                    "fr": "Classique, rapide et sans stress",
+                    "it": "Classico, veloce e zero caos"
+                }
             }
         ]
     },
@@ -8449,7 +11035,13 @@ const DECKS = {
                 "id": 0,
                 "emoji": "🍫",
                 "bg": "from-amber-700 to-rose-800",
-                "tag": { "de": "Süßer Klassiker", "en": "Sweet Classic", "es": "Clásico dulce", "fr": "Classique gourmand", "it": "Classico dolce" },
+                "tag": {
+                    "de": "Süßer Klassiker",
+                    "en": "Sweet Classic",
+                    "es": "Clásico dulce",
+                    "fr": "Classique gourmand",
+                    "it": "Classico dolce"
+                },
                 "title": {
                     "de": "Edle Pralinen & Schoko-Trüffel",
                     "en": "Artisanal Chocolates & Truffles",
@@ -8477,7 +11069,13 @@ const DECKS = {
                 "id": 1,
                 "emoji": "🎁",
                 "bg": "from-rose-600 to-red-800",
-                "tag": { "de": "Gemütlich", "en": "Cozy Essential", "es": "Acogedor", "fr": "Cocooning", "it": "Comodo & Caldo" },
+                "tag": {
+                    "de": "Gemütlich",
+                    "en": "Cozy Essential",
+                    "es": "Acogedor",
+                    "fr": "Cocooning",
+                    "it": "Comodo & Caldo"
+                },
                 "title": {
                     "de": "Kuschelsocken & Wärmepads",
                     "en": "Cozy Merino Socks & Hand Warmers",
@@ -8505,7 +11103,13 @@ const DECKS = {
                 "id": 2,
                 "emoji": "🎲",
                 "bg": "from-indigo-600 to-blue-800",
-                "tag": { "de": "Spielspaß", "en": "Pocket Fun", "es": "Para jugar", "fr": "Jeu de poche", "it": "Gioco tascabile" },
+                "tag": {
+                    "de": "Spielspaß",
+                    "en": "Pocket Fun",
+                    "es": "Para jugar",
+                    "fr": "Jeu de poche",
+                    "it": "Gioco tascabile"
+                },
                 "title": {
                     "de": "Mini-Kartenspiel für die Tasche",
                     "en": "Pocket Card Game (Travel Edition)",
@@ -8533,7 +11137,13 @@ const DECKS = {
                 "id": 3,
                 "emoji": "☕",
                 "bg": "from-amber-600 to-stone-800",
-                "tag": { "de": "Genuss", "en": "Morning Treat", "es": "Desayuno top", "fr": "Pause café", "it": "Pausa gourmet" },
+                "tag": {
+                    "de": "Genuss",
+                    "en": "Morning Treat",
+                    "es": "Desayuno top",
+                    "fr": "Pause café",
+                    "it": "Pausa gourmet"
+                },
                 "title": {
                     "de": "Spezialitäten-Kaffee oder Wintertee",
                     "en": "Specialty Coffee Beans or Winter Tea",
@@ -8561,7 +11171,13 @@ const DECKS = {
                 "id": 4,
                 "emoji": "🕯️",
                 "bg": "from-teal-600 to-emerald-800",
-                "tag": { "de": "Wellness", "en": "Self-Care", "es": "Bienestar", "fr": "Bien-être", "it": "Relax" },
+                "tag": {
+                    "de": "Wellness",
+                    "en": "Self-Care",
+                    "es": "Bienestar",
+                    "fr": "Bien-être",
+                    "it": "Relax"
+                },
                 "title": {
                     "de": "Duftkerze, Badebombe oder Lipbalm",
                     "en": "Scented Candle, Bath Bomb or Lip Balm",
@@ -8589,7 +11205,13 @@ const DECKS = {
                 "id": 5,
                 "emoji": "🍸",
                 "bg": "from-orange-600 to-rose-700",
-                "tag": { "de": "Feierabend", "en": "Mini Tasting", "es": "Brindis", "fr": "Apéro", "it": "Aperitivo" },
+                "tag": {
+                    "de": "Feierabend",
+                    "en": "Mini Tasting",
+                    "es": "Brindis",
+                    "fr": "Apéro",
+                    "it": "Aperitivo"
+                },
                 "title": {
                     "de": "Mini-Gin, Likör oder Gewürz-Set",
                     "en": "Mini Craft Gin, Syrup or Spice Tin",
@@ -8617,7 +11239,13 @@ const DECKS = {
                 "id": 6,
                 "emoji": "🔋",
                 "bg": "from-slate-700 to-zinc-900",
-                "tag": { "de": "Alltagsretter", "en": "Smart Gadget", "es": "Gadget útil", "fr": "Gadget malin", "it": "Gadget utile" },
+                "tag": {
+                    "de": "Alltagsretter",
+                    "en": "Smart Gadget",
+                    "es": "Gadget útil",
+                    "fr": "Gadget malin",
+                    "it": "Gadget utile"
+                },
                 "title": {
                     "de": "Mini-Powerbank oder Kabel-Organizer",
                     "en": "Pocket Powerbank or Tech Cable Pouch",
@@ -8645,7 +11273,13 @@ const DECKS = {
                 "id": 7,
                 "emoji": "🎟️",
                 "bg": "from-fuchsia-700 to-purple-900",
-                "tag": { "de": "Überraschung", "en": "Mini Experience", "es": "Sorpresa", "fr": "Surprise", "it": "Sorpresa" },
+                "tag": {
+                    "de": "Überraschung",
+                    "en": "Mini Experience",
+                    "es": "Sorpresa",
+                    "fr": "Surprise",
+                    "it": "Sorpresa"
+                },
                 "title": {
                     "de": "Rubbellos & Kaffee-/Kino-Gutschein",
                     "en": "Scratch Card & Coffee / Cinema Voucher",
@@ -8668,11 +11302,1576 @@ const DECKS = {
                     "it": "Vedi buoni regalo"
                 },
                 "actionUrl": "https://www.amazon.de/s?k=kinogutschein+geschenkkarte&tag=f05b1-21"
+            },
+            {
+                "id": 8,
+                "emoji": "🎧",
+                "tag": {
+                    "de": "Technik",
+                    "en": "Tech",
+                    "es": "Tecnología",
+                    "fr": "Tech",
+                    "it": "Tech"
+                },
+                "title": {
+                    "de": "Kabel-Organizer oder AirTag-Hülle",
+                    "en": "Cable Organizer / Tracker Case",
+                    "es": "Organizador de Cables",
+                    "fr": "Organiseur de Câbles",
+                    "it": "Organizer Cavi / Cover"
+                },
+                "desc": {
+                    "de": "Super praktisch für Rucksack & Reise (unter 15 €)",
+                    "en": "Clean everyday carry for bags & travel",
+                    "es": "Súper práctico para mochila y viajes",
+                    "fr": "Pratique pour sac à dos et voyage",
+                    "it": "Comodo per zaino e viaggi"
+                }
+            },
+            {
+                "id": 9,
+                "emoji": "🃏",
+                "tag": {
+                    "de": "Spiele",
+                    "en": "Games",
+                    "es": "Juegos",
+                    "fr": "Jeux",
+                    "it": "Giochi"
+                },
+                "title": {
+                    "de": "Mini-Kartenspiel (z. B. Skyjo / Wizard)",
+                    "en": "Pocket Card Game (Skyjo / Uno)",
+                    "es": "Juego de Cartas de Bolsillo",
+                    "fr": "Petit Jeu de Cartes",
+                    "it": "Gioco di Carte Tascabile"
+                },
+                "desc": {
+                    "de": "Passt in jeden Stiefel & sorgt sofort für Stimmung",
+                    "en": "Fits any stocking & sparks instant fun",
+                    "es": "Cabe en cualquier calcetín y divierte",
+                    "fr": "Glisse dans la botte et lance la soirée",
+                    "it": "Sta nella calza e diverte subito"
+                }
+            },
+            {
+                "id": 10,
+                "emoji": "☕",
+                "tag": {
+                    "de": "Genuss",
+                    "en": "Treats",
+                    "es": "Dulces",
+                    "fr": "Gourmandise",
+                    "it": "Golosità"
+                },
+                "title": {
+                    "de": "Edle Trinkschokolade am Stiel / Tee",
+                    "en": "Hot Chocolate Bombs / Winter Tea",
+                    "es": "Bombas de Chocolate Caliente",
+                    "fr": "Chocolat Chaud ou Thé d’Hiver",
+                    "it": "Cioccolata Calda o Tè"
+                },
+                "desc": {
+                    "de": "Wärmender Genuss für kalte Dezembertage",
+                    "en": "Cozy winter mug upgrade under $12",
+                    "es": "Capricho calentito para días fríos",
+                    "fr": "Douceur chaude pour journées d’hiver",
+                    "it": "Coccola calda per le giornate fredde"
+                }
+            },
+            {
+                "id": 11,
+                "emoji": "🧖‍♀️",
+                "tag": {
+                    "de": "Pflege",
+                    "en": "Self-Care",
+                    "es": "Cuidado",
+                    "fr": "Bien-être",
+                    "it": "Benessere"
+                },
+                "title": {
+                    "de": "Lippenbalsam-Set oder Handcreme",
+                    "en": "Winter Lip Balm / Hand Cream Set",
+                    "es": "Bálsamo Labial y Crema de Manos",
+                    "fr": "Baume à Lèvres & Crème Mains",
+                    "it": "Balsamo Labbra e Crema Mani"
+                },
+                "desc": {
+                    "de": "Rettet trockene Winterhaut & duftet dezent",
+                    "en": "Saves dry winter skin — actually useful",
+                    "es": "Útil para el frío y con aroma suave",
+                    "fr": "Utile contre le froid d’hiver",
+                    "it": "Utile per il freddo invernale"
+                }
+            },
+            {
+                "id": 12,
+                "emoji": "🕯️",
+                "tag": {
+                    "de": "Gemütlich",
+                    "en": "Cozy",
+                    "es": "Acogedor",
+                    "fr": "Cosy",
+                    "it": "Cosy"
+                },
+                "title": {
+                    "de": "Kleine Duftkerze im Glas (Zimt / Vanille)",
+                    "en": "Mini Scented Jar Candle",
+                    "es": "Mini Vela Aromática de Invierno",
+                    "fr": "Mini Bougie Parfumée d’Hiver",
+                    "it": "Mini Candela Profumata"
+                },
+                "desc": {
+                    "de": "Macht jeden Schreibtisch sofort gemütlicher",
+                    "en": "Instant cozy desk or bedside glow",
+                    "es": "Da calidez al escritorio al instante",
+                    "fr": "Ambiance chaleureuse immédiate",
+                    "it": "Atmosfera calda sulla scrivania"
+                }
+            },
+            {
+                "id": 13,
+                "emoji": "🔋",
+                "tag": {
+                    "de": "Praktisch",
+                    "en": "Useful",
+                    "es": "Práctico",
+                    "fr": "Pratique",
+                    "it": "Pratico"
+                },
+                "title": {
+                    "de": "Mini-Taschenlampe oder USB-Ladekabel",
+                    "en": "Braided Fast-Charge Cable / Mini Light",
+                    "es": "Cable Trenzado o Mini Linterna",
+                    "fr": "Câble Tressé ou Mini Lampe",
+                    "it": "Cavo Intrecciato o Mini Torcia"
+                },
+                "desc": {
+                    "de": "Braucht jeder, kauft sich aber selten selbst",
+                    "en": "Everyone needs a spare — never goes unused",
+                    "es": "Algo que siempre hace falta",
+                    "fr": "Toujours utile au quotidien",
+                    "it": "Serve sempre a tutti"
+                }
+            },
+            {
+                "id": 14,
+                "emoji": "🍫",
+                "tag": {
+                    "de": "Süß",
+                    "en": "Sweet",
+                    "es": "Dulce",
+                    "fr": "Sucré",
+                    "it": "Dolce"
+                },
+                "title": {
+                    "de": "Gourmet-Pralinen oder Spekulatius-Creme",
+                    "en": "Artisan Truffles / Speculoos Spread",
+                    "es": "Bombones o Crema Speculoos",
+                    "fr": "Pralines Fines ou Pâte Spéculoos",
+                    "it": "Praline Artigianali"
+                },
+                "desc": {
+                    "de": "Kleine Sünde, die garantiert nicht liegen bleibt",
+                    "en": "Small sweet treat that disappears fast",
+                    "es": "Pequeño capricho irresistible",
+                    "fr": "Petite gourmandise irrésistible",
+                    "it": "Piccola golosità irresistibile"
+                }
+            },
+            {
+                "id": 15,
+                "emoji": "🎨",
+                "tag": {
+                    "de": "Kreativ",
+                    "en": "Creative",
+                    "es": "Creativo",
+                    "fr": "Créatif",
+                    "it": "Creativo"
+                },
+                "title": {
+                    "de": "Schönes Notizbuch + Metall-Kugelschreiber",
+                    "en": "Pocket Notebook & Brass Pen",
+                    "es": "Libreta de Bolsillo y Bolígrafo",
+                    "fr": "Carnet de Poche & Stylo",
+                    "it": "Taccuino Tascabile e Penna"
+                },
+                "desc": {
+                    "de": "Für schnelle Ideen, To-dos & Reisen",
+                    "en": "Great for quick ideas, lists & travel",
+                    "es": "Ideal para ideas y listas diarias",
+                    "fr": "Parfait pour noter ses idées",
+                    "it": "Perfetto per appunti e idee"
+                }
+            }
+        ]
+    },
+    "streaming": {
+        "id": "movie",
+        "category": "entertainment",
+        "mode": "match",
+        "icon": "🎬",
+        "gradient": "from-indigo-500 to-purple-600",
+        "title": {
+            "de": "Streaming-Abend",
+            "en": "Movie Night Vibe",
+            "es": "Noche de Película",
+            "fr": "Soirée Film & Popcorn",
+            "it": "Serata Film & Divano"
+        },
+        "sub": {
+            "de": "Welches Genre gewinnt heute auf der Couch?",
+            "en": "Stop scrolling Netflix for 40 minutes",
+            "es": "Decidid qué ver en 30 segundos",
+            "fr": "Fini de scroller Netflix pendant 40 minutes",
+            "it": "Basta scorrere Netflix per 40 minuti senza scegliere"
+        },
+        "cards": [
+            {
+                "id": 0,
+                "emoji": "🕵️‍♂️",
+                "bg": "from-slate-700 to-slate-900",
+                "tag": {
+                    "de": "Spannung pur",
+                    "en": "Edge of your seat",
+                    "es": "Suspense puro",
+                    "fr": "En Haleine",
+                    "it": "Col Fiato Sospeso"
+                },
+                "title": {
+                    "de": "Mindfuck-Thriller mit Plot-Twist",
+                    "en": "Plot-Twist Psychological Thriller",
+                    "es": "Thriller con giro inesperado",
+                    "fr": "Thriller Psychologique à Rebondissements",
+                    "it": "Thriller Psicologico con Colpo di Scena"
+                },
+                "desc": {
+                    "de": "Mitraten bis zur letzten Minute.",
+                    "en": "Guessing who did it until the final scene.",
+                    "es": "Adivinar el final hasta el último minuto.",
+                    "fr": "Deviner qui est le coupable jusqu'à la dernière scène.",
+                    "it": "Cercare di capire il colpevole fino all'ultima inquadratura."
+                },
+                "actionLabel": {
+                    "de": "Top Thriller-Empfehlungen öffnen",
+                    "en": "See Top Thrillers",
+                    "es": "Ver mejores thrillers",
+                    "fr": "Voir les meilleurs thrillers",
+                    "it": "Migliori thriller da vedere"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+thriller+filme+mit+plot+twist+streaming"
+            },
+            {
+                "id": 1,
+                "emoji": "😂",
+                "bg": "from-amber-500 to-orange-600",
+                "tag": {
+                    "de": "Kopf ausschalten",
+                    "en": "Brain Off",
+                    "es": "Cero estrés",
+                    "fr": "Détente Totale",
+                    "it": "Risate & Relax"
+                },
+                "title": {
+                    "de": "Gute-Laune-Komödie",
+                    "en": "Feel-Good Comedy",
+                    "es": "Comedia para reírse",
+                    "fr": "Comédie Feel-Good Légère",
+                    "it": "Commedia Spensierata & Buonumore"
+                },
+                "desc": {
+                    "de": "Einfach lachen, abschalten und Snacks vernichten.",
+                    "en": "Zero heavy drama, just laughs.",
+                    "es": "Nada de dramas, solo risas.",
+                    "fr": "Zéro prise de tête, juste des rires complices.",
+                    "it": "Zero drammi pesanti, solo risate sincere."
+                },
+                "actionLabel": {
+                    "de": "Aktuelle Comedy-Hits zeigen",
+                    "en": "Top Comedies Streaming",
+                    "es": "Ver comedias recomendadas",
+                    "fr": "Comédies à voir en streaming",
+                    "it": "Commedie in streaming"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+komoedien+streaming+aktuell"
+            },
+            {
+                "id": 2,
+                "emoji": "🔪",
+                "bg": "from-red-800 to-neutral-900",
+                "tag": {
+                    "de": "Wahre Begebenheit",
+                    "en": "Real Cases",
+                    "es": "Casos reales",
+                    "fr": "Faits Réels",
+                    "it": "Casi Reali"
+                },
+                "title": {
+                    "de": "Packende True-Crime-Doku",
+                    "en": "True Crime Documentary",
+                    "es": "Documental True Crime",
+                    "fr": "Documentaire True Crime Captivant",
+                    "it": "Documentario True Crime Avvincente"
+                },
+                "desc": {
+                    "de": "Unglaubliche echte Kriminalfälle & Ermittlungen.",
+                    "en": "Wild real-life investigations.",
+                    "es": "Crímenes reales que parecen ficción.",
+                    "fr": "Des enquêtes réelles et des histoires hallucinantes.",
+                    "it": "Indagini reali che superano la fantasia."
+                },
+                "actionLabel": {
+                    "de": "Beste True-Crime-Dokus finden",
+                    "en": "Best True Crime Docs",
+                    "es": "Ver mejores True Crime",
+                    "fr": "Meilleurs docs true crime",
+                    "it": "Migliori documentari true crime"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+true+crime+dokus+netflix+prime"
+            },
+            {
+                "id": 3,
+                "emoji": "🚀",
+                "bg": "from-violet-700 to-indigo-950",
+                "tag": {
+                    "de": "Heimkino-Gefühl",
+                    "en": "Big Screen Vibe",
+                    "es": "Acción Épica",
+                    "fr": "Grand Spectacle",
+                    "it": "Effetto Cinema"
+                },
+                "title": {
+                    "de": "Sci-Fi oder Action-Blockbuster",
+                    "en": "Sci-Fi / Action Blockbuster",
+                    "es": "Ciencia Ficción o Acción",
+                    "fr": "Blockbuster Sci-Fi ou Action Spectaculaire",
+                    "it": "Blockbuster Sci-Fi o Film d'Azione"
+                },
+                "desc": {
+                    "de": "Starke Bilder, fetter Sound, andere Welten.",
+                    "en": "Epic visuals, huge sound, pure escapism.",
+                    "es": "Efectos brutales y pura adrenalina.",
+                    "fr": "Effets visuels épatants, gros son, immersion totale.",
+                    "it": "Effetti visivi spettacolari, gran sonoro ed evasione totale."
+                },
+                "actionLabel": {
+                    "de": "Top Sci-Fi & Action-Hits",
+                    "en": "Top Sci-Fi Blockbusters",
+                    "es": "Ver éxitos de acción",
+                    "fr": "Blockbusters recommandés",
+                    "it": "Migliori blockbuster sci-fi"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+scifi+action+filme+streaming"
+            },
+            {
+                "id": 4,
+                "emoji": "🍿",
+                "bg": "from-pink-600 to-rose-800",
+                "tag": {
+                    "de": "Nostalgie",
+                    "en": "2000s Throwback",
+                    "es": "Nostalgia",
+                    "fr": "Nostalgie Années 90/2000",
+                    "it": "Nostalgia Anni 90/2000"
+                },
+                "title": {
+                    "de": "Kultfilm aus den 90ern / 2000ern",
+                    "en": "90s / 2000s Cult Classic",
+                    "es": "Clásico de los 90 / 2000",
+                    "fr": "Film Culte des Années 90 ou 2000",
+                    "it": "Grande Classico Anni '90 o 2000"
+                },
+                "desc": {
+                    "de": "Ein Film, den man schon kennt und trotzdem liebt.",
+                    "en": "A comfort movie we both already love.",
+                    "es": "Una película mítica que nunca falla.",
+                    "fr": "Un film doudou qu'on connaît déjà par cœur.",
+                    "it": "Un film del cuore che entrambi amiamo già."
+                },
+                "actionLabel": {
+                    "de": "🎬 Auf Prime Video leihen/streamen",
+                    "en": "Rent/Stream on Prime Video",
+                    "es": "Ver en Prime Video",
+                    "fr": "Louer / regarder en streaming",
+                    "it": "Guarda su Prime Video"
+                },
+                "actionUrl": "https://www.amazon.de/s?k=kultfilme+90er+2000er&i=instant-video&tag=f05b1-21"
+            },
+            {
+                "id": 5,
+                "emoji": "👻",
+                "bg": "from-zinc-800 to-red-950",
+                "tag": {
+                    "de": "Gänsehaut",
+                    "en": "Spooky Vibe",
+                    "es": "Escalofríos",
+                    "fr": "Frissons & Mystère",
+                    "it": "Brividi & Mistero"
+                },
+                "title": {
+                    "de": "Grusel-, Mystery- oder Smarter Horrorfilm",
+                    "en": "Smart Horror or Supernatural Mystery",
+                    "es": "Terror Psicológico o Misterio",
+                    "fr": "Film d'Horreur Malin ou Mystère Surnaturel",
+                    "it": "Horror Intelligente o Mistero Soprannaturale"
+                },
+                "desc": {
+                    "de": "Licht komplett aus, Decke bis zur Nase ziehen und mitfiebern.",
+                    "en": "Lights off, blanket pulled up, spooky atmosphere.",
+                    "es": "Luces apagadas y tensión en el sofá.",
+                    "fr": "Lumières éteintes, plaid remonté jusqu'au nez.",
+                    "it": "Luci spente, coperta fin sopra gli occhi e brividi."
+                },
+                "actionLabel": {
+                    "de": "Beste Mystery- & Horrorfilme",
+                    "en": "Top Smart Horror Movies",
+                    "es": "Ver películas de misterio/terror",
+                    "fr": "Meilleurs films d'angoisse",
+                    "it": "Migliori horror d'autore"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+smart+horror+mystery+filme+streaming"
+            },
+            {
+                "id": 6,
+                "emoji": "🕵️‍♀️",
+                "bg": "from-amber-700 to-stone-900",
+                "tag": {
+                    "de": "Wer war der Täter?",
+                    "en": "Whodunit Puzzle",
+                    "es": "¿Quién fue?",
+                    "fr": "Énigme Policière",
+                    "it": "Giallo alla Knives Out"
+                },
+                "title": {
+                    "de": "Krimi-Rätsel à la ‚Knives Out‘ / Agatha Christie",
+                    "en": "Whodunit Murder Mystery (Knives Out Style)",
+                    "es": "Misterio de Detectives (Estilo Knives Out)",
+                    "fr": "Enquête Policière façon 'À Couteaux Tirés'",
+                    "it": "Giallo con Delitto stile 'Cena con Delitto'"
+                },
+                "desc": {
+                    "de": "Ein Mord, 8 Verdächtige – wer löst den Fall zuerst von der Couch aus?",
+                    "en": "One crime, a room full of suspects – guess the killer!",
+                    "es": "Un crimen, muchos sospechosos y a investigar.",
+                    "fr": "Un manoir, des suspects suspects – à nous de trouver le coupable !",
+                    "it": "Un delitto, una stanza piena di sospettati: indovina l'assassino!"
+                },
+                "actionLabel": {
+                    "de": "Whodunit-Filme finden",
+                    "en": "Best Whodunit Movies",
+                    "es": "Películas de misterio",
+                    "fr": "Meilleurs whodunits",
+                    "it": "Migliori film d'indagine"
+                },
+                "actionUrl": "https://www.google.com/search?q=filme+wie+knives+out+whodunit"
+            },
+            {
+                "id": 7,
+                "emoji": "✨",
+                "bg": "from-sky-600 to-indigo-900",
+                "tag": {
+                    "de": "Herz & Humor",
+                    "en": " Pixar / Ghibli Vibe",
+                    "es": "Animación Top",
+                    "fr": "Chef-d'Œuvre Visuel",
+                    "it": "Capolavoro d'Animazione"
+                },
+                "title": {
+                    "de": "Meisterwerk-Animation (Pixar, Ghibli, Spider-Verse)",
+                    "en": "Animated Masterpiece (Pixar, Ghibli, Spider-Verse)",
+                    "es": "Joya de Animación (Pixar, Ghibli, Spider-Verse)",
+                    "fr": "Bijou d'Animation (Pixar, Ghibli, Spider-Verse)",
+                    "it": "Capolavoro d'Animazione (Pixar, Ghibli, Spider-Verse)"
+                },
+                "desc": {
+                    "de": "Visuell beeindruckend, clever und voller Herz.",
+                    "en": "Visually stunning, clever and full of heart.",
+                    "es": "Visualmente increíble y con gran historia.",
+                    "fr": "Visuellement somptueux, intelligent et émouvant.",
+                    "it": "Visivamente magnifico, intelligente e ricco di cuore."
+                },
+                "actionLabel": {
+                    "de": "Beste Animationsfilme prüfen",
+                    "en": "Top Animated Movies",
+                    "es": "Mejores películas de animación",
+                    "fr": "Films d'animation à voir",
+                    "it": "Migliori film d'animazione"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+animationsfilme+fuer+erwachsene"
+            },
+            {
+                "id": 8,
+                "emoji": "💘",
+                "bg": "from-rose-500 to-pink-800",
+                "tag": {
+                    "de": "Herzklopfen & Witz",
+                    "en": "Rom-Com Night",
+                    "es": "Comedia Romántica",
+                    "fr": "Comédie Romantique",
+                    "it": "Rom-Com Brillante"
+                },
+                "title": {
+                    "de": "Rom-Com oder Liebesfilm mit gutem Humor",
+                    "en": "Sharp & Funny Romantic Comedy",
+                    "es": "Comedia Romántica con Buen Humor",
+                    "fr": "Comédie Romantique Brillante & Drôle",
+                    "it": "Commedia Romantica Spassosa & Intelligente"
+                },
+                "desc": {
+                    "de": "Charmant, witzig und null Kitsch-Überdosis.",
+                    "en": "Charming, witty and guaranteed good vibes.",
+                    "es": "Divertida, con química y buen rollo.",
+                    "fr": "Charme, répliques bien senties et bonne humeur garantie.",
+                    "it": "Dialoghi brillanti, risate e romanticismo garantito."
+                },
+                "actionLabel": {
+                    "de": "Beste Rom-Coms auf Streaming",
+                    "en": "Best Modern Rom-Coms",
+                    "es": "Mejores comedias románticas",
+                    "fr": "Meilleures comédies romantiques",
+                    "it": "Migliori commedie romantiche"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+romcoms+streaming"
+            },
+            {
+                "id": 9,
+                "emoji": "🌍",
+                "bg": "from-emerald-700 to-cyan-950",
+                "tag": {
+                    "de": "Staunen & Abschalten",
+                    "en": " Jaw-Dropping Nature",
+                    "es": "Naturaleza y Mundo",
+                    "fr": "Nature Époustouflante",
+                    "it": "Natura in 4K"
+                },
+                "title": {
+                    "de": "Atemberaubende Natur-, Weltraum- oder Reisereportage",
+                    "en": "4K Nature, Ocean or Space Documentary",
+                    "es": "Documental de Naturaleza, Viajes o Universo",
+                    "fr": "Documentaire Nature 4K, Océans ou Espace",
+                    "it": "Documentario Natura in 4K, Oceani o Spazio"
+                },
+                "desc": {
+                    "de": "Gigantische 4K-Aufnahmen zum Runterkommen und Staunen.",
+                    "en": "Incredible 4K footage to unwind and marvel at.",
+                    "es": "Imágenes espectaculares en 4K para desconectar.",
+                    "fr": "Images magnifiques pour s'évader et s'émerveiller.",
+                    "it": "Immagini spettacolari per rilassarsi e restare a bocca aperta."
+                },
+                "actionLabel": {
+                    "de": "Beste Natur- & Weltraum-Dokus",
+                    "en": "Top Nature Docs",
+                    "es": "Mejores documentales",
+                    "fr": "Top documentaires nature",
+                    "it": "Migliori documentari natura"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+natur+und+weltraum+dokus+streaming"
+            },
+            {
+                "id": 10,
+                "emoji": "🏦",
+                "bg": "from-yellow-600 to-zinc-900",
+                "tag": {
+                    "de": "Smarter Plan",
+                    "en": "Heist & Con-Artists",
+                    "es": "Robos y Estafas",
+                    "fr": "Braquage Malin",
+                    "it": "Colpo Perfetto"
+                },
+                "title": {
+                    "de": "Heist-Movie (Bankraub, Casino-Trick & coole Gangster)",
+                    "en": "Slick Heist Movie (Ocean's Eleven Style)",
+                    "es": "Película de Atracos Perfectos y Estafas",
+                    "fr": "Film de Braquage Stylé (Façon Ocean's Eleven)",
+                    "it": "Film di Rapina & Truffe stile Ocean's Eleven"
+                },
+                "desc": {
+                    "de": "Coole Musik, ein unmöglicher Tresor und ein genialer Trick.",
+                    "en": "Cool soundtrack, impossible vault and a clever twist.",
+                    "es": "Un plan maestro, ritmo rápido y giros.",
+                    "fr": "Bande-son cool, coffre-fort inviolable et coup monté génial.",
+                    "it": "Colonna sonora impeccabile, piano geniale e finale a sorpresa."
+                },
+                "actionLabel": {
+                    "de": "Beste Heist-Movies zeigen",
+                    "en": "Top Heist Movies",
+                    "es": "Mejores películas de atracos",
+                    "fr": "Top films de braquage",
+                    "it": "Migliori film di rapina"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+heist+movies+bankraub+filme"
+            },
+            {
+                "id": 11,
+                "emoji": "🏆",
+                "bg": "from-purple-700 to-slate-900",
+                "tag": {
+                    "de": "Kritiker-Liebling",
+                    "en": "Oscar / A24 Vibe",
+                    "es": "Cine Premiado",
+                    "fr": "Pépite Indé / Oscar",
+                    "it": "Cinema d'Autore / Oscar"
+                },
+                "title": {
+                    "de": "Preisgekröntes Highlight (Oscar-Gewinner / A24-Film)",
+                    "en": "Award-Winning Indie / Oscar Highlight",
+                    "es": "Película Premiada (Óscar / Cine Indie)",
+                    "fr": "Film Récompensé aux Oscars ou Pépite A24",
+                    "it": "Film da Oscar o Gioiello Indipendente A24"
+                },
+                "desc": {
+                    "de": "Ein außergewöhnlicher Film, über den man noch tagelang redet.",
+                    "en": "A standout movie you'll talk about for days.",
+                    "es": "Un peliculón del que hablaréis durante días.",
+                    "fr": "Une œuvre marquante dont on reparle encore des jours après.",
+                    "it": "Un film indimenticabile di cui continuerete a parlare per giorni."
+                },
+                "actionLabel": {
+                    "de": "Aktuelle Kritiker-Highlights",
+                    "en": "Top A24 & Oscar Movies",
+                    "es": "Ver películas premiadas",
+                    "fr": "Films primés à voir",
+                    "it": "Migliori film premiati"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+oscar+a24+filme+streaming"
+            },
+            {
+                "id": 12,
+                "emoji": "🏔️",
+                "bg": "from-teal-700 to-stone-900",
+                "tag": {
+                    "de": "Puls auf 180",
+                    "en": "Survival & Adventure",
+                    "es": "Supervivencia",
+                    "fr": "Survie & Aventure",
+                    "it": "Sopravvivenza & Avventura"
+                },
+                "title": {
+                    "de": "Survival-, Abenteuer- oder Katastrophen-Thriller",
+                    "en": "High-Stakes Survival & Adventure Movie",
+                    "es": "Aventura Extrema o Supervivencia",
+                    "fr": "Thriller d'Aventure et Survie Extrême",
+                    "it": "Thriller di Sopravvivenza & Grande Avventura"
+                },
+                "desc": {
+                    "de": "Mensch gegen Natur, Bergsteigen, Dschungel oder offenes Meer.",
+                    "en": "Against all odds in the wild, mountains or ocean.",
+                    "es": "Adrenalina pura en la naturaleza o el mar.",
+                    "fr": "Seuls face aux éléments dans la nature sauvage ou en mer.",
+                    "it": "Lotta contro gli elementi nella natura selvaggia o in mare aperto."
+                },
+                "actionLabel": {
+                    "de": "Beste Survival-Filme",
+                    "en": "Best Survival Movies",
+                    "es": "Mejores películas de supervivencia",
+                    "fr": "Films de survie captivants",
+                    "it": "Migliori film di avventura"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+survival+abenteuer+filme"
+            },
+            {
+                "id": 13,
+                "emoji": "🎬",
+                "bg": "from-rose-700 to-amber-900",
+                "tag": {
+                    "de": "Unglaubliche Biografie",
+                    "en": "Based on True Events",
+                    "es": "Historia Real",
+                    "fr": "Histoire Vraie",
+                    "it": "Ispirato a Fatti Reali"
+                },
+                "title": {
+                    "de": "Biopic / Wahre Geschichte (Musik, Sport oder Genie)",
+                    "en": "Inspiring True Story / Biopic",
+                    "es": "Basada en Hechos Reales / Biopic",
+                    "fr": "Biopic Inspirant / Basé sur une Histoire Vraie",
+                    "it": "Biopic Ispirante o Storia Vera Incredibile"
+                },
+                "desc": {
+                    "de": "Mitreißende Filme über echte Legenden, Skandale oder Rekorde.",
+                    "en": "Incredible real-life legends, scandals or triumphs.",
+                    "es": "Historias reales increíbles que inspiran.",
+                    "fr": "Des légendes réelles du sport, de la musique ou de la science.",
+                    "it": "Storie vere di campioni, geni o scandali che lasciano il segno."
+                },
+                "actionLabel": {
+                    "de": "Top Filme nach wahrer Geschichte",
+                    "en": "Best True Story Movies",
+                    "es": "Películas basadas en hechos reales",
+                    "fr": "Meilleurs biopics",
+                    "it": "Migliori film biografici"
+                },
+                "actionUrl": "https://www.google.com/search?q=beste+filme+nach+wahrer+begebenheit"
+            }
+        ]
+    },
+    "chores": {
+        "id": "household",
+        "category": "chores",
+        "mode": "chores",
+        "icon": "🧹",
+        "gradient": "from-teal-500 to-emerald-600",
+        "title": {
+            "de": "Haushalts-Deal (Mit Anti-Match!)",
+            "en": "Chore Splitter (Anti-Match!)",
+            "es": "Reparto del Hogar (¡Anti-Match!)",
+            "fr": "Partage des Tâches (Avec Anti-Match !)",
+            "it": "Divisione Compiti di Casa (Con Anti-Match!)"
+        },
+        "sub": {
+            "de": "Wer übernimmt was? Wo beide NEIN wischen, entscheidet das Los!",
+            "en": "Swipe YES on tasks you'll do. Mutual NO triggers fair tie-breaker!",
+            "es": "Desliza SÍ a lo que haces. ¡Doble NO se sortea al 50%!",
+            "fr": "Qui s'occupe de quoi ? Si les deux disent NON, le sort décide !",
+            "it": "Chi fa cosa? Se entrambi rifiutate col NO, decide la sorte!"
+        },
+        "cards": [
+            {
+                "id": 0,
+                "emoji": "🛒",
+                "bg": "from-sky-600 to-blue-900",
+                "tag": {
+                    "de": "Versorgung",
+                    "en": "Groceries",
+                    "es": "Supermercado",
+                    "fr": "Courses & Sacs",
+                    "it": "Spesa al Supermercato"
+                },
+                "title": {
+                    "de": "Einkaufen gehen & Taschen schleppen",
+                    "en": "Grocery Shopping & Carrying Bags",
+                    "es": "Ir al Supermercado y Cargar Bolsas",
+                    "fr": "Faire les courses & porter les sacs",
+                    "it": "Fare la spesa e portare su le buste"
+                },
+                "desc": {
+                    "de": "Rechts = Mach ich heute! Links = Bitte nicht ich!",
+                    "en": "Swipe Right = I'll do it! Left = Please not me!",
+                    "es": "Derecha = ¡Yo voy! Izquierda = ¡Paso!",
+                    "fr": "Swipe à droite = Je m'en charge ! À gauche = Pitié pas moi !",
+                    "it": "Destra = Me ne occupo io! Sinistra = Ti prego io no!"
+                },
+                "actionLabel": {
+                    "de": "Einkaufsliste öffnen",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 1,
+                "emoji": "🍽️",
+                "bg": "from-emerald-600 to-teal-900",
+                "tag": {
+                    "de": "Küchen-Dienst",
+                    "en": "Kitchen Duty",
+                    "es": "Cocina",
+                    "fr": "Cuisine & Vaisselle",
+                    "it": "Cucina & Lavastoviglie"
+                },
+                "title": {
+                    "de": "Küche aufräumen & Spülmaschine",
+                    "en": "Clean Kitchen & Dishwasher",
+                    "es": "Recoger Cocina y Lavavajillas",
+                    "fr": "Ranger la cuisine & vider le lave-vaisselle",
+                    "it": "Pulire la cucina e svuotare la lavastoviglie"
+                },
+                "desc": {
+                    "de": "Arbeitsflächen abwischen, Geschirr ein-/ausräumen.",
+                    "en": "Wipe counters and load/unload dishwasher.",
+                    "es": "Limpiar encimera y poner/vaciar lavavajillas.",
+                    "fr": "Nettoyer les plans de travail et ranger la vaisselle propre.",
+                    "it": "Passare i piani e sistemare piatti e bicchieri."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 2,
+                "emoji": "🧹",
+                "bg": "from-purple-600 to-indigo-900",
+                "tag": {
+                    "de": "Boden-Action",
+                    "en": "Floors",
+                    "es": "Suelos",
+                    "fr": "Sols",
+                    "it": "Pavimenti"
+                },
+                "title": {
+                    "de": "Staubsaugen & Boden wischen",
+                    "en": "Vacuuming & Mopping Floors",
+                    "es": "Pasar la Aspiradora y Fregar",
+                    "fr": "Passer l'aspirateur & la serpillère",
+                    "it": "Passare l'aspirapolvere e lavare i pavimenti"
+                },
+                "desc": {
+                    "de": "Einmal durch alle Zimmer für frisches Barfuß-Gefühl.",
+                    "en": "Quick vacuum run through the rooms.",
+                    "es": "Dejar el suelo impecable en toda la casa.",
+                    "fr": "Un coup d'aspirateur rapide dans toutes les pièces.",
+                    "it": "Una passata veloce di aspirapolvere in tutte le stanze."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 3,
+                "emoji": "🧺",
+                "bg": "from-pink-600 to-rose-900",
+                "tag": {
+                    "de": "Textil-Pflege",
+                    "en": "Laundry",
+                    "es": "Colada",
+                    "fr": "Linge",
+                    "it": "Bucato"
+                },
+                "title": {
+                    "de": "Wäsche waschen, aufhängen & falten",
+                    "en": "Wash, Hang & Fold Laundry",
+                    "es": "Lavar, Tender y Doblar Ropa",
+                    "fr": "Laver, étendre & plier le linge",
+                    "it": "Lavare, stendere e piegare il bucato"
+                },
+                "desc": {
+                    "de": "Maschine anwerfen und den Wäscheberg besiegen.",
+                    "en": "Conquer the laundry basket today.",
+                    "es": "Acabar con la montaña de ropa.",
+                    "fr": "Venir à bout du panier à linge aujourd'hui.",
+                    "it": "Affrontare e svuotare la cesta dei panni oggi."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 4,
+                "emoji": "🗑️",
+                "bg": "from-amber-600 to-stone-900",
+                "tag": {
+                    "de": "Kurzer Gang raus",
+                    "en": "Quick Outside Run",
+                    "es": "Bajar a la calle",
+                    "fr": "Poubelles & Tri",
+                    "it": "Spazzatura & Differenziata"
+                },
+                "title": {
+                    "de": "Müll, Altpapier & Altglas runterbringen",
+                    "en": "Take Out Trash & Recycling",
+                    "es": "Bajar la Basura y Reciclaje",
+                    "fr": "Sortir les poubelles & le recyclage",
+                    "it": "Buttare la spazzatura, carta e vetro"
+                },
+                "desc": {
+                    "de": "In 5 Minuten erledigt, aber keiner geht gern zur Tonne.",
+                    "en": "Takes 5 minutes, yet nobody wants to go.",
+                    "es": "Son 5 minutos pero nadie quiere ir.",
+                    "fr": "Ça prend 5 minutes, mais personne n'a envie d'y aller.",
+                    "it": "Ci vogliono 5 minuti, ma nessuno vuole mai scendere."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 5,
+                "emoji": "🫧",
+                "bg": "from-cyan-600 to-blue-950",
+                "tag": {
+                    "de": "Glanz-Faktor",
+                    "en": "Bathroom",
+                    "es": "Baño",
+                    "fr": "Salle de Bain",
+                    "it": "Bagno & Specchio"
+                },
+                "title": {
+                    "de": "Bad, Waschbecken & Spiegel putzen",
+                    "en": "Clean Bathroom & Mirror",
+                    "es": "Limpiar el Baño y Espejo",
+                    "fr": "Nettoyer la salle de bain, le lavabo & le miroir",
+                    "it": "Pulire il bagno, lavandino e specchio"
+                },
+                "desc": {
+                    "de": "Einmal auf Hochglanz bringen für Hotel-Feeling.",
+                    "en": "Make the sink and mirror sparkle again.",
+                    "es": "Dejar el baño reluciente como un hotel.",
+                    "fr": "Faire briller le lavabo, la douche et le miroir.",
+                    "it": "Far brillare lavandino, rubinetti e specchio."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 6,
+                "emoji": "🛏️",
+                "bg": "from-indigo-600 to-slate-900",
+                "tag": {
+                    "de": "Hotel-Gefühl",
+                    "en": "Fresh Sheets",
+                    "es": "Dormitorio",
+                    "fr": "Draps Propres",
+                    "it": "Lenzuola Fresche"
+                },
+                "title": {
+                    "de": "Betten frisch beziehen & Schlafzimmer lüften",
+                    "en": "Change Bed Sheets & Air Out Bedroom",
+                    "es": "Cambiar las Sábanas y Ventilar",
+                    "fr": "Changer les draps & aérer la chambre",
+                    "it": "Cambiare le lenzuola e arieggiare la camera"
+                },
+                "desc": {
+                    "de": "Nichts schläft sich besser als frische Bettwäsche am Abend!",
+                    "en": "Nothing beats sleeping in fresh sheets tonight.",
+                    "es": "Dormir hoy en sábanas recién puestas.",
+                    "fr": "Rien ne vaut le bonheur de dormir dans des draps frais ce soir.",
+                    "it": "Niente batte la sensazione di dormire in lenzuola pulite stasera."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 7,
+                "emoji": "🍾",
+                "bg": "from-lime-700 to-stone-900",
+                "tag": {
+                    "de": "Flaschen-Mission",
+                    "en": "Bottle Return",
+                    "es": "Envases",
+                    "fr": "Verre & Boissons",
+                    "it": "Bottiglie & Bibite"
+                },
+                "title": {
+                    "de": "Pfandflaschen wegbringen & Getränke holen",
+                    "en": "Return Empty Bottles & Buy Drinks",
+                    "es": "Devolver Envases y Comprar Bebidas",
+                    "fr": "Déposer le verre / consigne & racheter de l'eau",
+                    "it": "Portare il vetro al cassonetto & comprare l'acqua"
+                },
+                "desc": {
+                    "de": "Die Pfandtüte in der Ecke endlich in Guthaben verwandeln.",
+                    "en": "Turn that bag of empty bottles into cash.",
+                    "es": "Vaciar la bolsa de botellas acumuladas.",
+                    "fr": "Débarrasser la réserve de bouteilles vides.",
+                    "it": "Liberare l'ingresso dalle bottiglie e casse vuote."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 8,
+                "emoji": "🍳",
+                "bg": "from-orange-600 to-red-900",
+                "tag": {
+                    "de": "Chefkoch heute",
+                    "en": "Chef Duty",
+                    "es": "Cocinar hoy",
+                    "fr": "Chef Cuisinier",
+                    "it": "Ai Fornelli"
+                },
+                "title": {
+                    "de": "Heute das Kochen / Essen machen übernehmen",
+                    "en": "Cook Dinner Tonight",
+                    "es": "Encargarse de Hacer la Cena Hoy",
+                    "fr": "Cuisiner le repas de ce soir",
+                    "it": "Cucinare la cena stasera per entrambi"
+                },
+                "desc": {
+                    "de": "Einer kocht lecker, der andere darf die Füße hochlegen.",
+                    "en": "One cooks the meal, the other relaxes.",
+                    "es": "Uno cocina rico y el otro descansa.",
+                    "fr": "L'un prépare le dîner avec amour, l'autre souffle.",
+                    "it": "Uno si mette ai fornelli, l'altro si rilassa."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 9,
+                "emoji": "🪴",
+                "bg": "from-emerald-700 to-green-950",
+                "tag": {
+                    "de": "Grüner Daumen",
+                    "en": "Plants & Surfaces",
+                    "es": "Plantas y Polvo",
+                    "fr": "Plantes & Poussière",
+                    "it": "Piante & Polvere"
+                },
+                "title": {
+                    "de": "Pflanzen gießen & Staub wischen (Regale / TV)",
+                    "en": "Water Plants & Dust Surfaces",
+                    "es": "Regar las Plantas y Quitar el Polvo",
+                    "fr": "Arroser les plantes & faire la poussière",
+                    "it": "Innaffiare le piante e spolverare i mobili"
+                },
+                "desc": {
+                    "de": "Damit die Zimmerpflanzen überleben und der Fernseher glänzt.",
+                    "en": "Keep the houseplants alive and shelves clean.",
+                    "es": "Que las plantas sobrevivan y los muebles brillen.",
+                    "fr": "Garder les plantes vertes en vie et dépoussiérer les étagères.",
+                    "it": "Mantenere vive le piante verdi e pulire mensole e TV."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 10,
+                "emoji": "🧊",
+                "bg": "from-sky-700 to-slate-900",
+                "tag": {
+                    "de": "Ordnungs-Check",
+                    "en": "Fridge & Couch",
+                    "es": "Orden rápido",
+                    "fr": "Salon & Frigo",
+                    "it": "Salotto & Frigo"
+                },
+                "title": {
+                    "de": "Wohnzimmer-Reset & Kühlschrank ausmisten",
+                    "en": "Tidy Living Room & Clear Fridge",
+                    "es": "Ordenar el Salón y Revisar la Nevera",
+                    "fr": "Ranger le salon & trier le frigo",
+                    "it": "Riordinare il salotto & controllare il frigo"
+                },
+                "desc": {
+                    "de": "Decken falten, Gläser wegräumen und Abgelaufenes aussortieren.",
+                    "en": "Fold blankets, clear cups and check the fridge.",
+                    "es": "Doblar mantas, recoger vasos y ordenar nevera.",
+                    "fr": "Plier les plaids, débarrasser les tasses et vérifier les dates.",
+                    "it": "Piegare i plaid, togliere le tazze e pulire il ripiano del frigo."
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            },
+            {
+                "id": 11,
+                "emoji": "📦",
+                "bg": "from-amber-700 to-zinc-900",
+                "tag": {
+                    "de": "Versand-Helden",
+                    "en": "Returns & Packages",
+                    "es": "Paquetes",
+                    "fr": "Colis & Retours",
+                    "it": "Resi & Pacchi"
+                },
+                "title": {
+                    "de": "Retouren & Pakete zur Packstation / Post bringen",
+                    "en": "Drop Off Returns & Packages",
+                    "es": "Llevar Paquetes o Devoluciones a Correos",
+                    "fr": "Déposer les retours et colis au relais postal",
+                    "it": "Portare i pacchi di reso alle poste o al locker"
+                },
+                "desc": {
+                    "de": "Bevor die Rückgabefrist abläuft schnell wegbringen!",
+                    "en": "Drop off those return boxes before the deadline!",
+                    "es": "Llevar las cajas antes de que pase el plazo.",
+                    "fr": "Déposer enfin ces cartons avant la date limite !",
+                    "it": "Spedire finalmente quei resi prima che scada il termine!"
+                },
+                "actionLabel": {
+                    "de": "Erledigt",
+                    "en": "Done",
+                    "es": "Listo",
+                    "fr": "Compris",
+                    "it": "Fatto"
+                },
+                "actionUrl": "#"
+            }
+        ]
+    },
+    "experiencegifts": {
+        "id": "experiencegifts",
+        "category": "trips",
+        "mode": "match",
+        "icon": "🎟️",
+        "gradient": "from-emerald-600 to-teal-700",
+        "title": {
+            "de": "Erlebnis- & Last-Minute-Geschenke",
+            "en": "Experience & Last-Minute Gifts",
+            "es": "Regalos de Experiencia y Última Hora",
+            "fr": "Cadeaux Expérience & Dernière Minute",
+            "it": "Regali Esperienza & Last-Minute"
+        },
+        "sub": {
+            "de": "Touren, Wellness & digitale Gutscheine sofort verschenken",
+            "en": "Tours, spa days & instant-delivery gift experiences",
+            "es": "Tours, spa y experiencias listas para regalar al instante",
+            "fr": "Visites, spa et coffrets d’expériences sans livraison",
+            "it": "Tour, spa ed esperienze pronte da regalare subito"
+        },
+        "cards": [
+            {
+                "id": 0,
+                "emoji": "🧖‍♀️",
+                "tag": {
+                    "de": "Wellness",
+                    "en": "Wellness",
+                    "es": "Bienestar",
+                    "fr": "Bien-être",
+                    "it": "Benessere"
+                },
+                "title": {
+                    "de": "Thermalbad & Massage-Auszeit",
+                    "en": "Thermal Spa & Massage Day",
+                    "es": "Día de Spa y Masaje",
+                    "fr": "Journée Spa & Massage",
+                    "it": "Giornata Spa e Massaggio"
+                },
+                "desc": {
+                    "de": "Gemeinsam abschalten mit Sauna, Pool & Massage",
+                    "en": "Unwind together with sauna, pools & massage",
+                    "es": "Desconexión total con sauna y masaje",
+                    "fr": "Détente absolue avec sauna et massage",
+                    "it": "Relax totale tra sauna e massaggi"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 1,
+                "emoji": "🍽️",
+                "tag": {
+                    "de": "Kulinarik",
+                    "en": "Food Tour",
+                    "es": "Gastronomía",
+                    "fr": "Gastronomie",
+                    "it": "Gastronomia"
+                },
+                "title": {
+                    "de": "Geführte Street-Food-Tour",
+                    "en": "Guided Street Food Tour",
+                    "es": "Tour Gastronómico Guiado",
+                    "fr": "Visite Gourmande Guidée",
+                    "it": "Tour Gastronomico Guidato"
+                },
+                "desc": {
+                    "de": "Versteckte Lokale entdecken & durch die Stadt schlemmen",
+                    "en": "Taste hidden local spots across the city",
+                    "es": "Descubre rincones locales probando platos",
+                    "fr": "Découvrez les meilleures adresses locales",
+                    "it": "Scopri locali nascosti assaggiando tutto"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 2,
+                "emoji": "🎭",
+                "tag": {
+                    "de": "Show",
+                    "en": "Live Show",
+                    "es": "Espectáculo",
+                    "fr": "Spectacle",
+                    "it": "Spettacolo"
+                },
+                "title": {
+                    "de": "Comedy-Club, Varieté oder Musical",
+                    "en": "Comedy Club or Live Show",
+                    "es": "Show de Comedia o Musical",
+                    "fr": "Spectacle d’Humour ou Comédie",
+                    "it": "Spettacolo Comedy o Musical"
+                },
+                "desc": {
+                    "de": "Unvergesslicher Abend mit Tickets direkt aufs Handy",
+                    "en": "Unforgettable night out with instant e-tickets",
+                    "es": "Noche inolvidable con entradas digitales",
+                    "fr": "Soirée inoubliable avec billets mobiles",
+                    "it": "Serata indimenticabile con biglietti digitali"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 3,
+                "emoji": "🍷",
+                "tag": {
+                    "de": "Genuss",
+                    "en": "Tasting",
+                    "es": "Cata",
+                    "fr": "Dégustation",
+                    "it": "Degustazione"
+                },
+                "title": {
+                    "de": "Wein- oder Cocktail-Tasting",
+                    "en": "Wine or Cocktail Tasting",
+                    "es": "Cata de Vinos o Cócteles",
+                    "fr": "Dégustation Vin ou Cocktails",
+                    "it": "Degustazione Vini o Cocktail"
+                },
+                "desc": {
+                    "de": "Verkostung mit Sommelier oder Barkeeper-Kurs",
+                    "en": "Guided tasting flight or mixology session",
+                    "es": "Cata guiada o taller de coctelería",
+                    "fr": "Dégustation guidée ou atelier cocktails",
+                    "it": "Degustazione guidata o corso cocktail"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 4,
+                "emoji": "🌅",
+                "tag": {
+                    "de": "Romantik",
+                    "en": "Scenic",
+                    "es": "Romántico",
+                    "fr": "Romantique",
+                    "it": "Romantico"
+                },
+                "title": {
+                    "de": "Sonnenuntergangs-Bootstour",
+                    "en": "Sunset River or Harbor Cruise",
+                    "es": "Crucero al Atardecer",
+                    "fr": "Croisière au Coucher du Soleil",
+                    "it": "Crociera al Tramonto"
+                },
+                "desc": {
+                    "de": "Skyline oder Küste bei Golden Hour vom Wasser aus",
+                    "en": "Golden-hour views from the water",
+                    "es": "Vistas doradas desde el agua",
+                    "fr": "Vue dorée depuis l’eau au coucher du soleil",
+                    "it": "Vista dorata dall’acqua al tramonto"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 5,
+                "emoji": "🎨",
+                "tag": {
+                    "de": "Kreativ",
+                    "en": "Workshop",
+                    "es": "Taller",
+                    "fr": "Atelier",
+                    "it": "Laboratorio"
+                },
+                "title": {
+                    "de": "Töpfer-, Mal- oder Barista-Workshop",
+                    "en": "Pottery, Paint & Sip or Barista Class",
+                    "es": "Taller de Cerámica o Barista",
+                    "fr": "Atelier Poterie ou Barista",
+                    "it": "Corso di Ceramica o Barista"
+                },
+                "desc": {
+                    "de": "Neues ausprobieren & eigenes Erinnerungsstück mitnehmen",
+                    "en": "Hands-on class with your own creation to keep",
+                    "es": "Aprende algo nuevo y llévate tu pieza",
+                    "fr": "Apprenez ensemble et repartez avec votre œuvre",
+                    "it": "Imparate qualcosa e portate a casa l’opera"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 6,
+                "emoji": "🕵️",
+                "tag": {
+                    "de": "Abenteuer",
+                    "en": "Adventure",
+                    "es": "Aventura",
+                    "fr": "Aventure",
+                    "it": "Avventura"
+                },
+                "title": {
+                    "de": "Outdoor-Escape-Game durch die Altstadt",
+                    "en": "Outdoor City Escape Quest",
+                    "es": "Escape Game Urbano al Aire Libre",
+                    "fr": "Escape Game Urbain en Plein Air",
+                    "it": "Escape Game Urbano all’Aperto"
+                },
+                "desc": {
+                    "de": "Rätsel knacken & geheime Ecken der Stadt entdecken",
+                    "en": "Solve clues through historic streets",
+                    "es": "Resuelve enigmas por el casco antiguo",
+                    "fr": "Résolvez des énigmes dans la ville",
+                    "it": "Risolvete indizi per le vie del centro"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 7,
+                "emoji": "🏔️",
+                "tag": {
+                    "de": "Natur",
+                    "en": "Day Trip",
+                    "es": "Excursión",
+                    "fr": "Excursion",
+                    "it": "Gita"
+                },
+                "title": {
+                    "de": "Tagesausflug in die Berge oder Weinberge",
+                    "en": "Scenic Mountain or Vineyard Day Trip",
+                    "es": "Excursión a la Montaña o Viñedos",
+                    "fr": "Excursion Montagne ou Vignobles",
+                    "it": "Gita in Montagna o nei Vigneti"
+                },
+                "desc": {
+                    "de": "Raus aus dem Alltag – Natur, Aussicht & Einkehr",
+                    "en": "Escape the city for fresh air & views",
+                    "es": "Escapada de un día con vistas y aire puro",
+                    "fr": "Évasion d’un jour entre nature et vues",
+                    "it": "Gita fuori porta tra natura e panorami"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 8,
+                "emoji": "🏛️",
+                "tag": {
+                    "de": "Kultur",
+                    "en": "Culture",
+                    "es": "Cultura",
+                    "fr": "Culture",
+                    "it": "Cultura"
+                },
+                "title": {
+                    "de": "Skip-the-Line Museum oder Schloss-Tour",
+                    "en": "Skip-the-Line Museum or Castle Pass",
+                    "es": "Entrada Sin Colas a Museo o Castillo",
+                    "fr": "Billet Coupe-File Musée ou Château",
+                    "it": "Biglietto Salta-Fila Museo o Castello"
+                },
+                "desc": {
+                    "de": "Ohne Anstehen in die schönsten Ausstellungen",
+                    "en": "Zero waiting in line at top landmarks",
+                    "es": "Sin hacer cola en los mejores monumentos",
+                    "fr": "Sans file d’attente aux lieux cultes",
+                    "it": "Senza code nei luoghi più belli"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 9,
+                "emoji": "👨‍🍳",
+                "tag": {
+                    "de": "Kochen",
+                    "en": "Cooking",
+                    "es": "Cocina",
+                    "fr": "Cuisine",
+                    "it": "Cucina"
+                },
+                "title": {
+                    "de": "Italienischer Pasta- oder Sushi-Kochkurs",
+                    "en": "Fresh Pasta or Sushi Cooking Class",
+                    "es": "Clase de Pasta Fresca o Sushi",
+                    "fr": "Cours de Pâtes Fraîches ou Sushi",
+                    "it": "Corso di Pasta Fresca o Sushi"
+                },
+                "desc": {
+                    "de": "Gemeinsam schnibbeln, kochen & genießen",
+                    "en": "Cook from scratch with a local chef",
+                    "es": "Cocina desde cero con un chef local",
+                    "fr": "Cuisinez avec un chef puis dégustez",
+                    "it": "Cucinate con uno chef e gustate insieme"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 10,
+                "emoji": "📸",
+                "tag": {
+                    "de": "Stadttour",
+                    "en": "City Walk",
+                    "es": "Tour",
+                    "fr": "Visite",
+                    "it": "Tour"
+                },
+                "title": {
+                    "de": "Abendliche Lichter- oder Nachtwächter-Tour",
+                    "en": "Evening Lantern or Night Tour",
+                    "es": "Tour Nocturno con Linternas",
+                    "fr": "Visite Nocturne aux Lanternes",
+                    "it": "Tour Notturno della Città"
+                },
+                "desc": {
+                    "de": "Spannende Stadtgeschichten bei Dunkelheit",
+                    "en": "Atmospheric evening stories & hidden alleys",
+                    "es": "Historias nocturnas y callejones secretos",
+                    "fr": "Histoires nocturnes et ruelles secrètes",
+                    "it": "Storie notturne e vicoli nascosti"
+                },
+                "targetType": "gyg"
+            },
+            {
+                "id": 11,
+                "emoji": "🎁",
+                "tag": {
+                    "de": "Last-Minute",
+                    "en": "Instant Gift",
+                    "es": "Instantáneo",
+                    "fr": "Instantané",
+                    "it": "Istantaneo"
+                },
+                "title": {
+                    "de": "Amazon-Erlebnis- oder Wunsch-Gutschein",
+                    "en": "Instant Digital Gift Card",
+                    "es": "Tarjeta Regalo Digital al Instante",
+                    "fr": "Carte Cadeau Digitale Immédiate",
+                    "it": "Buono Regalo Digitale Istantaneo"
+                },
+                "desc": {
+                    "de": "Sofort per E-Mail oder zum Ausdrucken in 2 Minuten",
+                    "en": "Delivered in 2 minutes by email or print",
+                    "es": "Listo en 2 minutos para imprimir o enviar",
+                    "fr": "Reçu en 2 minutes par e-mail",
+                    "it": "Pronto in 2 minuti via email o stampa"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 12,
+                "emoji": "🎲",
+                "tag": {
+                    "de": "Zuhause",
+                    "en": "At Home",
+                    "es": "En Casa",
+                    "fr": "À la Maison",
+                    "it": "A Casa"
+                },
+                "title": {
+                    "de": "Krimi-Dinner-Box für zu Hause",
+                    "en": "Murder Mystery Dinner Box",
+                    "es": "Juego de Cena de Misterio",
+                    "fr": "Coffret Soirée Enquête",
+                    "it": "Cena con Delitto in Scatola"
+                },
+                "desc": {
+                    "de": "Ein gemeinsamer Theaterabend mit Freunden am Esstisch",
+                    "en": "Host an unforgettable mystery dinner night",
+                    "es": "Una noche de misterio en tu propio comedor",
+                    "fr": "Une soirée enquête mémorable à table",
+                    "it": "Una serata con delitto a casa vostra"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 13,
+                "emoji": "💆‍♀️",
+                "tag": {
+                    "de": "Wellness",
+                    "en": "Home Spa",
+                    "es": "Spa en Casa",
+                    "fr": "Spa Maison",
+                    "it": "Spa a Casa"
+                },
+                "title": {
+                    "de": "Luxus-Home-Spa & Badesalz-Box",
+                    "en": "Luxury Home Spa Gift Box",
+                    "es": "Caja Regalo Spa en Casa",
+                    "fr": "Coffret Spa Détente Maison",
+                    "it": "Cofanetto Spa a Casa"
+                },
+                "desc": {
+                    "de": "Aromatherapie, Massageöl & Kerzenschein für daheim",
+                    "en": "Aromatherapy, bath salts & cozy robes",
+                    "es": "Aromaterapia y sales de baño para casa",
+                    "fr": "Aromathérapie et sels de bain",
+                    "it": "Aromaterapia e sali da bagno"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 14,
+                "emoji": "☕",
+                "tag": {
+                    "de": "Genuss",
+                    "en": "Tasting Box",
+                    "es": "Caja Cata",
+                    "fr": "Coffret",
+                    "it": "Box"
+                },
+                "title": {
+                    "de": "Kaffee-, Tee- oder Craft-Beer-Probierbox",
+                    "en": "World Coffee or Craft Tasting Box",
+                    "es": "Caja Degustación de Café o Cerveza",
+                    "fr": "Coffret Dégustation Café ou Bière",
+                    "it": "Box Degustazione Caffè o Birra"
+                },
+                "desc": {
+                    "de": "Monatliche oder einmalige Genussreise fürs Wohnzimmer",
+                    "en": "Curated tasting flight delivered to your door",
+                    "es": "Viaje de sabores directo a casa",
+                    "fr": "Voyage gustatif livré chez soi",
+                    "it": "Viaggio di sapori a casa propria"
+                },
+                "targetType": "amazon"
+            },
+            {
+                "id": 15,
+                "emoji": "✈️",
+                "tag": {
+                    "de": "Wochenende",
+                    "en": "Weekend",
+                    "es": "Fin de Semana",
+                    "fr": "Week-end",
+                    "it": "Weekend"
+                },
+                "title": {
+                    "de": "Kurztrip-Hotel- oder Städtetrip-Gutschein",
+                    "en": "Boutique Weekend Getaway Voucher",
+                    "es": "Escapada de Fin de Semana",
+                    "fr": "Bon Week-end Évasion",
+                    "it": "Buono Weekend Fuori Porta"
+                },
+                "desc": {
+                    "de": "2 Nächte rauskommen – Ziel gemeinsam per Agreesy wählen!",
+                    "en": "2 nights away — pick the city together!",
+                    "es": "2 noches fuera y elegid destino juntos",
+                    "fr": "2 nuits d’évasion à choisir ensemble",
+                    "it": "2 notti fuori scegliendo la meta insieme"
+                },
+                "targetType": "gyg"
             }
         ]
     }
 };
-
-// Aliases for seamless routing, deep linking, and backwards compatibility:
-DECKS.streaming = DECKS.movie;
-DECKS.chores = DECKS.household;

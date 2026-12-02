@@ -918,6 +918,7 @@ function setLang(lang) {
     setText('t-roulette-filter-label', t.rouletteFilterLabel);
     setText('t-roulette-spin-btn', t.rouletteSpinBtn);
     setText('t-share-card-btn', t.shareCardBtn);
+    setText('t-share-story-btn', t.shareStoryBtn);
     setText('t-chores-share-card', t.choresShareCardBtn);
     setText('t-history-toggle', t.historyToggle);
     setText('t-history-local-note', t.historyLocalNote);
@@ -4398,49 +4399,63 @@ function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
     return y;
 }
 
-async function shareMatchCardImage(kind) {
-    trackUmamiEvent('share_click', { type: `card_image_${kind || 'match'}`, deck: currentDeckId });
+async function shareMatchCardImage(kind, ratio = 'square') {
+    const isStory = ratio === 'story';
+    trackUmamiEvent('share_click', { type: `card_image_${kind || 'match'}_${isStory ? 'story' : 'square'}`, deck: currentDeckId });
     const t = I18N[currentLang] || I18N.de;
+    const W = 1080;
+    const H = isStory ? 1920 : 1080;
+    const yOff = isStory ? 280 : 0;
     const canvas = document.createElement('canvas');
-    canvas.width = 1080;
-    canvas.height = 1080;
+    canvas.width = W;
+    canvas.height = H;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
     // 1. Warm Editorial Paper (#FAF6F0) + Soft Coral & Sage Radial Glows
     ctx.fillStyle = '#FAF6F0';
-    ctx.fillRect(0, 0, 1080, 1080);
+    ctx.fillRect(0, 0, W, H);
 
-    const glow1 = ctx.createRadialGradient(180, 140, 20, 180, 140, 520);
-    glow1.addColorStop(0, 'rgba(224, 90, 58, 0.13)');
+    const glow1 = ctx.createRadialGradient(180, 140 + yOff * 0.5, 20, 180, 140 + yOff * 0.5, 580);
+    glow1.addColorStop(0, 'rgba(224, 90, 58, 0.14)');
     glow1.addColorStop(1, 'rgba(224, 90, 58, 0)');
     ctx.fillStyle = glow1;
-    ctx.fillRect(0, 0, 1080, 1080);
+    ctx.fillRect(0, 0, W, H);
 
-    const glow2 = ctx.createRadialGradient(900, 900, 20, 900, 900, 520);
-    glow2.addColorStop(0, 'rgba(45, 106, 79, 0.12)');
+    const glow2 = ctx.createRadialGradient(900, H - 180, 20, 900, H - 180, 580);
+    glow2.addColorStop(0, 'rgba(45, 106, 79, 0.13)');
     glow2.addColorStop(1, 'rgba(45, 106, 79, 0)');
     ctx.fillStyle = glow2;
-    ctx.fillRect(0, 0, 1080, 1080);
+    ctx.fillRect(0, 0, W, H);
+
+    if (isStory) {
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#E05A3A';
+        ctx.font = '800 28px "Plus Jakarta Sans", -apple-system, sans-serif';
+        ctx.fillText((t.shareCardSubtitle || 'GEEINIGT OHNE DISKUSSION').toUpperCase(), 540, 205);
+    }
 
     // 2. Clean White Editorial Card with Soft Shadow
+    const cardY = isStory ? 260 : 68;
+    const cardH = isStory ? 1320 : 944;
     ctx.save();
     ctx.shadowColor = 'rgba(42, 33, 28, 0.10)';
     ctx.shadowBlur = 44;
     ctx.shadowOffsetY = 18;
     ctx.fillStyle = '#FFFFFF';
     ctx.beginPath();
-    ctx.roundRect(68, 68, 944, 944, 48);
+    ctx.roundRect(68, cardY, 944, cardH, 48);
     ctx.fill();
     ctx.restore();
 
     ctx.strokeStyle = 'rgba(42, 33, 28, 0.09)';
     ctx.lineWidth = 2.5;
     ctx.beginPath();
-    ctx.roundRect(68, 68, 944, 944, 48);
+    ctx.roundRect(68, cardY, 944, cardH, 48);
     ctx.stroke();
 
     // 3. Agreesy App Logo + Wordmark Top Left
+    const headY = cardY + 54;
     try {
         const logoImg = await new Promise((resolve, reject) => {
             const img = new Image();
@@ -4450,28 +4465,28 @@ async function shareMatchCardImage(kind) {
         });
         ctx.save();
         ctx.beginPath();
-        ctx.roundRect(122, 122, 54, 54, 14);
+        ctx.roundRect(122, headY, 54, 54, 14);
         ctx.clip();
-        ctx.drawImage(logoImg, 122, 122, 54, 54);
+        ctx.drawImage(logoImg, 122, headY, 54, 54);
         ctx.restore();
     } catch (e) {
         ctx.strokeStyle = '#2A211C';
         ctx.lineWidth = 6;
         ctx.beginPath();
-        ctx.arc(146, 150, 18, 0, Math.PI * 2);
+        ctx.arc(146, headY + 28, 18, 0, Math.PI * 2);
         ctx.stroke();
         ctx.strokeStyle = '#E05A3A';
         ctx.beginPath();
-        ctx.arc(166, 150, 18, 0, Math.PI * 2);
+        ctx.arc(166, headY + 28, 18, 0, Math.PI * 2);
         ctx.stroke();
     }
 
     ctx.fillStyle = '#2A211C';
     ctx.font = '800 38px "Plus Jakarta Sans", -apple-system, sans-serif';
     ctx.textAlign = 'left';
-    ctx.fillText('agreesy', 194, 162);
+    ctx.fillText('agreesy', 194, headY + 40);
     ctx.fillStyle = '#E05A3A';
-    ctx.fillText('.', 194 + ctx.measureText('agreesy').width, 162);
+    ctx.fillText('.', 194 + ctx.measureText('agreesy').width, headY + 40);
 
     // 4. Determine Content (Match vs. Chores vs. Wrapped)
     let badgeText = t.shareCardSubtitle || 'GEEINIGT OHNE DISKUSSION';
@@ -4532,17 +4547,19 @@ async function shareMatchCardImage(kind) {
     ctx.strokeStyle = 'rgba(45, 106, 79, 0.35)';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.roundRect(952 - badgeW, 122, badgeW, 50, 25);
+    ctx.roundRect(952 - badgeW, headY, badgeW, 50, 25);
     ctx.fill();
     ctx.stroke();
     ctx.fillStyle = '#2D6A4F';
     ctx.textAlign = 'center';
-    ctx.fillText(badgeText, 952 - badgeW / 2, 155);
+    ctx.fillText(badgeText, 952 - badgeW / 2, headY + 33);
 
     // 5. Center Warm Cream Spot + Genuine Gouache Illustration (or Emoji Fallback)
+    const spotY = isStory ? 740 : 345;
+    const spotR = isStory ? 195 : 148;
     ctx.fillStyle = '#FAF6F0';
     ctx.beginPath();
-    ctx.arc(540, 345, 148, 0, Math.PI * 2);
+    ctx.arc(540, spotY, spotR, 0, Math.PI * 2);
     ctx.fill();
     ctx.strokeStyle = 'rgba(42, 33, 28, 0.06)';
     ctx.lineWidth = 2;
@@ -4557,25 +4574,27 @@ async function shareMatchCardImage(kind) {
                 img.onerror = reject;
                 img.src = gouacheSrc;
             });
-            ctx.drawImage(artImg, 540 - 115, 345 - 115, 230, 230);
+            const artS = isStory ? 310 : 230;
+            ctx.drawImage(artImg, 540 - artS / 2, spotY - artS / 2, artS, artS);
             drewGouache = true;
         } catch (e) {}
     }
     if (!drewGouache) {
         ctx.textAlign = 'center';
-        ctx.font = '144px "Apple Color Emoji", "Segoe UI Emoji", sans-serif';
-        ctx.fillText(mainEmoji, 540, 392);
+        ctx.font = `${isStory ? 184 : 144}px "Apple Color Emoji", "Segoe UI Emoji", sans-serif`;
+        ctx.fillText(mainEmoji, 540, spotY + (isStory ? 62 : 47));
     }
 
     // Winner Title (Editorial Fraunces / Georgia Serif) & Subtitle
+    const titleY = isStory ? 1045 : 560;
     ctx.textAlign = 'center';
     ctx.fillStyle = '#2A211C';
-    ctx.font = '800 58px "Fraunces", Georgia, serif';
-    const nextY = wrapCanvasText(ctx, mainTitle, 540, 560, 820, 70, 2);
+    ctx.font = `800 ${isStory ? 68 : 58}px "Fraunces", Georgia, serif`;
+    const nextY = wrapCanvasText(ctx, mainTitle, 540, titleY, 820, isStory ? 82 : 70, 2);
 
     ctx.fillStyle = '#6B5D54';
-    ctx.font = '500 30px "Plus Jakarta Sans", -apple-system, sans-serif';
-    wrapCanvasText(ctx, subText, 540, nextY + 14, 790, 42, 3);
+    ctx.font = `500 ${isStory ? 34 : 30}px "Plus Jakarta Sans", -apple-system, sans-serif`;
+    wrapCanvasText(ctx, subText, 540, nextY + 18, 790, isStory ? 46 : 42, 3);
 
     // 6. Stats & Parties Pill
     const history = getDecisionHistory();
@@ -4586,34 +4605,43 @@ async function shareMatchCardImage(kind) {
         ? `${partiesText}  ·  ⏱️ ${formatSavedMinutes(savedMin)}`
         : `⏱️ ${formatSavedMinutes(savedMin)} · ${t.shareCardSubtitle || 'Geeinigt ohne Diskussion'}`;
 
+    const statY = isStory ? 1320 : 796;
     ctx.fillStyle = '#FAF6F0';
     ctx.strokeStyle = 'rgba(42, 33, 28, 0.08)';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
-    ctx.roundRect(140, 796, 800, 64, 32);
+    ctx.roundRect(140, statY, 800, 64, 32);
     ctx.fill();
     ctx.stroke();
     ctx.fillStyle = '#2A211C';
     ctx.font = '600 24px "Plus Jakarta Sans", -apple-system, sans-serif';
-    ctx.fillText(statLine.slice(0, 56), 540, 837);
+    ctx.fillText(statLine.slice(0, 56), 540, statY + 41);
 
     // 7. Bottom Brand Deeplink CTA Pill
     const deeplink = (currentDeckId && currentDeckId !== 'custom')
         ? `agreesy.com/?deck=${currentDeckId}`
         : 'agreesy.com';
+    const ctaY = isStory ? 1435 : 892;
     ctx.font = '800 26px "Plus Jakarta Sans", -apple-system, sans-serif';
     const ctaW = Math.max(320, ctx.measureText(deeplink).width + 76);
     ctx.fillStyle = '#E05A3A';
     ctx.beginPath();
-    ctx.roundRect(540 - ctaW / 2, 892, ctaW, 60, 30);
+    ctx.roundRect(540 - ctaW / 2, ctaY, ctaW, 60, 30);
     ctx.fill();
     ctx.fillStyle = '#FFFFFF';
-    ctx.fillText(deeplink, 540, 931);
+    ctx.fillText(deeplink, 540, ctaY + 39);
+
+    if (isStory) {
+        ctx.fillStyle = '#6B5D54';
+        ctx.font = '600 26px "Plus Jakarta Sans", -apple-system, sans-serif';
+        ctx.fillText(t.heroBadge || '30s Swipe · Free in browser', 540, 1680);
+    }
 
     // 8. Export & Native Share (Fallback: PNG Download)
+    const fileName = isStory ? 'agreesy-story.png' : 'agreesy-match.png';
     canvas.toBlob(async (blob) => {
         if (!blob) return;
-        const file = new File([blob], 'agreesy-match.png', { type: 'image/png' });
+        const file = new File([blob], fileName, { type: 'image/png' });
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
             try {
                 await navigator.share({

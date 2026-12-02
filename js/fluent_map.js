@@ -31,6 +31,7 @@ const GOUACHE_EMOJI_MAP = {
   "🥞": "coffee.webp",
   "🧁": "coffee.webp",
   "🥖": "coffee.webp",
+  "🥨": "coffee.webp",
   "🍔": "burger.webp",
   "🥪": "burger.webp",
   "🌮": "burger.webp",

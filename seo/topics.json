@@ -139,5 +139,135 @@
         ]
       }
     }
+  },
+  {
+    "deckId": "experiencegifts",
+    "locales": {
+      "de": {
+        "slug": "erlebnisgeschenke-finden",
+        "title": "Erlebnisgeschenke & Last-Minute-Ideen finden | Agreesy",
+        "description": "Zeit statt Zeug: Swipe in 30 Sek. durch 16 Erlebnis- & Last-Minute-Geschenke wie Spa, Food-Touren, Workshops & Städtetrips.",
+        "eyebrow": "Erlebnis- & Last-Minute-Geschenke",
+        "h1": "Erlebnisgeschenke finden, die wirklich in Erinnerung bleiben",
+        "lead": "Keine Lust auf Staubfänger oder lange Lieferzeiten? Swipe geheim durch 16 handverlesene Erlebnisse – von Thermalbad & Street-Food-Tour bis zu digitalen Last-Minute-Gutscheinen.",
+        "cta": "Erlebnis-Deck jetzt starten →",
+        "tipsTitle": "3 Prinzipien für perfekte Erlebnisgeschenke",
+        "tips": [
+          "Gemeinsame Zeit schlägt Zeug: Food-Touren, Tastings oder Workshops schaffen echte Erinnerungen.",
+          "Sofort verfügbar: Digitale Tickets und Erlebnisse kommen in 2 Minuten per E-Mail – ideal für Last-Minute.",
+          "Zusammen abstimmen: Bei Gruppengeschenken einfach im Gruppen-Modus per WhatsApp gemeinsam voten."
+        ],
+        "faqs": [
+          {
+            "q": "Welche Erlebnisgeschenke eignen sich für Last-Minute?",
+            "a": "Digitale Tickets für Shows, Museen, Food-Touren, Wellness-Tage oder digitale Wunsch-Gutscheine sind sofort verfügbar."
+          },
+          {
+            "q": "Kann man Erlebnisgeschenke auch zu zweit oder in der Gruppe aussuchen?",
+            "a": "Ja! Wähle beim Start Duo oder Gruppe (3–6 Personen) und teile den Link – nur gemeinsame Favoriten matchen."
+          }
+        ]
+      },
+      "en": {
+        "slug": "experience-gift-ideas",
+        "title": "Experience & Last-Minute Gift Ideas Finder | Agreesy",
+        "description": "Gift memories, not clutter: swipe 16 curated experience & last-minute gifts in 30 seconds — spa days, food tours, workshops & trips.",
+        "eyebrow": "Experience & Last-Minute Gifts",
+        "h1": "Find Experience Gifts Everyone Actually Wants",
+        "lead": "Skip shipping delays and forgettable clutter. Privately swipe through 16 curated experiences — from thermal spas and street food tours to pottery classes and instant digital vouchers.",
+        "cta": "Swipe Experience Gifts →",
+        "tipsTitle": "3 Tips for Unforgettable Experience Gifts",
+        "tips": [
+          "Memories beat stuff: food tours, tastings, and hands-on workshops get talked about for years.",
+          "Zero shipping stress: e-tickets and digital gift vouchers arrive in 2 minutes for true last-minute gifting.",
+          "Vote as a group: pooling together for a birthday or holiday? Share one link and match in 30 seconds."
+        ],
+        "faqs": [
+          {
+            "q": "What are the best last-minute experience gifts?",
+            "a": "Instant e-tickets for live shows, sunset cruises, spa days, cooking classes, or digital gift cards require zero shipping."
+          },
+          {
+            "q": "Can we pick a group gift together?",
+            "a": "Yes! Select Group (3–6 people) when launching the deck and share your link — everyone swipes secretly."
+          }
+        ]
+      },
+      "es": {
+        "slug": "regalos-experiencias",
+        "title": "Ideas de Regalos de Experiencia y Última Hora | Agreesy",
+        "description": "Regala momentos en lugar de objetos: desliza 16 experiencias en 30 segundos — spa, tours gastronómicos, talleres y escapadas.",
+        "eyebrow": "Experiencias y Última Hora",
+        "h1": "Encuentra regalos de experiencia inolvidables en 30 segundos",
+        "lead": "Olvídate de los envíos tardíos y regalos repetidos. Desliza en secreto por 16 experiencias seleccionadas: desde días de spa y tours gastronómicos hasta entradas digitales al instante.",
+        "cta": "Probar mazo de experiencias →",
+        "tipsTitle": "3 claves para acertar con una experiencia",
+        "tips": [
+          "Recuerdos mejor que objetos: catas, talleres o rutas gastronómicas siempre sorprenden.",
+          "Entrega inmediata: entradas digitales y bonos listos en minutos para regalos de última hora.",
+          "Votación en grupo: comparte un enlace por WhatsApp y decidid el regalo común sin discusiones."
+        ],
+        "faqs": [
+          {
+            "q": "¿Qué regalar de última hora sin envío físico?",
+            "a": "Entradas digitales para espectáculos, días de spa, catas o tarjetas regalo electrónicas llegan al instante."
+          },
+          {
+            "q": "¿Se puede usar para elegir un regalo en grupo?",
+            "a": "Sí, elige el modo Grupo (3–6 personas) al empezar y compartid el enlace."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "idees-cadeaux-experiences",
+        "title": "Idées Cadeaux Expérience & Dernière Minute | Agreesy",
+        "description": "Offrez des souvenirs plutôt que des objets : swipez 16 idées d'expériences en 30s — spa, visites gourmandes, ateliers & week-ends.",
+        "eyebrow": "Expériences & Dernière Minute",
+        "h1": "Trouvez le cadeau d'expérience idéal en 30 secondes",
+        "lead": "Fini le stress des délais de livraison. Swipez en secret parmi 16 expériences choisies avec soin : journée spa, visite gourmande, atelier céramique ou carte cadeau immédiate.",
+        "cta": "Découvrir les expériences →",
+        "tipsTitle": "3 conseils pour un cadeau mémorable",
+        "tips": [
+          "Privilégiez le vécu : un atelier, une dégustation ou une croisière marquent bien plus qu'un objet.",
+          "Zéro attente : les e-billets et cartes cadeaux digitales arrivent en 2 minutes.",
+          "Décidez à plusieurs : lancez le mode Duo ou Groupe pour voter ensemble sans débat."
+        ],
+        "faqs": [
+          {
+            "q": "Quel cadeau choisir à la dernière minute ?",
+            "a": "Les e-billets pour spectacles, journées bien-être, cours de cuisine ou cartes cadeaux digitales sont instantanés."
+          },
+          {
+            "q": "Peut-on voter à plusieurs pour un cadeau commun ?",
+            "a": "Oui ! Choisissez le mode Groupe (3 à 6 personnes) au démarrage et partagez le lien."
+          }
+        ]
+      },
+      "it": {
+        "slug": "idee-regalo-esperienze",
+        "title": "Idee Regalo Esperienze & Last-Minute | Agreesy",
+        "description": "Regala ricordi invece di oggetti: scorri 16 idee di esperienze in 30 secondi — spa, tour gastronomici, laboratori e gite.",
+        "eyebrow": "Esperienze & Last-Minute",
+        "h1": "Trova regali esperienza indimenticabili in 30 secondi",
+        "lead": "Basta ansia da spedizione. Scorri in segreto 16 esperienze selezionate: giornate spa, tour gastronomici, corsi di cucina o buoni digitali istantanei.",
+        "cta": "Scopri le esperienze →",
+        "tipsTitle": "3 consigli per un regalo esperienza perfetto",
+        "tips": [
+          "Le emozioni battono gli oggetti: degustazioni, crociere al tramonto o laboratori restano nel cuore.",
+          "Zero attese: biglietti digitali e voucher istantanei arrivano subito via e-mail.",
+          "Scelta condivisa: usa la modalità Duo o Gruppo per votare insieme in pochi secondi."
+        ],
+        "faqs": [
+          {
+            "q": "Quali sono i migliori regali last-minute?",
+            "a": "Biglietti digitali per spettacoli, giornate spa, corsi di cucina o buoni regalo istantanei non richiedono spedizione."
+          },
+          {
+            "q": "Si può scegliere un regalo di gruppo insieme?",
+            "a": "Sì, seleziona la modalità Gruppo (3–6 persone) all'avvio e condividi il link."
+          }
+        ]
+      }
+    }
   }
 ]

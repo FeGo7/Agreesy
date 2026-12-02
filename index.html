@@ -1041,10 +1041,16 @@
                 <span id="t-notify-partner">Ergebnis per WhatsApp teilen</span>
             </button>
 
-            <button type="button" onclick="shareMatchCardImage('match')" id="btn-share-match-card" class="w-full h-12 rounded-full btn-primary font-bold text-[13.5px] flex items-center justify-center gap-2">
-                <span>📸</span>
-                <span id="t-share-card-btn">Match-Karte als Bild teilen</span>
-            </button>
+            <div class="grid grid-cols-2 gap-2">
+                <button type="button" onclick="shareMatchCardImage('match', 'square')" id="btn-share-match-card" class="w-full h-12 rounded-full btn-primary font-bold text-[13px] flex items-center justify-center gap-1.5 px-3">
+                    <span>📸</span>
+                    <span id="t-share-card-btn">1:1 Match-Bild</span>
+                </button>
+                <button type="button" onclick="shareMatchCardImage('match', 'story')" id="btn-share-story-card" class="w-full h-12 rounded-full surface-raised border border-[#E05A3A]/40 hover:border-[#E05A3A] text-primary-role font-bold text-[13px] flex items-center justify-center gap-1.5 px-3 transition-colors">
+                    <span>📱</span>
+                    <span id="t-share-story-btn">9:16 Story-Card</span>
+                </button>
+            </div>
 
             <a id="winner-action-btn" href="#" target="_blank" rel="noopener" class="w-full min-h-[46px] py-2.5 px-4 rounded-[16px] surface-raised border border-[var(--border)] hover:border-[var(--border-strong)] text-primary-role font-semibold text-[13.5px] leading-snug text-center flex items-center justify-center gap-2 transition-colors">
                 <span id="winner-action-text">Direkt öffnen</span>
@@ -1745,11 +1751,11 @@
     </aside>
 
     <!-- Bundled & Minified App Scripts v85 -->
-    <script src="js/bundle.min.js?v=85" defer></script>
+    <script src="js/bundle.min.js?v=86" defer></script>
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js?v=85')
+                navigator.serviceWorker.register('./sw.js?v=86')
                     .then(reg => {
                         reg.update();
                     })

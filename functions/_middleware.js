@@ -39,6 +39,7 @@ const DECK_OG_META = {
   groupgifts: { e: '🎀', de: 'Gruppengeschenk & Wichteln', en: 'Group Gift & Secret Santa', es: 'Regalo en Grupo', fr: 'Cadeau Commun', it: 'Regalo di Gruppo' },
   nye: { e: '🥂', de: 'Silvester-Planer', en: 'New Year\'s Eve Planner', es: 'Planes de Nochevieja', fr: 'Soirée du Nouvel An', it: 'Piani di Capodanno' },
   christmasdinner: { e: '🎄', de: 'Weihnachtsessen-Planer', en: 'Christmas Dinner Picker', es: 'Cena de Navidad', fr: 'Repas de Noël', it: 'Cena di Natale' },
+  experiencegifts: { e: '🎟️', de: 'Erlebnis- & Last-Minute-Geschenke', en: 'Experience & Last-Minute Gifts', es: 'Regalos de Experiencia', fr: 'Cadeaux Expérience', it: 'Regali Esperienza' },
   custom: { e: '✨', de: 'Eigene Abstimmung', en: 'Custom Group Poll', es: 'Votación Personalizada', fr: 'Sondage Personnalisé', it: 'Sondaggio Personalizzato' }
 };
 
