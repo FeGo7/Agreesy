@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
   <defs>
-    <radialGradient id="glowCoral" cx="43%" cy="42%" r="36%">
-      <stop offset="0%" stop-color="#F06449" stop-opacity="0.45"/>
+    <radialGradient id="glowCoral" cx="42%" cy="40%" r="46%">
+      <stop offset="0%" stop-color="#FF6B4A" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#F06449" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#F06449" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowBlue" cx="57%" cy="60%" r="36%">
-      <stop offset="0%" stop-color="#5C9BD6" stop-opacity="0.38"/>
+    <radialGradient id="glowBlue" cx="58%" cy="62%" r="46%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#5C9BD6" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#5C9BD6" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="topCross">
