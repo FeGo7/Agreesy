@@ -87,8 +87,8 @@ ${xDefault}
     <meta name="twitter:title" content="${escHtml(loc.title)}">
     <meta name="twitter:description" content="${escHtml(loc.description)}">
     <meta name="twitter:image" content="https://agreesy.com/og-image.png">
-    <link rel="icon" type="image/svg+xml" href="icon.svg?v=2">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="icon.svg?v=3">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
     <link rel="stylesheet" href="/css/fonts.css">
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
     <script>
