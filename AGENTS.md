@@ -2,7 +2,13 @@
 
 ## 1. Collaboration & Repo Hygiene
 - Always communicate in German with Felix (`wir / uns / bei dir`).
-- Keep `pinterest_assets/` **untracked** — never `git add` or commit social export assets.
+- Keep `.env*`, `*gsc*.json`, `scratch/`, and backup codes **untracked** — never commit credentials.
+- Organize all channel & social media assets strictly by folder:
+  - `branding/` → Channel logos, avatars, and banners (YouTube, Reddit, Pinterest Cover).
+  - `social/pinterest/` → Pinterest Pins (`1000×1500`, `NN_topic_lang.jpg`).
+  - `social/instagram/` → Instagram Feed posts (`1080×1350`, `NN_topic_lang.jpg`).
+  - `social/reels/` → 9:16 Videos shared across Instagram Reels, TikTok & YouTube Shorts (`NN_topic_lang.mp4`).
+  - `social/queue.json` → Daily schedule for `.github/workflows/social_autopost.yml`.
 - All user-facing UI strings and deck cards must support all 5 languages (`de`, `en`, `es`, `fr`, `it`).
 
 ## 2. Gouache Card Illustrations (`options_gallery/gouache/`)
@@ -19,8 +25,9 @@ Every new card illustration **must** match the unified Agreesy Gouache style:
   - Add `./options_gallery/gouache/<name>.webp` to `ASSETS` in `sw.js`.
   - Bump the version (`vXX`) in `index.html` and `sw.js`.
 
-## 3. Social Media Assets (`pinterest_assets/`)
-- **Formats:** Pinterest `1000×1500` (`pin_*.png`), Instagram Feed `1080×1350` (`insta_*_4x5.png`).
+## 3. Social Media Assets (`social/`)
+- **Structure:** Place Pins in `social/pinterest/`, 4:5 Feed images in `social/instagram/`, 9:16 Videos in `social/reels/`, and channel banners/logos in `branding/`.
+- **Formats:** Pinterest `1000×1500`, Instagram Feed `1080×1350`, Reels/Shorts/TikTok `1080×1920` (H.264 + AAC).
 - **Look & Typography:** `#FAF6F0` warm paper background, `Fraunces` (700/800) display serif + `Plus Jakarta Sans` UI copy, `#E05A3A` coral & `#2D6A4F` forest green accents, featuring our genuine transparent Gouache `.webp` illustrations.
 - **Deeplinks:** Link to `https://agreesy.com/?deck=<deckId>&lang=<lang>` (which opens the Deck-Intro Pop-up with Solo / Duo / Group selection before starting the timer).
 
