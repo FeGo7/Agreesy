@@ -29,6 +29,7 @@ Every new card illustration **must** match the unified Agreesy Gouache style:
 - **Structure:** Place Pins in `social/pinterest/`, 4:5 Feed images in `social/instagram/`, 9:16 Videos in `social/reels/`, and channel banners/logos in `branding/`.
 - **Formats:** Pinterest `1000×1500`, Instagram Feed `1080×1350`, Reels/Shorts/TikTok `1080×1920` (H.264 + AAC).
 - **Look & Typography:** `#FAF6F0` warm paper background, `Fraunces` (700/800) display serif + `Plus Jakarta Sans` UI copy, `#E05A3A` coral & `#2D6A4F` forest green accents, featuring our genuine transparent Gouache `.webp` illustrations.
+- **Tone & Copy:** Avoid artificial exact numbers like "40 mins" or "20 seconds"; instead use relatable, emotional everyday phrasing like "for hours", "endless back-and-forth", "zero stress", and "no more arguments" (DE: "stundenlang", "ohne Stress", "kein Streit mehr").
 - **Deeplinks:** Link to `https://agreesy.com/?deck=<deckId>&lang=<lang>` (which opens the Deck-Intro Pop-up with Solo / Duo / Group selection before starting the timer).
 
 ## 4. Build & Verification Before Push
