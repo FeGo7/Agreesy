@@ -789,6 +789,9 @@ function setLang(lang) {
     if (typeof updateSiteShareUI === 'function') {
         updateSiteShareUI();
     }
+    if (typeof renderHomeOnboardingAndInfo === 'function') {
+        renderHomeOnboardingAndInfo(currentLang);
+    }
 
     // Screen P1 Zero
     setText('t-p1zero-title', t.p1ZeroTitle);
@@ -3333,6 +3336,9 @@ function updateHeroRoundCardUI() {
     const t = I18N[currentLang] || I18N.de;
 
     setTextIfChanged(badgeEl, t.badge);
+    if (typeof renderHomeOnboardingAndInfo === 'function') {
+        renderHomeOnboardingAndInfo(currentLang);
+    }
     if (titleEl) {
         setHtmlIfChanged(titleEl, (targetPlayerCount === 1 && t.heroTitleSolo) ? t.heroTitleSolo : t.heroTitle);
     }
@@ -5175,6 +5181,67 @@ function renderDesktopQrCode() {
     }
     const svg = AgreesyQR.toSvg(url);
     if (svg) wrap.innerHTML = svg;
+}
+
+function renderHomeOnboardingAndInfo(lang) {
+    if (typeof HOME_INFO_I18N === 'undefined') return;
+    const info = HOME_INFO_I18N[lang] || HOME_INFO_I18N.de;
+    const set = (id, val) => {
+        const el = document.getElementById(id);
+        if (el && el.textContent !== val) el.textContent = val;
+    };
+    set('t-step1-title', info.step1Title);
+    set('t-step1-sub', info.step1Sub);
+    set('t-step2-title', info.step2Title);
+    set('t-step2-sub', info.step2Sub);
+    set('t-step3-title', info.step3Title);
+    set('t-step3-sub', info.step3Sub);
+    set('t-hero-cta', info.heroCta);
+    set('t-pick-topic-label', info.pickTopicLabel);
+
+    document.querySelectorAll('.t-tile-start').forEach((el) => {
+        if (el.textContent !== info.tileStart) el.textContent = info.tileStart;
+    });
+
+    const box = document.getElementById('home-info-block');
+    if (!box || box.dataset.lang === lang) return;
+    box.dataset.lang = lang;
+
+    const whyList = info.whyItems
+        .map(([ic, title, body]) => `<li class="flex gap-2.5 items-start text-[12.5px] text-secondary-role"><span class="w-6 h-6 rounded-lg bg-[#2D6A4F]/10 text-[#2D6A4F] flex items-center justify-center text-[13px] shrink-0 mt-0.5">${ic}</span><span><strong class="text-primary-role">${title}</strong> ${body}</span></li>`)
+        .join('');
+
+    const whoList = info.whoItems
+        .map(([ic, title, body]) => `<li class="flex gap-2.5 items-start text-[12.5px] text-secondary-role"><span class="w-6 h-6 rounded-lg bg-[#2D6A4F]/10 text-[#2D6A4F] flex items-center justify-center text-[13px] shrink-0 mt-0.5">${ic}</span><span><strong class="text-primary-role">${title}</strong> ${body}</span></li>`)
+        .join('');
+
+    const faqList = info.faqs
+        .map(([q, a]) => `<details class="border-t border-[var(--border)] first:border-t-0 py-2.5 first:pt-0"><summary class="cursor-pointer font-bold text-[13px] text-primary-role">${q}</summary><p class="mt-1.5 text-[12.5px] text-secondary-role leading-relaxed">${a}</p></details>`)
+        .join('');
+
+    box.innerHTML = `
+        <div class="text-center text-[10.5px] font-extrabold uppercase tracking-[0.08em] text-muted-role pt-3 pb-1">${info.divider}</div>
+        <article class="rounded-[22px] p-4 surface text-left">
+            <h2 class="font-editorial text-[18px] font-bold text-primary-role leading-snug mb-1.5">${info.whyTitle}</h2>
+            <p class="text-[12.5px] text-secondary-role leading-relaxed mb-3">${info.whyLead}</p>
+            <ul class="space-y-2.5">${whyList}</ul>
+        </article>
+        <article class="rounded-[22px] p-4 surface text-left">
+            <h2 class="font-editorial text-[18px] font-bold text-primary-role leading-snug mb-2.5">${info.whoTitle}</h2>
+            <ul class="space-y-2.5">${whoList}</ul>
+        </article>
+        <article class="rounded-[22px] p-4 surface text-left">
+            <h2 class="font-editorial text-[18px] font-bold text-primary-role leading-snug mb-2">${info.faqTitle}</h2>
+            ${faqList}
+        </article>
+        <div class="rounded-[22px] p-4 bg-[#2A211C] text-[#FAF6F0] text-center">
+            <h2 class="font-editorial text-[18px] font-bold leading-snug mb-1">${info.bottomTitle}</h2>
+            <p class="text-[12.5px] text-[#FAF6F0]/75 mb-3">${info.bottomSub}</p>
+            <button type="button" onclick="startGame('dinner')" class="w-full py-3 px-4 rounded-full bg-[#E05A3A] hover:bg-[#cf4e30] text-white font-extrabold text-[13.5px] flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(224,90,58,0.3)] transition-all">
+                <span>${info.bottomCta}</span><span>→</span>
+            </button>
+        </div>
+    `;
 }
 
 window.addEventListener('DOMContentLoaded', () => {

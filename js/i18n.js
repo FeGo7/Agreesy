@@ -13,9 +13,9 @@ const CATEGORIES = [
 
 const I18N = {
     de: {
-        badge: "Schnellstart · 8 Karten in 30 Sek.",
-        heroTitle: "Einigen ohne Diskussion",
-        heroSub: "Jeder wählt für sich aus acht Vorschlägen. Am Ende zählt nur, was ihr beide wollt",
+        badge: "Kostenlos · Kein Login · Direkt im Browser",
+        heroTitle: "Schluss mit <span class=\"text-[#E05A3A] italic\">„Mir egal, such du aus“</span>",
+        heroSub: "Karten wischen für Essen, Filmabend & Alltag: Beide wählen geheim auf dem eigenen Handy — nur euer gemeinsames Match gewinnt.",
         p2Badge: "Einladung aktiv",
         p2Title: "Dein Gegenüber hat bereits gewählt",
         p2Sub: "Starte die Runde und finde heraus, wo ihr übereinstimmt",
@@ -380,9 +380,9 @@ const I18N = {
         timeoutFinishBtn: "Mit bisheriger Auswahl auswerten →"
     },
     en: {
-        badge: "Quickstart · 8 cards in 30 sec.",
-        heroTitle: "Agree without the debate",
-        heroSub: "Each person secretly picks from eight options. Only what you both want comes through",
+        badge: "Free · No Login · Browser Web App",
+        heroTitle: "End the <span class=\"text-[#E05A3A] italic\">“I don’t care, you pick”</span> loop",
+        heroSub: "Swipe cards for dinner, movie night & daily plans: both pick secretly on your own phones — only what you both like matches.",
         p2Badge: "Invite active",
         p2Title: "Your partner has already chosen",
         p2Sub: "Start the round to see where your picks overlap",
@@ -747,9 +747,9 @@ const I18N = {
         timeoutFinishBtn: "Finish with current picks →"
     },
     es: {
-        badge: "Inicio rápido · 8 cartas en 30 s",
-        heroTitle: "De acuerdo sin debatir",
-        heroSub: "Cada persona elige en privado entre ocho opciones. Solo cuenta lo que ambos queréis",
+        badge: "Gratis · Sin registro · En el navegador",
+        heroTitle: "Adiós al <span class=\"text-[#E05A3A] italic\">«Me da igual, elige tú»</span>",
+        heroSub: "Desliza tarjetas para cenar, ver una peli o hacer planes: ambos elegís en secreto desde vuestro móvil y solo gana vuestra coincidencia.",
         p2Badge: "Invitación activa",
         p2Title: "La otra persona ya ha elegido",
         p2Sub: "Empieza la ronda para ver dónde coincidís",
@@ -1114,9 +1114,9 @@ const I18N = {
         timeoutFinishBtn: "Terminar con mi selección actual →"
     },
     fr: {
-        badge: "Accès rapide · 8 cartes en 30 s",
-        heroTitle: "S'accorder sans débat",
-        heroSub: "Chacun choisit secrètement parmi 8 options. Seul ce que vous voulez tous les deux apparaît",
+        badge: "Gratuit · Sans compte · Dans le navigateur",
+        heroTitle: "Fini le <span class=\"text-[#E05A3A] italic\">« Je m’en fiche, choisis »</span>",
+        heroSub: "Glissez des cartes pour le dîner, les films ou vos sorties : chacun choisit secrètement sur son téléphone et seul votre match commun gagne.",
         p2Badge: "Invitation active",
         p2Title: "Votre partenaire a déjà fait ses choix",
         p2Sub: "Lancez la manche pour découvrir vos points communs",
@@ -1481,9 +1481,9 @@ const I18N = {
         timeoutFinishBtn: "Valider mes choix actuels →"
     },
     it: {
-        badge: "Avvio rapido · 8 carte in 30 s",
-        heroTitle: "Mettersi d'accordo senza discussioni",
-        heroSub: "Ognuno sceglie in privato tra 8 proposte. Conta solo ciò che volete entrambi",
+        badge: "Gratis · Senza account · Nel browser",
+        heroTitle: "Basta con <span class=\"text-[#E05A3A] italic\">«Per me è uguale, scegli tu»</span>",
+        heroSub: "Scorri le carte per cena, film o programmi: ognuno sceglie in segreto sul proprio telefono e vince solo ciò che piace a entrambi.",
         p2Badge: "Invito attivo",
         p2Title: "La tua dolce metà ha già scelto",
         p2Sub: "Inizia la manche per scoprire le vostre scelte condivise",
@@ -1846,5 +1846,168 @@ const I18N = {
         timeoutSub: "Ti restano {rem} carte su {total}. Vuoi altri 30 secondi?",
         timeoutExtendBtn: "⏱️ +30 s per finire",
         timeoutFinishBtn: "Concludi con le scelte attuali →"
+    }
+};
+
+const HOME_INFO_I18N = {
+    de: {
+        step1Title: "Geheim wischen", step1Sub: "Ohne Veto-Stress",
+        step2Title: "Link teilen", step2Sub: "Direkt im Chat",
+        step3Title: "Sofort einig", step3Sub: "Nur Matches zählen",
+        heroCta: "Let’s go: Abendessen entscheiden",
+        pickTopicLabel: "Oder wähle direkt ein Thema zum Starten:",
+        tileStart: "Starten →",
+        divider: "Wofür wir da sind & warum es funktioniert",
+        whyTitle: "Warum Agreesy besser funktioniert als Diskussionen oder Glücksräder",
+        whyLead: "Im Alltag scheitern Entscheidungen selten an fehlenden Ideen — sondern an der Angst, einen Vorschlag zu machen, der sofort abgelehnt wird.",
+        whyItems: [
+            ["🔒", "Geheimes Wischen statt Rechtfertigen:", "Niemand sieht, was du wegwischst. Erst wenn ihr euch beide einig seid, erscheint das Match."],
+            ["⚖️", "Fairer als ein Glücksrad:", "Ein Zufallsrad landet oft auf etwas, das einer von euch gar nicht will. Bei uns gewinnen nur echte Überschneidungen."],
+            ["⚡", "Kein Konto, kein App-Download:", "Funktioniert sofort auf Smartphone & Desktop — Link im Chat teilen und loslegen."],
+            ["🛡️", "100 % privat:", "Deine Auswahl steckt direkt im geteilten Link und wird nicht als Nutzerprofil gespeichert."]
+        ],
+        whoTitle: "Für wen & welche Situationen ist Agreesy gedacht?",
+        whoItems: [
+            ["💑", "Paare:", "Abendessen, Filmabend, Date-Ideen oder entspannte Wochenendpläne ohne endloses Hin und Her."],
+            ["🏡", "WGs & Familien:", "Im Fair-Split-Modus wählt jeder zuerst Aufgaben, die wenig stören — den Rest teilt ein neutrales Roulette auf."],
+            ["🎉", "Freundesgruppen (3–6 Personen):", "Gemeinsame Geschenke, Wichteln, Spieleabende oder Silvesterpläne per Gruppen-Link abstimmen."]
+        ],
+        faqTitle: "Häufige Fragen",
+        faqs: [
+            ["Muss mein Partner oder meine Gruppe eine App installieren?", "Nein. Ihr öffnet einfach denselben Link direkt im Handy-Browser und könnt sofort loslegen."],
+            ["Kostet Agreesy etwas oder brauche ich ein Konto?", "Agreesy ist komplett kostenlos und funktioniert ganz ohne Registrierung, E-Mail-Adresse oder Abo."],
+            ["Was passiert, wenn wir uns gar nicht einig werden?", "Für unentschlossene Runden gibt es pro Spieler je einen Super-Like, ein Veto und unser Zufalls-Roulette als neutralen Schiedsrichter."]
+        ],
+        bottomTitle: "Bereit? Schluss mit langem Überlegen.",
+        bottomSub: "Starte direkt mit dem Abendessen-Deck oder wähle oben ein anderes Thema.",
+        bottomCta: "Let’s go: Jetzt Runde starten"
+    },
+    en: {
+        step1Title: "Swipe secretly", step1Sub: "Zero veto pressure",
+        step2Title: "Share link", step2Sub: "Send in any chat",
+        step3Title: "Instant match", step3Sub: "Only overlaps win",
+        heroCta: "Let’s go: Pick tonight’s dinner",
+        pickTopicLabel: "Or pick a topic below to start:",
+        tileStart: "Start →",
+        divider: "How it works & why it helps",
+        whyTitle: "Why Agreesy beats endless debates and random wheels",
+        whyLead: "Daily decisions rarely stall from a lack of options — they stall because nobody wants to pitch the first idea and watch it get rejected.",
+        whyItems: [
+            ["🔒", "Private swiping, zero awkwardness:", "Nobody sees what you skip. Only shared likes are revealed at the end."],
+            ["⚖️", "Fairer than a wheel spinner:", "A random wheel often picks something one person hates. Here, only mutual favorites can win."],
+            ["⚡", "No account, no download:", "Works right in your phone or desktop browser — just share one link in your chat."],
+            ["🛡️", "Privacy-first:", "Your picks live inside the shareable link rather than in a user database."]
+        ],
+        whoTitle: "Who uses Agreesy?",
+        whoItems: [
+            ["💑", "Couples:", "Settle dinner, movie night, date ideas, and weekend plans without going back and forth for hours."],
+            ["🏡", "Roommates & families:", "Use Fair Split to claim chores you mind least first — neutral roulette splits the leftovers."],
+            ["🎉", "Friend groups (3–6 players):", "Vote secretly on group gifts, Secret Santa, board game nights, or holiday plans via one link."]
+        ],
+        faqTitle: "Frequently asked questions",
+        faqs: [
+            ["Does my partner or group need to install an app?", "No. Everyone opens the same link in their mobile browser and starts swiping right away."],
+            ["Is Agreesy free and do I need an account?", "Completely free, with zero sign-up, zero email required, and no subscriptions."],
+            ["What if we still don’t overlap on anything?", "Every player gets a Super-Like, a Veto, plus a neutral Roulette tiebreaker if needed."]
+        ],
+        bottomTitle: "Ready? Stop overthinking it.",
+        bottomSub: "Jump straight into the Dinner deck or pick any topic above.",
+        bottomCta: "Let’s go: Start a round"
+    },
+    es: {
+        step1Title: "Desliza en privado", step1Sub: "Sin presión",
+        step2Title: "Comparte enlace", step2Sub: "En tu chat",
+        step3Title: "Acuerdo al instante", step3Sub: "Solo lo común gana",
+        heroCta: "Vamos: Elegir la cena de hoy",
+        pickTopicLabel: "O elige un tema para empezar:",
+        tileStart: "Empezar →",
+        divider: "Cómo funciona y por qué ayuda",
+        whyTitle: "Por qué Agreesy supera a las discusiones y ruletas",
+        whyLead: "Decidir en pareja o grupo suele atascarse por miedo a proponer algo que el otro rechace.",
+        whyItems: [
+            ["🔒", "Voto secreto:", "Nadie ve lo que descartas; solo se muestra en lo que coincidís."],
+            ["⚖️", "Más justo que una ruleta:", "Solo ganan opciones que ambos habéis aceptado."],
+            ["⚡", "Sin registro ni descargas:", "Funciona al momento desde el navegador del móvil."],
+            ["🛡️", "100 % privado:", "Tu elección viaja en el enlace sin perfiles ni cuentas."]
+        ],
+        whoTitle: "¿Para quién está pensado?",
+        whoItems: [
+            ["💑", "Parejas:", "Cena, películas, citas y planes de fin de semana sin debates eternos."],
+            ["🏡", "Pisos compartidos y familias:", "Reparte tareas del hogar de forma justa con Fair-Split."],
+            ["🎉", "Grupos de amigos (3–6 personas):", "Regalos en grupo, amigo invisible o noche de juegos."]
+        ],
+        faqTitle: "Preguntas frecuentes",
+        faqs: [
+            ["¿Hay que instalar alguna app?", "No, funciona directamente en el navegador con un enlace compartido."],
+            ["¿Es gratis y sin cuenta?", "Sí, totalmente gratis y sin registro."],
+            ["¿Y si no coincidimos?", "Tenéis Super-Like, Veto y la ruleta neutral para desempatar."]
+        ],
+        bottomTitle: "¿Listos para decidir sin estrés?",
+        bottomSub: "Empieza con el mazo de Cena o elige otro tema arriba.",
+        bottomCta: "Vamos: Empezar ronda"
+    },
+    fr: {
+        step1Title: "Swipez en secret", step1Sub: "Sans pression",
+        step2Title: "Partagez le lien", step2Sub: "Par message",
+        step3Title: "Match immédiat", step3Sub: "Seul le commun gagne",
+        heroCta: "C’est parti : Choisir le dîner",
+        pickTopicLabel: "Ou choisissez un thème ci-dessous :",
+        tileStart: "Lancer →",
+        divider: "Comment ça marche",
+        whyTitle: "Pourquoi Agreesy évite les débats sans fin",
+        whyLead: "On hésite souvent à proposer la première idée par crainte d'un refus immédiat.",
+        whyItems: [
+            ["🔒", "Swipe privé :", "Personne ne voit vos refus ; seuls vos goûts communs s’affichent."],
+            ["⚖️", "Plus juste qu’une roue aléatoire :", "Seule une option validée par tous peut gagner."],
+            ["⚡", "Sans compte ni téléchargement :", "Un simple lien suffit dans votre navigateur mobile."],
+            ["🛡️", "100 % privé :", "Vos choix restent dans le lien partagé, sans profil utilisateur."]
+        ],
+        whoTitle: "Pour qui et pour quelles situations ?",
+        whoItems: [
+            ["💑", "Couples :", "Dîner, soirée film, idées de rendez-vous ou week-end sans prise de tête."],
+            ["🏡", "Colocations et familles :", "Partagez les tâches ménagères équitablement avec le mode Fair-Split."],
+            ["🎉", "Groupes d’amis (3–6 personnes) :", "Cadeaux communs, jeux de société ou sorties en groupe."]
+        ],
+        faqTitle: "Questions fréquentes",
+        faqs: [
+            ["Faut-il installer une application ?", "Non, tout fonctionne directement dans le navigateur via un lien partagé."],
+            ["Est-ce gratuit et sans inscription ?", "Oui, 100 % gratuit et sans création de compte."],
+            ["Et si personne ne se met d’accord ?", "Vous disposez d’un Super-Like, d’un Veto et d’une roulette neutre."]
+        ],
+        bottomTitle: "Prêts à trancher sans stress ?",
+        bottomSub: "Lancez directement le deck Dîner ou choisissez un thème ci-dessus.",
+        bottomCta: "C’est parti : Lancer une manche"
+    },
+    it: {
+        step1Title: "Scorri in segreto", step1Sub: "Senza stress",
+        step2Title: "Condividi il link", step2Sub: "In chat",
+        step3Title: "Match immediato", step3Sub: "Vince ciò che unisce",
+        heroCta: "Iniziamo: Scegliamo la cena",
+        pickTopicLabel: "Oppure scegli subito un tema qui sotto:",
+        tileStart: "Avvia →",
+        divider: "Come funziona e perché aiuta",
+        whyTitle: "Perché Agreesy funziona meglio di discussioni o ruote casuali",
+        whyLead: "Spesso non mancano le idee, ma la voglia di proporre per primi e ricevere un rifiuto.",
+        whyItems: [
+            ["🔒", "Scelta privata:", "Nessuno vede cosa scarti; viene mostrato solo il risultato condiviso."],
+            ["⚖️", "Più equo di una ruota casuale:", "Vince solo ciò che entrambi avete approvato."],
+            ["⚡", "Zero account, zero download:", "Funziona subito nel browser tramite un link."],
+            ["🛡️", "100 % privato:", "Le scelte restano nel link senza profili utente."]
+        ],
+        whoTitle: "Per chi è pensato?",
+        whoItems: [
+            ["💑", "Coppie:", "Cena, film, appuntamenti e programmi del weekend senza discussioni."],
+            ["🏡", "Coinquilini e famiglie:", "Dividi le faccende di casa in modo equo con Fair-Split."],
+            ["🎉", "Gruppi di amici (3–6 persone):", "Regali di gruppo, giochi da tavolo o serate insieme."]
+        ],
+        faqTitle: "Domande frequenti",
+        faqs: [
+            ["Serve scaricare un’app?", "No, basta aprire il link condiviso nel browser del telefono."],
+            ["È gratis e senza registrazione?", "Sì, completamente gratuito e senza account."],
+            ["E se non troviamo un accordo?", "Ci sono Super-Like, Veto e la roulette neutrale per decidere."]
+        ],
+        bottomTitle: "Pronti a decidere senza stress?",
+        bottomSub: "Avvia subito il deck Cena oppure scegli un altro tema sopra.",
+        bottomCta: "Iniziamo: Avvia una manche"
     }
 };
