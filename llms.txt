@@ -21,6 +21,7 @@ Agreesy uses a 0-byte backend architecture: all voting state is Base64-encoded i
 - [Group Gifts & Secret Santa](https://agreesy.com/?deck=groupgifts): Agree on shared gifts or Secret Santa picks across 48 curated bestsellers.
 - [New Year's Eve Planner](https://agreesy.com/?deck=nye): Decide New Year's Eve plans together from 48 curated celebration ideas.
 - [Christmas Dinner Planner](https://agreesy.com/?deck=christmasdinner): Pick a holiday menu across 48 festive Christmas dishes.
+- [Experience & Last-Minute Gifts](https://agreesy.com/?deck=experiencegifts): Swipe unforgettable experiences and thoughtful gifts without clutter.
 - [Household Chores Fair Split](https://agreesy.com/?deck=chores): Claim tolerable chores voluntarily and split remaining tasks evenly by roulette.
 
 ## Topic Landing Pages
@@ -65,6 +66,10 @@ Agreesy uses a 0-byte backend architecture: all voting state is Base64-encoded i
 - [Cocktails entscheiden (DE)](https://agreesy.com/cocktails-entscheiden): Den passenden Drink für die nächste Runde per Swipe wählen.
 - [Holiday Movies Picker (EN)](https://agreesy.com/holiday-movies): Match on festive holiday and winter movies to watch together.
 - [Weihnachtsfilme entscheiden (DE)](https://agreesy.com/weihnachtsfilme-entscheiden): Weihnachtsfilme ohne Diskussion gemeinsam auswählen.
+- [Experience Gift Ideas (EN)](https://agreesy.com/experience-gift-ideas): Skip clutter and match on shared experience gifts without guesswork.
+- [Erlebnisgeschenke finden (DE)](https://agreesy.com/erlebnisgeschenke-finden): Gemeinsam oder geheim besondere Erlebnisse statt Staubfänger auswählen.
+- [Couple Decision Maker (EN)](https://agreesy.com/couple-decision-maker): Why blind swiping beats spinning a wheel for couples and friends.
+- [Entscheidungshilfe für Paare (DE)](https://agreesy.com/entscheidungshilfe-paare): Warum geheimes Swipen bei Paaren besser funktioniert als Zufallsräder.
 - [Christmas Dinner Ideas (EN)](https://agreesy.com/christmas-dinner-ideas): Agree on your holiday menu from 48 curated festive dishes.
 - [Weihnachtsessen Ideen (DE)](https://agreesy.com/weihnachtsessen-ideen): Festtagsmenü für Familie und Gäste stressfrei abstimmen.
 - [New Year's Eve Ideas (EN)](https://agreesy.com/new-years-eve-ideas): Plan New Year's Eve for 2–6 people with 48 concrete celebration picks.
@@ -72,7 +77,8 @@ Agreesy uses a 0-byte backend architecture: all voting state is Base64-encoded i
 
 ## Optional
 
-- [XML Sitemap](https://agreesy.com/sitemap.xml): Complete sitemap of all 102 localized Agreesy pages.
-- [GitHub Repository](https://github.com/FeGo7/swipematch): Source repository for the static web app and Cloudflare Pages middleware.
+- [XML Sitemap](https://agreesy.com/sitemap.xml): Complete sitemap of all 115+ localized Agreesy pages.
+- [GitHub Repository](https://github.com/FeGo7/Agreesy): Source repository for the static web app and Cloudflare Pages middleware.
+- [Agreesy on YouTube](https://www.youtube.com/@Agreesy): Short demos and visual guides.
 - [Agreesy on Instagram](https://www.instagram.com/agree.sy/): Visual updates, swipe tips, and feature highlights.
 - [Agreesy on Pinterest](https://www.pinterest.com/Agreesy/): Curated decision inspiration boards and gift guides.

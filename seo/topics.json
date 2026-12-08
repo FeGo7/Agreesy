@@ -269,5 +269,275 @@
         ]
       }
     }
+  },
+  {
+    "deckId": "datenight",
+    "gouacheImg": "options_gallery/gouache/dining.webp",
+    "lastmod": "2026-12-08",
+    "locales": {
+      "de": {
+        "slug": "entscheidungshilfe-paare",
+        "title": "Entscheidungshilfe für Paare: Geheimes Swipen statt Glücksrad | Agreesy",
+        "eyebrow": "ENTSCHEIDUNGSHILFE FÜR PAARE",
+        "h1": "Gemeinsam entscheiden – ohne stundenlang zu diskutieren",
+        "lead": "Warum geheimes Swipen bei Paaren und Freunden besser funktioniert als Glücksräder oder endlose Gruppenchats. Kostenlos, ohne Login und direkt im Browser.",
+        "cta": "Jetzt kostenlos testen",
+        "tipsTitle": "Warum geheimes Swipen das Hin und Her beendet",
+        "tips": [
+          "Keine Angst vor Ablehnung: Niemand muss das erste Gericht oder den ersten Film laut vorschlagen und ein Veto kassieren.",
+          "Nur echte Überschneidungen gewinnen: Im Gegensatz zu einem Glücksrad landet nie eine Option auf dem Tisch, die einer von beiden gar nicht will.",
+          "Null Hürden im Alltag: Kein App-Download, kein Account – einfach Link per WhatsApp teilen und jeder swipt auf dem eigenen Handy.",
+          "Für jede Situation ein eigenes Deck: Abendessen, Streaming, Date-Ideen, Brettspiele, Haushaltsaufgaben oder Erlebnisgeschenke."
+        ],
+        "comparison": {
+          "title": "Agreesy vs. Glücksrad vs. Gruppenchat",
+          "headers": [
+            "Methode",
+            "Garantiert beiderseitiges Einverständnis?",
+            "Kein App-Download / Login?",
+            "Vermeidet endloses Veto-Hin-und-Her?"
+          ],
+          "rows": [
+            [
+              "Agreesy (Geheimes Swipen)",
+              "Ja — nur gemeinsame Matches gewinnen",
+              "Ja — läuft direkt im Browser",
+              "Ja — paralleles Swipen ohne Druck"
+            ],
+            [
+              "Zufalls-Glücksrad",
+              "Nein — wählt oft etwas, das einer ablehnt",
+              "Meistens ja",
+              "Teilweise — führt oft zu Neudrehungen"
+            ],
+            [
+              "WhatsApp / Chat-Diskussion",
+              "Mühsam nach vielen Nachrichten",
+              "Ja",
+              "Nein — endet oft in „Mir egal, such du aus“"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Was ist die beste kostenlose Entscheidungshilfe für Paare ohne Anmeldung?",
+            "a": "Agreesy läuft komplett kostenlos ohne Registrierung direkt im Browser. Beide öffnen denselben Link auf ihrem eigenen Smartphone, swipen geheim durch kuratierte Ideen und sehen sofort das gemeinsame Match."
+          },
+          {
+            "q": "Warum ist geheimes Swipen besser als ein Glücksrad?",
+            "a": "Ein Zufallsrad wählt blind eine Option aus – gefällt sie einem Partner nicht, geht die Diskussion von vorn los. Bei Agreesy gewinnen ausschließlich Ideen, bei denen beide nach rechts gewischt haben."
+          },
+          {
+            "q": "Funktioniert Agreesy auch für mehr als zwei Personen?",
+            "a": "Ja, im Gruppenmodus können drei bis sechs Personen nacheinander über denselben Chat-Link abstimmen."
+          }
+        ]
+      },
+      "en": {
+        "slug": "couple-decision-maker",
+        "title": "Couple Decision Maker: Blind Swiping vs. Spin the Wheel | Agreesy",
+        "eyebrow": "COUPLE & GROUP DECISION MAKER",
+        "h1": "Agree on dinner, movies, or plans without arguing for hours",
+        "lead": "See why private blind swiping beats random wheel spinners and endless group-chat polls. Free, zero login, and works right in any mobile browser.",
+        "cta": "Start swiping free",
+        "tipsTitle": "Why blind swiping ends decision fatigue",
+        "tips": [
+          "No veto awkwardness: Neither person has to suggest the first idea and watch it get shot down.",
+          "Mutual consent guaranteed: Unlike a random wheel spinner, an option you strongly dislike can never win.",
+          "Zero friction: No app store download and no sign-up — just share a link in WhatsApp or iMessage and swipe separately.",
+          "Curated decks for everyday life: Dinner, streaming movies, date nights, board games, weekend getaways, gifts, and household chores."
+        ],
+        "comparison": {
+          "title": "Agreesy vs. Wheel Spinners vs. Group Chat",
+          "headers": [
+            "Method",
+            "Guarantees mutual agreement?",
+            "Zero login / no app?",
+            "Breaks the \"you pick\" loop?"
+          ],
+          "rows": [
+            [
+              "Agreesy (Blind Swiping)",
+              "Yes — only shared likes can match",
+              "Yes — browser PWA",
+              "Yes — private parallel voting"
+            ],
+            [
+              "Spin the Wheel / Randomizer",
+              "No — often lands on an unwanted option",
+              "Usually yes",
+              "Only until someone asks for a re-spin"
+            ],
+            [
+              "Text / Group Chat Debate",
+              "Slowly, after endless back-and-forth",
+              "Yes",
+              "No — usually stalls on \"I don't care, you pick\""
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "What is the best free couple decision maker app without sign-up?",
+            "a": "Agreesy is a free, zero-login browser web app where two people swipe food, movie, date, or activity cards privately on their own phones until they match on a shared favorite."
+          },
+          {
+            "q": "How is Agreesy different from a random wheel spinner?",
+            "a": "A random wheel picks blindly, often landing on something one person does not want. Agreesy only matches options that both people secretly swiped right on."
+          },
+          {
+            "q": "Does Agreesy store personal data or require an account?",
+            "a": "No. Voting state lives inside the shareable URL fragment on your device with no user accounts or tracking cookies."
+          }
+        ]
+      },
+      "es": {
+        "slug": "tomar-decisiones-en-pareja",
+        "title": "App para tomar decisiones en pareja sin discutir | Agreesy",
+        "eyebrow": "DECISIONES EN PAREJA Y GRUPO",
+        "h1": "Ponte de acuerdo sin debatir durante horas",
+        "lead": "Por qué deslizar en secreto funciona mejor que una ruleta aleatoria o chats interminables. Gratis, sin registro y directo en el navegador.",
+        "cta": "Probar gratis ahora",
+        "tipsTitle": "Por qué el swipe secreto funciona mejor",
+        "tips": [
+          "Sin rechazos incómodos: nadie tiene que proponer primero ni recibir un no constante.",
+          "Acuerdo real garantizado: a diferencia de una ruleta, solo gana lo que ambos eligen.",
+          "Cero fricción: sin descargar apps ni crear cuentas, solo comparte el enlace."
+        ],
+        "comparison": {
+          "title": "Agreesy vs. Ruleta aleatoria vs. Chat",
+          "headers": [
+            "Método",
+            "Acuerdo mutuo",
+            "Sin registro",
+            "Evita discusiones"
+          ],
+          "rows": [
+            [
+              "Agreesy (Swipe secreto)",
+              "Sí — solo coincidencias reales",
+              "Sí — en el navegador",
+              "Sí"
+            ],
+            [
+              "Ruleta aleatoria",
+              "No — puede tocar algo que no gusta",
+              "Sí",
+              "Parcialmente"
+            ],
+            [
+              "Debate por chat",
+              "Lento",
+              "Sí",
+              "No"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "¿Cómo funciona Agreesy para parejas?",
+            "a": "Elige un mazo, desliza tus opciones en privado y envía el enlace. Cuando ambos coinciden en la misma tarjeta, aparece el resultado."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "outil-decision-couple",
+        "title": "Outil de décision pour couple : swipe secret vs roue aléatoire | Agreesy",
+        "eyebrow": "DÉCISION À DEUX OU EN GROUPE",
+        "h1": "Tombez d’accord sans débattre pendant des heures",
+        "lead": "Pourquoi le swipe privé fonctionne mieux qu’une roue du hasard ou un sondage interminable. Gratuit, sans inscription et directement dans le navigateur.",
+        "cta": "Essayer gratuitement",
+        "tipsTitle": "Pourquoi le swipe secret met fin aux hésitations",
+        "tips": [
+          "Fini les refus gênants : personne n’a besoin de proposer en premier.",
+          "Accord mutuel garanti : contrairement à une roue aléatoire, seule une idée aimée par les deux gagne.",
+          "Zéro téléchargement : envoyez simplement un lien sur WhatsApp ou par message."
+        ],
+        "comparison": {
+          "title": "Agreesy vs Roue aléatoire vs Discussion",
+          "headers": [
+            "Méthode",
+            "Accord garanti",
+            "Sans compte",
+            "Évite le débat"
+          ],
+          "rows": [
+            [
+              "Agreesy (Swipe secret)",
+              "Oui — seuls les matchs communs gagnent",
+              "Oui — navigateur",
+              "Oui"
+            ],
+            [
+              "Roue du hasard",
+              "Non — peut tomber sur un refus",
+              "Oui",
+              "Rarement"
+            ],
+            [
+              "Chat de groupe",
+              "Lent",
+              "Oui",
+              "Non"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Comment fonctionne Agreesy sans créer de compte ?",
+            "a": "Tout fonctionne dans votre navigateur mobile via un simple lien partagé."
+          }
+        ]
+      },
+      "it": {
+        "slug": "app-decisioni-coppia",
+        "title": "App per decidere in coppia senza discutere | Agreesy",
+        "eyebrow": "DECISIONI DI COPPIA E GRUPPO",
+        "h1": "Mettetevi d’accordo senza discutere per ore",
+        "lead": "Perché lo swipe segreto funziona meglio di una ruota casuale o delle chat infinite. Gratis, senza registrazione e subito nel browser.",
+        "cta": "Prova gratis ora",
+        "tipsTitle": "Perché lo swipe segreto elimina lo stress",
+        "tips": [
+          "Nessun veto imbarazzante: nessuno deve fare la prima proposta.",
+          "Consenso reale garantito: a differenza di una ruota casuale, vince solo ciò che piace a entrambi.",
+          "Zero ostacoli: niente app da scaricare né account, basta un link condiviso."
+        ],
+        "comparison": {
+          "title": "Agreesy vs Ruota casuale vs Chat",
+          "headers": [
+            "Metodo",
+            "Consenso garantito",
+            "Senza account",
+            "Evita discussioni"
+          ],
+          "rows": [
+            [
+              "Agreesy (Swipe segreto)",
+              "Sì — vince solo il match comune",
+              "Sì — nel browser",
+              "Sì"
+            ],
+            [
+              "Ruota casuale",
+              "No — spesso esce un’opzione scartata",
+              "Sì",
+              "Parzialmente"
+            ],
+            [
+              "Chat di gruppo",
+              "Lento",
+              "Sì",
+              "No"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Come funziona Agreesy senza registrazione?",
+            "a": "Scegli un mazzo, scorri le carte sul tuo telefono e invia il link al partner: appena c’è una scelta comune, appare il match."
+          }
+        ]
+      }
+    }
   }
 ]

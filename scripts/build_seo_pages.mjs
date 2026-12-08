@@ -37,6 +37,41 @@ function buildHtml(topic, lang) {
   ).join('\n');
   const xDefault = `    <link rel="alternate" hreflang="x-default" href="https://agreesy.com/${topic.locales.en.slug}">`;
 
+  const appSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Agreesy',
+    url: canonical,
+    applicationCategory: 'LifestyleApplication',
+    operatingSystem: 'Any (Web Browser / PWA)',
+    inLanguage: lang,
+    description: loc.description,
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+  };
+
+  const comparisonHtml = loc.comparison
+    ? `
+      <section class="card">
+        <h2>${escHtml(loc.comparison.title)}</h2>
+        <div class="table-wrap">
+          <table class="cmp-table">
+            <thead>
+              <tr>${(loc.comparison.headers || []).map((h) => `<th>${escHtml(h)}</th>`).join('')}</tr>
+            </thead>
+            <tbody>
+              ${(loc.comparison.rows || [])
+                .map((row) => `<tr>${row.map((cell, idx) => `<td${idx === 0 ? ' class="cmp-k"' : ''}>${escHtml(cell)}</td>`).join('')}</tr>`)
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </section>`
+    : '';
+
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -87,10 +122,11 @@ ${xDefault}
     <meta name="twitter:title" content="${escHtml(loc.title)}">
     <meta name="twitter:description" content="${escHtml(loc.description)}">
     <meta name="twitter:image" content="https://agreesy.com/og-image.png">
-    <link rel="icon" type="image/svg+xml" href="icon.svg?v=3">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
+    <link rel="icon" type="image/svg+xml" href="icon.svg?v=4">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4">
     <link rel="stylesheet" href="/css/fonts.css">
     <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
+    <script type="application/ld+json">${JSON.stringify(appSchema)}</script>
     <script>
       window.umamiBeforeSend = function (type, payload) {
         if (navigator.webdriver) return false;
@@ -138,6 +174,11 @@ ${xDefault}
       .faq-item:first-of-type { border-top: 0; padding-top: 0; }
       .faq-item summary { cursor: pointer; font-weight: 700; font-size: 14.5px; color: #2A211C; }
       .faq-item p { margin-top: 8px; font-size: 14px; color: #5E5048; }
+      .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .cmp-table { width: 100%; border-collapse: collapse; font-size: 13.5px; text-align: left; }
+      .cmp-table th, .cmp-table td { padding: 10px 10px; border-bottom: 1px solid rgba(42,33,28,0.08); vertical-align: top; }
+      .cmp-table th { font-weight: 800; color: #2A211C; background: rgba(42,33,28,0.03); }
+      .cmp-table td.cmp-k { font-weight: 700; color: #2A211C; }
       footer { text-align: center; margin-top: 28px; font-size: 12.5px; color: #7C6E65; }
       footer a { color: #5E5048; text-decoration: none; font-weight: 600; }
     </style>
@@ -178,7 +219,7 @@ ${xDefault}
         <ul class="tips">${tipsHtml}
         </ul>
       </section>
-
+${comparisonHtml}
       <section class="card">
         <h2>FAQ</h2>
         ${faqsHtml}
@@ -186,7 +227,7 @@ ${xDefault}
     </main>
 
     <footer>
-      <a href="/?lang=${lang}">Agreesy</a> · <a href="/#impressum">Legal</a> · <a href="/#datenschutz">Privacy</a>
+      <a href="/?lang=${lang}">Agreesy</a> · <a href="/guides">Guides</a> · <a href="/#impressum">Legal</a> · <a href="/#datenschutz">Privacy</a>
     </footer>
   </div>
 </body>

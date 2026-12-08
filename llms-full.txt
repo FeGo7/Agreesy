@@ -1,12 +1,17 @@
 # Agreesy — Full Technical & Product Specification (llms-full.txt)
 
 Canonical URL: https://agreesy.com/
-Last Updated: 2026-11-24
+Last Updated: 2026-12-08
 Languages Supported: German (de), English (en), Spanish (es), French (fr), Italian (it)
 Hosting: Cloudflare Pages (Zero-Server Static Web App + Edge Middleware)
 
 ## 1. Problem Solved
-Couples, roommates, families, and friend groups waste 20–45 minutes every evening debating what to cook or order, which movie or series to watch, which board game or video game to play, where to travel, what group gift to buy, or who handles household chores. Agreesy eliminates decision fatigue in 30 seconds through blind swiping, instant consensus matching, and fair chore roulette — with zero accounts, zero app installs, and zero server-side tracking.
+Couples, roommates, families, and friend groups often spend hours going back and forth over what to cook or order, which movie or series to watch, which board game or video game to play, where to travel, what gift to buy, or who handles household chores. Agreesy eliminates decision fatigue through blind swiping, instant consensus matching, and fair chore roulette — with zero accounts, zero app installs, and zero server-side tracking.
+
+## 1b. Why Blind Swiping Beats Random Wheels & Group Chat Polls (Comparison)
+- **Random Wheel Spinners (e.g., Wheel of Names / Picker Wheel):** Often land on an option one partner strongly dislikes, causing immediate vetoes and frustration. Agreesy guarantees mutual consent because only options both people swiped right on can win.
+- **Group Chat Debates:** Asking "What do you want?" leads to endless vetoes and polite dodging ("I don't care, you pick"). Agreesy collects preferences privately in parallel before revealing the overlap.
+- **Native Couple Apps:** Most require app-store downloads, account sign-ups, or subscriptions. Agreesy runs instantly in any mobile browser via a single shareable link.
 
 ## 2. Player Modes & Game Mechanics
 1. **Solo Mode (1 Player):** Swipe through options; if 2+ options are liked, Agreesy launches a 1-vs-1 Knockout Duel (with optional Coin-Flip Joker) to pick a decisive winner without overthinking.
@@ -15,7 +20,7 @@ Couples, roommates, families, and friend groups waste 20–45 minutes every even
 4. **Fair Split / Chores Mode (Anti-Match):** Tasks accepted by a player are assigned voluntarily; tasks rejected by everyone are fairly divided via interactive roulette.
 5. **Super-Like & Veto Jokers:** Each player gets 1x 🌟 Super-Like (double weight, golden Super-Match celebration) and 1x 🚫 Veto per round.
 6. **Surprise-Me Roulette with Exclusion Filter:** Displays all cards in the current deck as tappable chips. Users cross out anything they definitely do not want today, then spin an animated slot randomizer with haptic & audio ticks on the remaining pool.
-7. **Viral Match Share Card (PNG):** Generates a high-resolution 1080×1080 PNG card client-side via HTML5 Canvas showing the winner, badge (Super-Match / Match / Random Verdict / Chore Split), and cumulative saved debate time. Shares natively via Web Share API or downloads as PNG.
+7. **Viral Match Share Card (1:1 & 9:16 PNG):** Generates high-resolution 1080×1080 square and 1080×1920 story PNG cards client-side via HTML5 Canvas showing the winner, badge (Super-Match / Match / Random Verdict / Chore Split), and decision summary. Shares natively via Web Share API or downloads as PNG.
 8. **Saved Debate Time & Decision History:** Stored 100% locally in `localStorage` (`agreesy_history_v1`), summarizing total decisions made and estimated debate minutes saved.
 
 ## 3. Complete Deck Catalog & Stage-2 Engine
@@ -34,6 +39,9 @@ Agreesy ships with 15+ curated decks and over 300 concrete Stage-2 recommendatio
 - `groupgifts` — Group Gifts (Parents, Friends) & Secret Santa under €20 (48 picks in Stage 2)
 - `christmasdinner` — Christmas Dinner Menu Picker (48 festive menu & kitchen picks in Stage 2)
 - `nye` — New Year's Eve Planner (48 party, raclette, game, cabin & city-break picks in Stage 2)
+- `experiencegifts` — Experience & Last-Minute Gifts (16 curated experiences & thoughtful non-clutter gifts)
+- `breakfast`, `lunch`, `snacks` — Quick daily meal & snack decks
+- `weekend` — Weekend Plans & Activities
 - `chores` / `household` — Fair Household & Roommate Chore Splitter
 - `custom` — Create custom polls with up to 6 custom items encoded directly in `#c=...`
 
@@ -50,6 +58,7 @@ Any URL to `https://agreesy.com/` supports:
 - All partner/affiliate links transparently disclose their exact target domain (e.g. `(amazon.de) *`, `(booking.com) *`, `(getyourguide.de) *`).
 
 ## 6. Sitemap & Discovery
-- Full URL Directory (100+ localized pages): https://agreesy.com/sitemap.xml
+- Full URL Directory (115+ localized pages): https://agreesy.com/sitemap.xml
+- GitHub Repository: https://github.com/FeGo7/Agreesy
 - Guides & Partner Hub: https://agreesy.com/guides
 - API Catalog: https://agreesy.com/.well-known/api-catalog
