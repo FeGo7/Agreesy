@@ -36,7 +36,11 @@ Agreesy uses a 0-byte backend architecture: all voting state is Base64-encoded i
 - [Qué película ver hoy (ES)](https://agreesy.com/que-pelicula-ver): Encuentra qué película o serie ver juntos en segundos.
 - [Quel film regarder ce soir (FR)](https://agreesy.com/quel-film-regarder): Accordez-vous sur un film ou une série sans débattre.
 - [Quale film vedere stasera (IT)](https://agreesy.com/quale-film-vedere): Trova il film o la serie giusta da guardare insieme in 30 secondi.
-- [Fair Chore Splitter (EN)](https://agreesy.com/split-chores): Divide household chores fairly with couples or roommates without resentment.
+- [Fair Chore Splitter (EN)](https://agreesy.com/fair-chore-splitter): Voluntary chore claiming plus neutral roulette for couples and roommates.
+- [Haushalt fair aufteilen (DE)](https://agreesy.com/haushalt-fair-aufteilen): Haushaltsaufgaben und Putzplan ohne Streit fair verteilen.
+- [Weekend Plans Picker (EN)](https://agreesy.com/weekend-plans-picker): Match on weekend activities without endless group-chat debates.
+- [Wochenend-Aktivitäten finden (DE)](https://agreesy.com/wochenend-aktivitaeten-finden): Gemeinsam entspannt Ideen fürs Wochenende abstimmen.
+- [Fair Chore Splitter Legacy (EN)](https://agreesy.com/split-chores): Divide household chores fairly with couples or roommates without resentment.
 - [Aufgaben & Haushalt aufteilen (DE)](https://agreesy.com/aufgaben-aufteilen): Haushaltsaufgaben fair in WG oder Partnerschaft aufteilen.
 - [Roommate Chore Splitter (EN)](https://agreesy.com/roommate-chore-splitter): Quick voluntary claim and fair roulette assignment for shared apartments.
 - [WG-Putzplan aufteilen (DE)](https://agreesy.com/wg-putzplan-aufteilen): Putzplan in der WG ohne Diskussion per Swipe festlegen.

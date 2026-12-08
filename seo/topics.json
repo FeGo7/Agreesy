@@ -539,5 +539,449 @@
         ]
       }
     }
+  },
+  {
+    "deckId": "chores",
+    "gouacheImg": "options_gallery/gouache/chores.webp",
+    "lastmod": "2026-12-08",
+    "locales": {
+      "de": {
+        "slug": "haushalt-fair-aufteilen",
+        "title": "Haushalt & Putzplan fair aufteilen ohne Streit | Agreesy",
+        "eyebrow": "FAIR-SPLIT FÜR HAUSHALT & WG",
+        "h1": "Hausarbeit fair aufteilen – ohne endlose Diskussionen",
+        "lead": "Jeder übernimmt zuerst freiwillig, was ihm wenig ausmacht – der Rest wird fair per Zufalls-Roulette verteilt. Kostenlos, ohne Login, direkt im Browser.",
+        "cta": "Haushalts-Deck starten",
+        "tipsTitle": "So klappt ein fairer Putzplan ohne Frust",
+        "tips": [
+          "Freiwillig zuerst wählen: Was der eine hasst (z. B. Bad putzen), stört den anderen oft kaum – genau das deckt geheimes Swipen auf.",
+          "Faire Resteverteilung: Alles, was niemand freiwillig nimmt, wird transparent und neutral per Roulette aufgeteilt.",
+          "Ohne Excel-Tabelle oder App-Zwang: Link in die WG- oder Partner-Gruppe schicken und gemeinsam festlegen."
+        ],
+        "comparison": {
+          "title": "Fair-Split-Swipe vs. starrer Putzplan",
+          "headers": [
+            "Methode",
+            "Berücksichtigt Vorlieben?",
+            "Kein Login / kostenlos?",
+            "Vermeidet Diskussionen?"
+          ],
+          "rows": [
+            [
+              "Agreesy Fair-Split",
+              "Ja — freiwilliges Übernehmen zuerst",
+              "Ja — direkt im Browser",
+              "Ja — neutrales Roulette für den Rest"
+            ],
+            [
+              "Starrer Wochenplan",
+              "Nein — jeder macht alles irgendwann",
+              "Ja (Papier)",
+              "Oft nicht — führt zu Meckerei"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Wie teilt man Haushaltsaufgaben in einer Partnerschaft oder WG fair auf?",
+            "a": "Im Fair-Split-Modus wählt jede Person zunächst geheim die Aufgaben, die sie freiwillig übernimmt. Übrige Aufgaben werden danach per Zufallsrad gleichmäßig verteilt."
+          }
+        ]
+      },
+      "en": {
+        "slug": "fair-chore-splitter",
+        "title": "Fair Chore Splitter for Couples & Roommates (No App) | Agreesy",
+        "eyebrow": "HOUSEHOLD & ROOMMATE FAIR SPLIT",
+        "h1": "Split household chores fairly without resentment",
+        "lead": "Claim the chores you actually don't mind doing first — then let neutral roulette split the rest evenly. Free, zero sign-up, works in any browser.",
+        "cta": "Split chores free",
+        "tipsTitle": "Why voluntary claiming + roulette beats rigid chore charts",
+        "tips": [
+          "Swap what you hate: One partner hates dishes while the other hates laundry — private swiping surfaces those easy wins.",
+          "Neutral tiebreaker: Tasks nobody wants get distributed fairly by roulette so nobody feels targeted.",
+          "Zero setup: Share one browser link in your roommate or couple chat without forcing anyone to install an app."
+        ],
+        "comparison": {
+          "title": "Agreesy Fair Split vs. Static Chore Charts",
+          "headers": [
+            "Approach",
+            "Respects personal dislikes?",
+            "Zero account / free?",
+            "Avoids nagging?"
+          ],
+          "rows": [
+            [
+              "Agreesy Fair Split",
+              "Yes — claim tolerable chores first",
+              "Yes — browser PWA",
+              "Yes — neutral roulette handles leftovers"
+            ],
+            [
+              "Static Spreadsheet / Chart",
+              "Rarely",
+              "Manual setup",
+              "Often causes silent resentment"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "What is the fairest way to split chores with a partner or roommates?",
+            "a": "Start by letting each person voluntarily claim tasks they mind least, then split only the remaining unpopular chores randomly."
+          }
+        ]
+      },
+      "es": {
+        "slug": "repartir-tareas-hogar",
+        "title": "Repartir tareas del hogar de forma justa sin discutir | Agreesy",
+        "eyebrow": "REPARTO JUSTO DEL HOGAR",
+        "h1": "Divide las tareas de casa sin discusiones ni estrés",
+        "lead": "Cada persona elige primero lo que menos le molesta hacer y la ruleta reparte el resto de forma equilibrada. Gratis y sin registro.",
+        "cta": "Empezar reparto justo",
+        "tipsTitle": "Cómo repartir tareas sin frustraciones",
+        "tips": [
+          "Elige primero lo tolerable: aprovecha que a cada uno le molestan tareas distintas.",
+          "Ruleta neutral: lo que nadie quiere se reparte al azar sin discusiones.",
+          "Sin descargar apps: comparte un solo enlace en el chat de casa."
+        ],
+        "comparison": {
+          "title": "Agreesy Fair Split vs. Lista fija",
+          "headers": [
+            "Método",
+            "Tiene en cuenta gustos",
+            "Sin registro",
+            "Evita roces"
+          ],
+          "rows": [
+            [
+              "Agreesy Fair Split",
+              "Sí",
+              "Sí",
+              "Sí"
+            ],
+            [
+              "Cuadrante clásico",
+              "No",
+              "Manual",
+              "Pocas veces"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "¿Funciona para pisos compartidos?",
+            "a": "Sí, pueden participar parejas o compañeros de piso desde el navegador."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "repartir-taches-menageres",
+        "title": "Répartir les tâches ménagères équitablement sans dispute | Agreesy",
+        "eyebrow": "PARTAGE ÉQUITABLE DES TÂCHES",
+        "h1": "Partagez les tâches ménagères sans tension",
+        "lead": "Chacun choisit d'abord ce qui le dérange le moins, puis la roulette répartit le reste équitablement. Gratuit et sans inscription.",
+        "cta": "Lancer le partage",
+        "tipsTitle": "Comment éviter les conflits de ménage",
+        "tips": [
+          "Prenez d'abord ce que vous tolérez : chacun a des tâches qu'il déteste moins que d'autres.",
+          "Roulette neutre : les corvées restantes sont attribuées sans parti pris.",
+          "Un simple lien dans votre conversation suffira, sans installer d'application."
+        ],
+        "comparison": {
+          "title": "Agreesy Fair Split vs Planning rigide",
+          "headers": [
+            "Méthode",
+            "Respecte les préférences",
+            "Sans compte",
+            "Évite les reproches"
+          ],
+          "rows": [
+            [
+              "Agreesy Fair Split",
+              "Oui",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Tableau fixe",
+              "Rarement",
+              "Manuel",
+              "Non"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Est-ce adapté aux colocations ?",
+            "a": "Oui, vous pouvez l'utiliser à deux ou en colocation directement dans le navigateur."
+          }
+        ]
+      },
+      "it": {
+        "slug": "dividere-faccende-casa",
+        "title": "Dividere le faccende di casa in modo equo senza litigare | Agreesy",
+        "eyebrow": "DIVISIONE EQUA DELLE FACCENDE",
+        "h1": "Dividete le faccende domestiche senza stress",
+        "lead": "Ognuno sceglie prima ciò che gli pesa meno, poi la roulette divide il resto in modo equo. Gratis e senza registrazione.",
+        "cta": "Inizia subito gratis",
+        "tipsTitle": "Come organizzare le pulizie senza discussioni",
+        "tips": [
+          "Scegli prima ciò che tolleri meglio: spesso ciò che uno odia non pesa all'altro.",
+          "Roulette neutrale: le attività rimaste vengono assegnate in modo imparziale.",
+          "Nessuna app da scaricare: basta condividere il link in chat."
+        ],
+        "comparison": {
+          "title": "Agreesy Fair Split vs Tabella fissa",
+          "headers": [
+            "Metodo",
+            "Rispetta le preferenze",
+            "Senza account",
+            "Evita discussioni"
+          ],
+          "rows": [
+            [
+              "Agreesy Fair Split",
+              "Sì",
+              "Sì",
+              "Sì"
+            ],
+            [
+              "Tabella rigida",
+              "Raramente",
+              "Manuale",
+              "No"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Funziona anche per coinquilini?",
+            "a": "Sì, è pensato per coppie e coinquilini direttamente dal browser."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "deckId": "weekend",
+    "gouacheImg": "options_gallery/gouache/mountains.webp",
+    "lastmod": "2026-12-08",
+    "locales": {
+      "de": {
+        "slug": "wochenend-aktivitaeten-finden",
+        "title": "Wochenend-Aktivitäten & Ideen für Paare finden | Agreesy",
+        "eyebrow": "WOCHENENDE PLANEN OHNE STRESS",
+        "h1": "Was machen wir am Wochenende? Endlich schnell einig",
+        "lead": "Therme, Waldspaziergang, Brunch, Museum oder Ausflug: Beide swipen geheim ihre Favoriten und sehen sofort, worauf ihr beide Lust habt.",
+        "cta": "Wochenend-Deck starten",
+        "tipsTitle": "So plant ihr das Wochenende entspannt",
+        "tips": [
+          "Erst Stimmung abgleichen: Gemütlich drinnen oder raus in die Natur – geheimes Swipen spart langes Herumraten.",
+          "Kein Druck: Niemand muss befürchten, dem anderen etwas Langweiliges vorzuschlagen.",
+          "Direkt als Match-Bild speichern oder teilen."
+        ],
+        "comparison": {
+          "title": "Agreesy vs. endloses Brainstorming",
+          "headers": [
+            "Methode",
+            "Findet echte Lust auf beiden Seiten?",
+            "Ohne App?",
+            "Stressfrei?"
+          ],
+          "rows": [
+            [
+              "Agreesy (Wochenend-Deck)",
+              "Ja — nur gemeinsame Matches",
+              "Ja — im Browser",
+              "Ja"
+            ],
+            [
+              "Chat-Brainstorming",
+              "Mühsam",
+              "Ja",
+              "Endet oft auf dem Sofa"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Welche Wochenend-Ideen sind im Deck enthalten?",
+            "a": "Von gemütlichem Brunch über Therme, Wanderung und Städtekurz-Trip bis hin zu entspannten Abenden zu Hause."
+          }
+        ]
+      },
+      "en": {
+        "slug": "weekend-plans-picker",
+        "title": "Weekend Plans Picker for Couples & Friends | Agreesy",
+        "eyebrow": "WEEKEND PLANS WITHOUT DEBATE",
+        "h1": "Decide what to do this weekend without endless texting",
+        "lead": "Brunch, nature hike, cozy spa day, museum, or spontaneous road trip: swipe weekend vibes privately and match on what you both actually want.",
+        "cta": "Start Weekend Deck",
+        "tipsTitle": "How to pick weekend plans effortlessly",
+        "tips": [
+          "Match energy levels first: Avoid pitching a big hike when the other person wants a slow brunch.",
+          "Zero pressure: Private swiping removes awkward vetoes.",
+          "Free & instant in any mobile browser."
+        ],
+        "comparison": {
+          "title": "Agreesy vs. Group Chat Planning",
+          "headers": [
+            "Method",
+            "Matches mutual energy?",
+            "Zero login?",
+            "Fast consensus?"
+          ],
+          "rows": [
+            [
+              "Agreesy Weekend Deck",
+              "Yes — shared likes only",
+              "Yes — browser PWA",
+              "Yes"
+            ],
+            [
+              "Group Chat Poll / Texting",
+              "Often stalls",
+              "Yes",
+              "Rarely"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Can groups of friends use the Weekend deck too?",
+            "a": "Yes, switch to Group mode (3–6 players) before starting and pass the link in your group chat."
+          }
+        ]
+      },
+      "es": {
+        "slug": "planes-fin-de-semana",
+        "title": "Qué hacer el fin de semana en pareja o con amigos | Agreesy",
+        "eyebrow": "PLANES DE FIN DE SEMANA",
+        "h1": "Elige planes de fin de semana sin debates eternos",
+        "lead": "Brunch, escapada rural, spa o paseo urbano: desliza en privado y descubre el plan en común al instante.",
+        "cta": "Probar mazo de fin de semana",
+        "tipsTitle": "Ideas para decidir el plan sin estrés",
+        "tips": [
+          "Alinea la energía del día antes de proponer sitios concretos.",
+          "Sin compromisos incómodos al votar por separado.",
+          "Gratis y directo en el navegador."
+        ],
+        "comparison": {
+          "title": "Agreesy vs. Debate en grupo",
+          "headers": [
+            "Método",
+            "Coincidencia real",
+            "Sin registro",
+            "Rápido"
+          ],
+          "rows": [
+            [
+              "Agreesy",
+              "Sí",
+              "Sí",
+              "Sí"
+            ],
+            [
+              "Chat infinito",
+              "Difícil",
+              "Sí",
+              "No"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "¿Sirve para grupos de amigos?",
+            "a": "Sí, puedes elegir el modo Grupo (3–6 personas) y compartir el enlace."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "idees-sortie-weekend",
+        "title": "Idées de sorties et activités pour le week-end | Agreesy",
+        "eyebrow": "PROGRAMME DU WEEK-END",
+        "h1": "Trouvez quoi faire ce week-end sans débattre",
+        "lead": "Brunch, balade en forêt, spa ou musée : swipez vos envies séparément et découvrez votre match commun.",
+        "cta": "Lancer le deck week-end",
+        "tipsTitle": "Planifier le week-end sans prise de tête",
+        "tips": [
+          "Accordez vos niveaux d'énergie dès le départ.",
+          "Aucun refus gênant grâce au swipe privé.",
+          "Gratuit et sans inscription."
+        ],
+        "comparison": {
+          "title": "Agreesy vs Discussion sans fin",
+          "headers": [
+            "Méthode",
+            "Accord mutuel",
+            "Sans compte",
+            "Simple"
+          ],
+          "rows": [
+            [
+              "Agreesy",
+              "Oui",
+              "Oui",
+              "Oui"
+            ],
+            [
+              "Messages en groupe",
+              "Long",
+              "Oui",
+              "Non"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Peut-on voter à plusieurs amis ?",
+            "a": "Oui, le mode Groupe permet de voter de 3 à 6 personnes via un seul lien."
+          }
+        ]
+      },
+      "it": {
+        "slug": "idee-weekend-coppia",
+        "title": "Cosa fare nel weekend in coppia o con amici | Agreesy",
+        "eyebrow": "IDEE PER IL WEEKEND",
+        "h1": "Scegliete cosa fare nel weekend senza discutere",
+        "lead": "Brunch, gita fuori porta, terme o museo: scorri le idee in segreto e scopri subito ciò che piace a entrambi.",
+        "cta": "Avvia deck weekend",
+        "tipsTitle": "Come scegliere il programma perfetto",
+        "tips": [
+          "Allineate subito la voglia di relax o avventura.",
+          "Nessun imbarazzo nel dire no grazie allo swipe privato.",
+          "Gratis e subito nel browser."
+        ],
+        "comparison": {
+          "title": "Agreesy vs Chat infinita",
+          "headers": [
+            "Metodo",
+            "Scelta condivisa",
+            "Senza account",
+            "Senza stress"
+          ],
+          "rows": [
+            [
+              "Agreesy",
+              "Sì",
+              "Sì",
+              "Sì"
+            ],
+            [
+              "Chat di gruppo",
+              "Lento",
+              "Sì",
+              "No"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Si può usare anche con gli amici?",
+            "a": "Sì, seleziona la modalità Gruppo per votare da 3 a 6 persone."
+          }
+        ]
+      }
+    }
   }
 ]
