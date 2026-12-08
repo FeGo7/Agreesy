@@ -277,7 +277,7 @@
     "locales": {
       "de": {
         "slug": "entscheidungshilfe-paare",
-        "title": "Entscheidungshilfe für Paare: Geheimes Swipen statt Glücksrad | Agreesy",
+        "title": "Entscheidungshilfe für Paare: Swipen statt Glücksrad | Agreesy",
         "eyebrow": "ENTSCHEIDUNGSHILFE FÜR PAARE",
         "h1": "Gemeinsam entscheiden – ohne stundenlang zu diskutieren",
         "lead": "Warum geheimes Swipen bei Paaren und Freunden besser funktioniert als Glücksräder oder endlose Gruppenchats. Kostenlos, ohne Login und direkt im Browser.",
@@ -331,7 +331,8 @@
             "q": "Funktioniert Agreesy auch für mehr als zwei Personen?",
             "a": "Ja, im Gruppenmodus können drei bis sechs Personen nacheinander über denselben Chat-Link abstimmen."
           }
-        ]
+        ],
+        "description": "Gemeinsam entscheiden ohne stundenlang zu diskutieren: Beide swipen geheim auf dem eigenen Handy – nur euer gemeinsames Match gewinnt. Kostenlos & ohne Login."
       },
       "en": {
         "slug": "couple-decision-maker",
@@ -389,7 +390,8 @@
             "q": "Does Agreesy store personal data or require an account?",
             "a": "No. Voting state lives inside the shareable URL fragment on your device with no user accounts or tracking cookies."
           }
-        ]
+        ],
+        "description": "Agree on dinner, movies, or plans without arguing for hours. Swipe secretly on your own phones — only mutual likes match. Free, zero sign-up."
       },
       "es": {
         "slug": "tomar-decisiones-en-pareja",
@@ -438,7 +440,8 @@
             "q": "¿Cómo funciona Agreesy para parejas?",
             "a": "Elige un mazo, desliza tus opciones en privado y envía el enlace. Cuando ambos coinciden en la misma tarjeta, aparece el resultado."
           }
-        ]
+        ],
+        "description": "Ponte de acuerdo en pareja sin debatir durante horas. Deslizad en secreto desde vuestro móvil y descubrid en qué coincidís. Gratis y sin registro."
       },
       "fr": {
         "slug": "outil-decision-couple",
@@ -487,7 +490,8 @@
             "q": "Comment fonctionne Agreesy sans créer de compte ?",
             "a": "Tout fonctionne dans votre navigateur mobile via un simple lien partagé."
           }
-        ]
+        ],
+        "description": "Tombez d'accord en couple sans débattre pendant des heures. Swipez secrètement chacun de votre côté : seul votre match commun gagne. Gratuit."
       },
       "it": {
         "slug": "app-decisioni-coppia",
@@ -536,7 +540,8 @@
             "q": "Come funziona Agreesy senza registrazione?",
             "a": "Scegli un mazzo, scorri le carte sul tuo telefono e invia il link al partner: appena c’è una scelta comune, appare il match."
           }
-        ]
+        ],
+        "description": "Mettetevi d'accordo in coppia senza discutere per ore. Scorrete in segreto sui vostri telefoni: vince solo ciò che piace a entrambi. Gratis."
       }
     }
   },
@@ -586,7 +591,8 @@
             "q": "Wie teilt man Haushaltsaufgaben in einer Partnerschaft oder WG fair auf?",
             "a": "Im Fair-Split-Modus wählt jede Person zunächst geheim die Aufgaben, die sie freiwillig übernimmt. Übrige Aufgaben werden danach per Zufallsrad gleichmäßig verteilt."
           }
-        ]
+        ],
+        "description": "Hausarbeit & Putzplan fair aufteilen ohne Streit: Jeder wählt zuerst freiwillig, was wenig stört – den Rest teilt ein neutrales Roulette auf. Kostenlos."
       },
       "en": {
         "slug": "fair-chore-splitter",
@@ -629,7 +635,8 @@
             "q": "What is the fairest way to split chores with a partner or roommates?",
             "a": "Start by letting each person voluntarily claim tasks they mind least, then split only the remaining unpopular chores randomly."
           }
-        ]
+        ],
+        "description": "Split household chores fairly without resentment. Claim tasks you mind least first, then let neutral roulette divide leftovers. Free, no sign-up."
       },
       "es": {
         "slug": "repartir-tareas-hogar",
@@ -672,7 +679,8 @@
             "q": "¿Funciona para pisos compartidos?",
             "a": "Sí, pueden participar parejas o compañeros de piso desde el navegador."
           }
-        ]
+        ],
+        "description": "Reparte las tareas del hogar de forma justa sin discutir. Elige primero lo que menos te molesta y deja que la ruleta reparta el resto. Gratis."
       },
       "fr": {
         "slug": "repartir-taches-menageres",
@@ -715,11 +723,12 @@
             "q": "Est-ce adapté aux colocations ?",
             "a": "Oui, vous pouvez l'utiliser à deux ou en colocation directement dans le navigateur."
           }
-        ]
+        ],
+        "description": "Répartissez les tâches ménagères équitablement sans tension. Chacun choisit ce qui le dérange le moins, la roulette partage le reste. Gratuit."
       },
       "it": {
         "slug": "dividere-faccende-casa",
-        "title": "Dividere le faccende di casa in modo equo senza litigare | Agreesy",
+        "title": "Dividere le faccende di casa in modo equo | Agreesy",
         "eyebrow": "DIVISIONE EQUA DELLE FACCENDE",
         "h1": "Dividete le faccende domestiche senza stress",
         "lead": "Ognuno sceglie prima ciò che gli pesa meno, poi la roulette divide il resto in modo equo. Gratis e senza registrazione.",
@@ -758,7 +767,8 @@
             "q": "Funziona anche per coinquilini?",
             "a": "Sì, è pensato per coppie e coinquilini direttamente dal browser."
           }
-        ]
+        ],
+        "description": "Dividete le faccende domestiche senza stress: ognuno sceglie ciò che tollera meglio e la roulette assegna il resto in modo equo. Gratis, senza account."
       }
     }
   },
@@ -808,7 +818,8 @@
             "q": "Welche Wochenend-Ideen sind im Deck enthalten?",
             "a": "Von gemütlichem Brunch über Therme, Wanderung und Städtekurz-Trip bis hin zu entspannten Abenden zu Hause."
           }
-        ]
+        ],
+        "description": "Was machen wir am Wochenende? Therme, Brunch, Ausflug oder Kino: Beide swipen geheim ihre Favoriten und finden sofort den gemeinsamen Plan. Ohne Login."
       },
       "en": {
         "slug": "weekend-plans-picker",
@@ -851,7 +862,8 @@
             "q": "Can groups of friends use the Weekend deck too?",
             "a": "Yes, switch to Group mode (3–6 players) before starting and pass the link in your group chat."
           }
-        ]
+        ],
+        "description": "Decide what to do this weekend without endless texting. Swipe weekend ideas privately and match on plans you both actually want. Free in browser."
       },
       "es": {
         "slug": "planes-fin-de-semana",
@@ -894,7 +906,8 @@
             "q": "¿Sirve para grupos de amigos?",
             "a": "Sí, puedes elegir el modo Grupo (3–6 personas) y compartir el enlace."
           }
-        ]
+        ],
+        "description": "Elige planes de fin de semana en pareja o con amigos sin debates eternos. Deslizad ideas en privado y encontrad vuestra coincidencia al instante."
       },
       "fr": {
         "slug": "idees-sortie-weekend",
@@ -937,7 +950,8 @@
             "q": "Peut-on voter à plusieurs amis ?",
             "a": "Oui, le mode Groupe permet de voter de 3 à 6 personnes via un seul lien."
           }
-        ]
+        ],
+        "description": "Trouvez quoi faire ce week-end sans débattre. Swipez vos envies séparément sur votre mobile et découvrez votre programme commun gratuitement."
       },
       "it": {
         "slug": "idee-weekend-coppia",
@@ -980,7 +994,8 @@
             "q": "Si può usare anche con gli amici?",
             "a": "Sì, seleziona la modalità Gruppo per votare da 3 a 6 persone."
           }
-        ]
+        ],
+        "description": "Scegliete cosa fare nel weekend senza discutere. Scorrete le idee in segreto e scoprite subito il programma che piace a entrambi. Gratis nel browser."
       }
     }
   }
