@@ -5,7 +5,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cloud.umami.is https://static.cloudflareinsights.com https://widget.getyourguide.com https://www.dwin2.com https://convertlink.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://cloud.umami.is https://api-gateway.umami.dev https://cloudflareinsights.com https://widget.getyourguide.com https://*.getyourguide.com https://www.dwin2.com https://convertlink.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cloud.umami.is https://static.cloudflareinsights.com https://widget.getyourguide.com https://www.dwin2.com https://convertlink.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' https://cloud.umami.is https://api-gateway.umami.dev https://cloudflareinsights.com https://widget.getyourguide.com https://*.getyourguide.com https://www.dwin2.com https://convertlink.com https://api.takeads.com https://*.takeads.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
