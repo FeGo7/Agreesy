@@ -2,8 +2,8 @@ name: Social Auto-Post (Make Webhooks)
 
 on:
   schedule:
-    # 17:30 UTC = 18:30 CET (optimal evening slot for Pinterest & Instagram)
-    - cron: '30 17 * * *'
+    # 16:00 UTC = 17:00 CET (with -10h date offset below so GitHub cron jitter never skips a UTC day)
+    - cron: '0 16 * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -26,7 +26,7 @@ jobs:
           node -e '
             const fs = require("fs");
             const queue = JSON.parse(fs.readFileSync("social/queue.json", "utf8"));
-            const targetDate = process.env.INPUT_DATE?.trim() || new Date().toISOString().slice(0, 10);
+            const targetDate = process.env.INPUT_DATE?.trim() || new Date(Date.now() - 10 * 3600 * 1000).toISOString().slice(0, 10);
             const entry = queue.find(x => x.date === targetDate);
             if (!entry) {
               console.log("No post scheduled for " + targetDate + ". Skipping.");
