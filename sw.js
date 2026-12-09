@@ -1,5 +1,5 @@
 ﻿// Agreesy Service Worker (Network-First for 100% instant UI updates, Cache for offline)
-const CACHE_NAME = 'agreesy-v93';
+const CACHE_NAME = 'agreesy-v94';
 const ASSETS = [
   './',
   './index.html',

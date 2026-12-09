@@ -2606,16 +2606,25 @@ function updateWinnerAffiliateLinks(card) {
                 store.foodDomain
             );
             if (secondaryBtn && secondaryText) {
-                secondaryBtn.href = `https://${store.amazonHost}/s?k=${query}+${store.foodSuffix}&tag=${store.tag}`;
-                const secFallback = currentLang === 'en' ? 'Matching ingredients & kits'
-                    : currentLang === 'es' ? 'Ingredientes y kits de cocina'
-                    : currentLang === 'fr' ? 'Ingrédients & coffrets cuisine'
-                    : currentLang === 'it' ? 'Ingredienti e kit cucina'
-                    : 'Passende Zutaten & Koch-Sets';
-                const secLabel = shortTitle
-                    ? (t.winnerFoodSecondary || 'Zutaten & Koch-Sets für {title}').replace('{title}', shortTitle)
-                    : (t.winnerFoodSecondaryShort || secFallback);
-                secondaryText.innerText = formatWithDomainTag(secLabel, store.amazonDomain);
+                if ((currentLang === 'de' || currentLang === 'en') && currentDeckId !== 'cocktails') {
+                    const hfDomain = currentLang === 'de' ? 'hellofresh.de' : (isUk ? 'hellofresh.co.uk' : 'hellofresh.com');
+                    secondaryBtn.href = `https://www.${hfDomain}/recipes/search?q=${query}`;
+                    const hfLabel = currentLang === 'de'
+                        ? (shortTitle ? `Kochbox & Rezepte für ${shortTitle}` : 'Passende Kochbox & Rezepte entdecken')
+                        : (shortTitle ? `Meal kits & recipes for ${shortTitle}` : 'Explore matching meal kits & recipes');
+                    secondaryText.innerText = formatWithDomainTag(hfLabel, hfDomain);
+                } else {
+                    secondaryBtn.href = `https://${store.amazonHost}/s?k=${query}+${store.foodSuffix}&tag=${store.tag}`;
+                    const secFallback = currentLang === 'en' ? 'Matching ingredients & kits'
+                        : currentLang === 'es' ? 'Ingredientes y kits de cocina'
+                        : currentLang === 'fr' ? 'Ingrédients & coffrets cuisine'
+                        : currentLang === 'it' ? 'Ingredienti e kit cucina'
+                        : 'Passende Zutaten & Koch-Sets';
+                    const secLabel = shortTitle
+                        ? (t.winnerFoodSecondary || 'Zutaten & Koch-Sets für {title}').replace('{title}', shortTitle)
+                        : (t.winnerFoodSecondaryShort || secFallback);
+                    secondaryText.innerText = formatWithDomainTag(secLabel, store.amazonDomain);
+                }
                 secondaryBtn.classList.remove('hidden');
             }
         } else if (cat === 'entertainment') {
@@ -2648,8 +2657,17 @@ function updateWinnerAffiliateLinks(card) {
                 ? `${shortTitle} (${store.bookingDomain}) *`
                 : `${t.winnerCheckPrices || 'Reiseziele ansehen'} (${store.bookingDomain}) *`;
             if (secondaryBtn && secondaryText) {
-                secondaryBtn.href = `https://${store.amazonHost}/s?k=${query}+${store.tripsSuffix}&tag=${store.tag}`;
-                secondaryText.innerText = formatWithDomainTag(t.winnerTripsSecondary || 'Reise-Gadgets & Geschenk-Sets', store.amazonDomain);
+                if (currentLang === 'de') {
+                    secondaryBtn.href = `https://www.flixbus.de/`;
+                    secondaryText.innerText = formatWithDomainTag('Günstige Bus- & Zugverbindungen prüfen', 'flixbus.de');
+                } else {
+                    secondaryBtn.href = `https://www.tripadvisor.com/Search?q=${query}`;
+                    const taLabel = currentLang === 'en' ? 'Top reviews & things to do'
+                        : currentLang === 'es' ? 'Opiniones y planes recomendados'
+                        : currentLang === 'fr' ? 'Avis et activités sur place'
+                        : 'Recensioni e cose da fare';
+                    secondaryText.innerText = formatWithDomainTag(taLabel, 'tripadvisor.com');
+                }
                 secondaryBtn.classList.remove('hidden');
             }
         } else {
