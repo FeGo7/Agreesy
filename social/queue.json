@@ -91,13 +91,13 @@
   },
   {
     "date": "2026-12-10",
-    "deck": "boardgames",
+    "deck": "dinner",
     "pinterest": {
-      "imageUrl": "https://agreesy.com/social/pinterest/17_boardgames_en.jpg",
-      "pinTitle": "Pick Tonight's Board Game Without Debating the Rulebook",
-      "pinDescription": "Everyone swipes game vibes secretly on their own phone — only what the whole table wants wins. Free in browser, no sign-up or app needed.",
-      "hashtags": "\n\n#boardgamenight #gamenight #tabletopgames #coopgames #agreesy",
-      "link": "https://agreesy.com/?deck=boardgames&lang=en&utm_source=Pinterest&utm_medium=organic"
+      "imageUrl": "https://agreesy.com/social/pinterest/21_how_couples_agree_en.jpg",
+      "pinTitle": "How Couples Agree Without Arguing in 3 Simple Steps",
+      "pinDescription": "Daily choices stall when nobody wants to pitch an idea that gets rejected. Pick a topic, swipe privately on your own phone with zero veto pressure, and see your instant match. Free at agreesy.com — no login needed.",
+      "hashtags": "\n\n#couplegoals #decisionfatigue #datenightideas #relationshipadvice #agreesy",
+      "link": "https://agreesy.com/?lang=en&utm_source=Pinterest&utm_medium=organic"
     },
     "instagram": {
       "videoUrl": "https://agreesy.com/social/reels/23_dialogue_weekend_en.mp4",
@@ -162,6 +162,21 @@
     "instagram": {
       "videoUrl": "https://agreesy.com/social/reels/21_story_cards_en.mp4",
       "caption": "Why do couples argue for hours over the simplest decisions? 😅✨\n\nBoth of you swipe privately on your own phones — zero spoilers, zero awkward vetoes, and only what you both like becomes a match.\n\nFree & no login at agreesy.com — which decision causes the biggest debate in your house? 👇\n\n#coupleproblems #decisionfatigue #datenight #dinnerideas #relationshiphumor #agreesy"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "deck": "boardgames",
+    "pinterest": {
+      "imageUrl": "https://agreesy.com/social/pinterest/17_boardgames_en.jpg",
+      "pinTitle": "Pick Tonight's Board Game Without Debating the Rulebook",
+      "pinDescription": "Everyone swipes game vibes secretly on their own phone — only what the whole table wants wins. Free in browser, no sign-up or app needed.",
+      "hashtags": "\n\n#boardgamenight #gamenight #tabletopgames #coopgames #agreesy",
+      "link": "https://agreesy.com/?deck=boardgames&lang=en&utm_source=Pinterest&utm_medium=organic"
+    },
+    "instagram": {
+      "imageUrl": "https://agreesy.com/social/instagram/21_how_couples_agree_en.jpg",
+      "caption": "How couples agree without arguing in 3 simple steps ✨\n\n1. Pick a topic\n2. Swipe secretly on your own phone\n3. Instant match — zero veto pressure\n\nSave this for your next 'I don't care, you pick' moment — free & no login at agreesy.com.\n\n#couplegoals #decisionfatigue #relationshiphumor #datenightideas #agreesy"
     }
   }
 ]
