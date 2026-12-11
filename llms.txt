@@ -78,11 +78,19 @@ Agreesy uses a 0-byte backend architecture: all voting state is Base64-encoded i
 - [Weihnachtsessen Ideen (DE)](https://agreesy.com/weihnachtsessen-ideen): Festtagsmenü für Familie und Gäste stressfrei abstimmen.
 - [New Year's Eve Ideas (EN)](https://agreesy.com/new-years-eve-ideas): Plan New Year's Eve for 2–6 people with 48 concrete celebration picks.
 - [Silvester planen (DE)](https://agreesy.com/silvester-planen): Silvesterideen für Paare und Gruppen in 30 Sekunden abstimmen.
+- [Decision Wheel Alternative (EN)](https://agreesy.com/decision-wheel-alternative): Comparison table showing why private swiping beats random spinner wheels for couples.
+- [Glücksrad-Alternative (DE)](https://agreesy.com/gluecksrad-alternative): Vergleichstabelle, warum geheimes Swipen fairer als ein Zufalls-Glücksrad entscheidet.
+- [12 Quick Dinner Ideas (EN)](https://agreesy.com/quick-dinner-ideas-list): Curated weeknight dinner ideas by craving plus instant couple swipe matcher.
+- [12 Abendessen-Ideen (DE)](https://agreesy.com/abendessen-ideen-liste): Konkrete Abendessen-Liste nach Kategorie plus geheimer Swipe-Matcher.
+- [Movie Night Ideas for Couples (EN)](https://agreesy.com/movie-night-ideas-couples): Four reliable movie night vibes without endless streaming menu scrolling.
+- [Filmabend-Ideen für Paare (DE)](https://agreesy.com/filmabend-ideen-paare): Vier Filmabend-Stimmungen für Paare ohne endloses Scrollen.
+- [Roommate Chore Chart Template (EN)](https://agreesy.com/roommate-chore-chart-template): Fair chore split template combining voluntary claims and a neutral tiebreaker.
+- [WG-Putzplan Vorlage (DE)](https://agreesy.com/wg-putzplan-vorlage): Faire Haushaltsaufteilung mit freiwilligen Aufgaben und neutralem Roulette.
 
 ## Optional
 
 - [XML Sitemap](https://agreesy.com/sitemap.xml): Complete sitemap of all 115+ localized Agreesy pages.
 - [GitHub Repository](https://github.com/FeGo7/Agreesy): Source repository for the static web app and Cloudflare Pages middleware.
-- [Agreesy on YouTube](https://www.youtube.com/@Agreesy): Short demos and visual guides.
+- [Agreesy on YouTube](https://www.youtube.com/@agreesy): Short demos and visual guides.
 - [Agreesy on Instagram](https://www.instagram.com/agree.sy/): Visual updates, swipe tips, and feature highlights.
 - [Agreesy on Pinterest](https://www.pinterest.com/Agreesy/): Curated decision inspiration boards and gift guides.

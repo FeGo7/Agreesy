@@ -998,5 +998,779 @@
         "description": "Scegliete cosa fare nel weekend senza discutere. Scorrete le idee in segreto e scoprite subito il programma che piace a entrambi. Gratis nel browser."
       }
     }
+  },
+  {
+    "id": "wheel-vs-agreesy",
+    "deckId": "dinner",
+    "gouacheImg": "options_gallery/gouache/dining.webp",
+    "lastmod": "2026-12-11",
+    "locales": {
+      "de": {
+        "slug": "gluecksrad-alternative",
+        "title": "Glücksrad-Alternative für Paare: Warum geheimes Swipen fairer entscheidet | Agreesy",
+        "description": "Ein Zufalls-Glücksrad landet oft auf etwas, das einer von euch gar nicht will. Warum geheimes Swipen bei Agreesy fairer und ohne Diskussion entscheidet.",
+        "eyebrow": "Vergleich & Entscheidungshilfe",
+        "h1": "Glücksrad-Alternative: Warum Zufallsräder bei Paaren oft nerven",
+        "lead": "Ein Glücksrad entscheidet zwar schnell, berücksichtigt aber keine Abneigungen: Landet der Zeiger auf Sushi, obwohl eine Person heute keine Lust darauf hat, dreht ihr doch wieder neu. Agreesy löst das durch geheimes Swipen – am Ende gewinnt nur eine Option, die euch beiden wirklich zusagt.",
+        "cta": "Jetzt ohne Glücksrad entscheiden →",
+        "tipsTitle": "Wann geheimes Swipen dem Glücksrad überlegen ist",
+        "tips": [
+          "Kein Veto-Frust: Niemand muss laut sagen „Darauf habe ich eigentlich keine Lust“ – ihr wischt still und ehrlich.",
+          "Nur echte Überschneidungen gewinnen: Statt blindem Zufall zählen bei Agreesy nur eure gemeinsamen Favoriten.",
+          "Neutraler Joker inklusive: Falls ihr euch gar nicht einig werdet, springt auf Wunsch immer noch das faire Roulette ein."
+        ],
+        "comparison": {
+          "title": "Direkter Vergleich: Zufalls-Glücksrad vs. Agreesy",
+          "headers": [
+            "Kriterium",
+            "Zufalls-Glücksrad",
+            "Agreesy"
+          ],
+          "rows": [
+            [
+              "Berücksichtigt Vorlieben",
+              "Nein – reiner Zufall",
+              "Ja – nur gemeinsame Matches zählen"
+            ],
+            [
+              "Ehrliches Nein ohne Druck",
+              "Schwierig, man dreht oft neu",
+              "Geheimes Wischen auf dem eigenen Handy"
+            ],
+            [
+              "Konto oder App nötig",
+              "Meist werbelastige Webseiten",
+              "Kostenlos, ohne Login & werbefrei"
+            ],
+            [
+              "Für Gruppen (3–6 Personen)",
+              "Unübersichtlich beim Tippen",
+              "Ein Einladungslink per Chat genügt"
+            ],
+            [
+              "Datenschutz",
+              "Oft Tracking-Skripte",
+              "100 % lokal im URL-Link gespeichert"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Warum ist Agreesy fairer als ein Online-Glücksrad?",
+            "a": "Weil ein Glücksrad auch Optionen auswählt, die eine Person eigentlich ausschließen möchte. Bei Agreesy gewinnen nur Vorschläge, denen ihr beide zugestimmt habt."
+          },
+          {
+            "q": "Was passiert, wenn wir einmal gar kein Match haben?",
+            "a": "Dann könnt ihr ein kurzes Veto oder euren Super-Like einsetzen oder das eingebaute Zufalls-Roulette aus euren verbliebenen Optionen wählen lassen."
+          },
+          {
+            "q": "Funktioniert das auch ohne App-Download?",
+            "a": "Ja. Agreesy läuft direkt im Browser auf iPhone, Android und Desktop – komplett kostenlos und ohne Registrierung."
+          }
+        ]
+      },
+      "en": {
+        "slug": "decision-wheel-alternative",
+        "title": "Decision Wheel Alternative for Couples: Why Secret Swiping Wins | Agreesy",
+        "description": "Random spinner wheels often land on something one person dislikes. See why secret swiping on Agreesy settles choices faster without awkward vetoes.",
+        "eyebrow": "Comparison & Decision Guide",
+        "h1": "Decision wheel alternative: why random spinners rarely end the debate",
+        "lead": "A random wheel picks fast, but ignores what people actually dislike — so as soon as it lands on sushi and someone sighs, you end up spinning again. Agreesy replaces blind luck with private swiping, so only options everyone genuinely likes can win.",
+        "cta": "Try secret swiping now →",
+        "tipsTitle": "Why private swiping beats a random wheel",
+        "tips": [
+          "Zero awkward vetoes: nobody has to shoot down ideas out loud because rejections stay private.",
+          "Mutual overlaps only: instead of forcing a random pick, Agreesy surfaces what you both actually want.",
+          "Built-in tiebreaker: if you still overlap on zero cards, Super-Likes, Vetoes, and a neutral Roulette break the tie."
+        ],
+        "comparison": {
+          "title": "Random Wheel vs. Agreesy at a glance",
+          "headers": [
+            "Feature",
+            "Random Wheel",
+            "Agreesy"
+          ],
+          "rows": [
+            [
+              "Respects dislikes",
+              "No — pure chance",
+              "Yes — private swiping filters them out"
+            ],
+            [
+              "Social pressure",
+              "Spin again when someone sighs",
+              "Zero pressure, private on each phone"
+            ],
+            [
+              "Sign-up or app needed",
+              "Ad-heavy spinner sites",
+              "Free, zero login, works in any browser"
+            ],
+            [
+              "Group voting (3–6)",
+              "Hard to coordinate",
+              "Share one link in your group chat"
+            ],
+            [
+              "Privacy",
+              "Often ad-tracked",
+              "100% client-side inside the URL"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Why is Agreesy better than a random wheel spinner?",
+            "a": "A wheel spinner can land on something one person hates, leading to re-spins. Agreesy only reveals ideas both people liked."
+          },
+          {
+            "q": "Can we still use randomness if we tie?",
+            "a": "Yes! Agreesy includes a built-in Roulette and Coin Flip tiebreaker whenever you want a neutral nudge."
+          },
+          {
+            "q": "Do both people need to install an app?",
+            "a": "No. Open the same link in your mobile browser and start swiping immediately with zero sign-up."
+          }
+        ]
+      },
+      "es": {
+        "slug": "alternativa-ruleta-decisiones",
+        "title": "Alternativa a la ruleta de decisiones: por qué deslizar en secreto es más justo | Agreesy",
+        "description": "Una ruleta aleatoria suele caer en algo que uno no quiere. Descubre por qué votar en secreto con Agreesy resuelve debates en pareja sin presión.",
+        "eyebrow": "Comparativa",
+        "h1": "Alternativa a la ruleta de decisiones: por qué el azar no basta",
+        "lead": "Una ruleta decide al azar, pero no respeta lo que no te apetece: si sale algo que uno rechaza, volvéis a girar. Agreesy usa voto secreto en cada móvil para que solo ganen opciones en las que coincidís.",
+        "cta": "Probar votación secreta →",
+        "tipsTitle": "Ventajas frente a una ruleta aleatoria",
+        "tips": [
+          "Sin presión social: nadie ve lo que descartas.",
+          "Solo coincidencias reales: gana lo que os gusta a ambos.",
+          "Desempate incluido: Super-Like, Veto y ruleta neutral si hace falta."
+        ],
+        "comparison": {
+          "title": "Ruleta aleatoria vs. Agreesy",
+          "headers": [
+            "Criterio",
+            "Ruleta aleatoria",
+            "Agreesy"
+          ],
+          "rows": [
+            [
+              "Respeta rechazos",
+              "No, puro azar",
+              "Sí, voto privado"
+            ],
+            [
+              "Sin registro",
+              "Webs con anuncios",
+              "Gratis y sin cuenta"
+            ],
+            [
+              "Grupos (3–6)",
+              "Poco práctico",
+              "Un enlace en el chat"
+            ],
+            [
+              "Privacidad",
+              "Rastreadores",
+              "100 % local en el enlace"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "¿Por qué es mejor que una ruleta online?",
+            "a": "Porque evita resultados que una persona no quiere y muestra únicamente vuestras coincidencias reales."
+          },
+          {
+            "q": "¿Hace falta descargar una app?",
+            "a": "No, funciona gratis en cualquier navegador móvil sin registro."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "alternative-roue-decision",
+        "title": "Alternative à la roue de décision : pourquoi le swipe secret gagne | Agreesy",
+        "description": "Une roue aléatoire tombe souvent sur un choix qu’une personne refuse. Voici pourquoi le swipe secret sur Agreesy met tout le monde d’accord.",
+        "eyebrow": "Comparatif",
+        "h1": "Alternative à la roue de décision : pourquoi le hasard crée des blocages",
+        "lead": "Une roue aléatoire tranche vite, mais ignore vos envies réelles : si elle tombe sur un plat refusé par l’un des deux, il faut relancer. Avec Agreesy, chacun swipe en secret sur son téléphone et seuls vos goûts communs gagnent.",
+        "cta": "Essayer le swipe secret →",
+        "tipsTitle": "Pourquoi le swipe privé bat la roue aléatoire",
+        "tips": [
+          "Zéro pression : personne ne voit ce que vous refusez.",
+          "Uniquement des choix validés par tous.",
+          "Roulette neutre intégrée uniquement en cas d’égalité."
+        ],
+        "comparison": {
+          "title": "Roue aléatoire vs Agreesy",
+          "headers": [
+            "Critère",
+            "Roue aléatoire",
+            "Agreesy"
+          ],
+          "rows": [
+            [
+              "Respecte les refus",
+              "Non (hasard pur)",
+              "Oui (swipe privé)"
+            ],
+            [
+              "Compte requis",
+              "Sites souvent chargés de pub",
+              "Gratuit, sans inscription"
+            ],
+            [
+              "Groupes (3–6)",
+              "Peu pratique",
+              "Un simple lien par message"
+            ],
+            [
+              "Confidentialité",
+              "Tracking fréquent",
+              "100 % local dans l’URL"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Pourquoi choisir Agreesy plutôt qu’une roue de la chance ?",
+            "a": "Parce qu’une roue peut imposer une option détestée, alors qu’Agreesy ne retient que vos accords mutuels."
+          },
+          {
+            "q": "Faut-il installer une application ?",
+            "a": "Non, tout fonctionne gratuitement dans le navigateur sans création de compte."
+          }
+        ]
+      },
+      "it": {
+        "slug": "alternativa-ruota-decisioni",
+        "title": "Alternativa alla ruota delle decisioni: perché scegliere in segreto vince | Agreesy",
+        "description": "Una ruota casuale sceglie spesso qualcosa che uno dei due non vuole. Scopri perché lo swipe segreto su Agreesy mette tutti d’accordo senza stress.",
+        "eyebrow": "Confronto",
+        "h1": "Alternativa alla ruota delle decisioni: perché il caso non basta",
+        "lead": "Una ruota casuale è veloce ma ignora ciò che non ti va: appena esce qualcosa che uno rifiuta, si finisce per girare di nuovo. Con Agreesy ognuno scorre in segreto sul proprio telefono e vince solo ciò che piace a entrambi.",
+        "cta": "Prova lo swipe segreto →",
+        "tipsTitle": "Perché lo swipe privato batte la ruota casuale",
+        "tips": [
+          "Zero imbarazzo: nessuno vede ciò che scarti.",
+          "Solo scelte condivise: vincono le vere preferenze comuni.",
+          "Spareggio integrato: Super-Like, Veto e roulette neutrale se serve."
+        ],
+        "comparison": {
+          "title": "Ruota casuale vs Agreesy",
+          "headers": [
+            "Criterio",
+            "Ruota casuale",
+            "Agreesy"
+          ],
+          "rows": [
+            [
+              "Rispetta i no",
+              "No, puro caso",
+              "Sì, voto segreto"
+            ],
+            [
+              "Account richiesto",
+              "Siti pieni di banner",
+              "Gratis e senza registrazione"
+            ],
+            [
+              "Gruppi (3–6)",
+              "Scomoda",
+              "Un link condiviso in chat"
+            ],
+            [
+              "Privacy",
+              "Spesso tracciata",
+              "100 % locale nell’URL"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Perché Agreesy è meglio di una ruota della fortuna online?",
+            "a": "Perché evita scelte sgradite e mostra solo le opzioni approvate da entrambi."
+          },
+          {
+            "q": "Serve scaricare un’app?",
+            "a": "No, funziona subito gratis nel browser senza account."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "dinner-ideas-list",
+    "deckId": "dinner",
+    "gouacheImg": "options_gallery/gouache/pizza.webp",
+    "lastmod": "2026-12-11",
+    "locales": {
+      "de": {
+        "slug": "abendessen-ideen-liste",
+        "title": "12 schnelle Abendessen-Ideen für heute – ohne langes Überlegen | Agreesy",
+        "description": "Keine Idee, was es heute zum Abendessen gibt? 12 beliebte Gerichte für Paare, Familien & Feierabend – plus geheimer Swipe-Matcher für sofortige Einigung.",
+        "eyebrow": "Abendessen-Ideen & Matcher",
+        "h1": "12 schnelle Abendessen-Ideen, auf die ihr euch sofort einigt",
+        "lead": "Wenn abends der Hunger kommt, will niemand ewig Rezepte wälzen. Hier sind 12 bewährte Feierabend-Klassiker aus vier Kategorien – oder ihr swipt sie einfach geheim durch und seht sofort, worauf ihr beide heute Lust habt.",
+        "cta": "Abendessen jetzt auswischen →",
+        "tipsTitle": "Die beliebtesten Abendessen-Ideen nach Kategorie",
+        "tips": [
+          "Schnell aus der Pfanne: Cremige Knoblauch-Pasta, Teriyaki-Gemüse mit Reis oder Halloumi-Wraps.",
+          "Warmes Soulfood: Knusprige Ofen-Pizza, Kartoffel-Curry oder überbackene Tacos.",
+          "Leicht & frisch: Poké Bowl mit Lachs oder Tofu, Tomate-Mozzarella-Ciabatta oder bunter Caesar Salad.",
+          "Bestellen ohne Streit: Sushi-Mix, Ramen vom Lieblingsladen oder Holzofen-Pinsa."
+        ],
+        "comparison": {
+          "title": "Welche Abendessen-Strategie passt heute?",
+          "headers": [
+            "Situation",
+            "Typische Stolperfalle",
+            "Bester Weg mit Agreesy"
+          ],
+          "rows": [
+            [
+              "Wenig Zeit unter der Woche",
+              "Zu lange Zutatenlisten",
+              "Schnelle Pfannen- & Bowl-Karten swipen"
+            ],
+            [
+              "Paar mit verschiedenem Hunger",
+              "„Mir egal, such du aus“",
+              "Beide geheim swipen, Match entscheidet"
+            ],
+            [
+              "Wochenende / Bestellen",
+              "Endlos durch Liefer-Apps scrollen",
+              "Erst Richtung matchen, dann bestellen"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Wie finden wir zu zweit am schnellsten ein Abendessen?",
+            "a": "Startet das Abendessen-Deck im Duo-Modus, wischt geheim eure Favoriten durch und schickt den Link per Chat weiter – nur euer gemeinsames Match erscheint."
+          },
+          {
+            "q": "Kann ich eigene Lieblingsgerichte ergänzen?",
+            "a": "Ja, über „Eigene Abstimmung“ könnt ihr direkt eigene Gerichte oder Restaurants eintragen und verschlüsselt per Link teilen."
+          }
+        ]
+      },
+      "en": {
+        "slug": "quick-dinner-ideas-list",
+        "title": "12 Quick Dinner Ideas for Tonight – Without Endless Debating | Agreesy",
+        "description": "Not sure what to eat tonight? Browse 12 go-to dinner ideas across four cravings — or swipe them secretly with your partner to match fast.",
+        "eyebrow": "Dinner Ideas & Matcher",
+        "h1": "12 quick dinner ideas you can actually agree on tonight",
+        "lead": "When everyone is hungry after work, scrolling endless recipes only makes deciding harder. Pick from these 12 crowd-pleasing dinner directions — or swipe secretly on your own phone so only a shared craving wins.",
+        "cta": "Swipe dinner ideas now →",
+        "tipsTitle": "12 go-to dinner ideas by craving",
+        "tips": [
+          "Fast skillet meals: creamy garlic pasta, crispy tofu teriyaki bowls, or spiced halloumi wraps.",
+          "Cozy comfort food: sheet-pan flatbread pizza, coconut chickpea curry, or loaded veggie tacos.",
+          "Fresh & light: salmon or edamame poke bowl, warm pesto caprese panini, or grilled chicken Caesar salad.",
+          "Zero-stress takeout: mixed sushi box, rich broth ramen, or wood-fired Neapolitan pizza."
+        ],
+        "comparison": {
+          "title": "How to pick tonight’s dinner without the loop",
+          "headers": [
+            "Evening mood",
+            "Usual bottleneck",
+            "Agreesy shortcut"
+          ],
+          "rows": [
+            [
+              "Busy weeknight",
+              "Overthinking ingredients",
+              "Swipe quick 1-pan & bowl picks"
+            ],
+            [
+              "Couple with different cravings",
+              "“I don’t care, you pick”",
+              "Private swiping reveals real overlap"
+            ],
+            [
+              "Takeout night",
+              "Endless delivery app scrolling",
+              "Match the cuisine first, then order"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "What is the fastest way for couples to pick dinner?",
+            "a": "Open the Dinner deck in Duo mode, swipe your favorites privately, and share the link — only ideas you both want show up."
+          },
+          {
+            "q": "Can we add our own local restaurants?",
+            "a": "Yes! Use Custom Poll to enter your own restaurants or home-cooked meals and share one encrypted link."
+          }
+        ]
+      },
+      "es": {
+        "slug": "lista-ideas-cena-rapida",
+        "title": "12 ideas de cena rápida para hoy – sin discutir | Agreesy",
+        "description": "¿No sabes qué cenar hoy? Descubre 12 ideas fáciles por categoría o desliza en secreto en pareja para coincidir al instante.",
+        "eyebrow": "Ideas para cenar",
+        "h1": "12 ideas de cena rápida para ponerse de acuerdo hoy",
+        "lead": "Cuando llega el hambre por la noche, nadie quiere leer cien recetas. Aquí tienes 12 opciones infalibles organizadas por antojo — o deslízalas en secreto con tu pareja.",
+        "cta": "Elegir cena ahora →",
+        "tipsTitle": "Ideas rápidas por categoría",
+        "tips": [
+          "Sartén rápida: pasta cremosa al ajo, arroz salteado teriyaki o wraps crujientes.",
+          "Reconfortante: pizza casera al horno, curry suave de verduras o tacos variados.",
+          "Ligero y fresco: poke bowl, tostas caprese calientes o ensalada César completa.",
+          "Pedir a domicilio sin debate: bandeja de sushi, ramen o pinsa artesanal."
+        ],
+        "faqs": [
+          {
+            "q": "¿Cómo decidir la cena en pareja sin discusiones?",
+            "a": "Elige el mazo de Cena en modo Dúo, desliza en privado y comparte el enlace por chat."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "liste-idees-diner-rapide",
+        "title": "12 idées de dîner rapide pour ce soir – sans débattre | Agreesy",
+        "description": "En panne d’inspiration pour le dîner ? Découvrez 12 idées rapides par envie ou swipez en secret à deux pour trouver votre match.",
+        "eyebrow": "Idées de dîner",
+        "h1": "12 idées de dîner rapide pour se mettre d’accord ce soir",
+        "lead": "Le soir en semaine, personne n’a envie de feuilleter des dizaines de recettes. Voici 12 classiques efficaces — à choisir ou à swiper en secret à deux.",
+        "cta": "Choisir le dîner →",
+        "tipsTitle": "12 idées selon votre envie",
+        "tips": [
+          "Poêle express : pâtes crémeuses à l’ail, riz sauté teriyaki ou wraps croustillants.",
+          "Réconfortant : pizza maison au four, curry doux aux légumes ou tacos garnis.",
+          "Frais et léger : poke bowl, tartine caprese chaude ou salade César.",
+          "À commander sans hésiter : assortiment sushi, ramen ou pizza napolitaine."
+        ],
+        "faqs": [
+          {
+            "q": "Comment choisir le dîner à deux sans prise de tête ?",
+            "a": "Lancez le deck Dîner en mode Duo, swipez en secret puis partagez le lien."
+          }
+        ]
+      },
+      "it": {
+        "slug": "lista-idee-cena-veloce",
+        "title": "12 idee per una cena veloce stasera – senza discutere | Agreesy",
+        "description": "Non sai cosa mangiare stasera? Ecco 12 idee rapide per categoria o scorrile in segreto in coppia per trovare subito l’accordo.",
+        "eyebrow": "Idee per cena",
+        "h1": "12 idee per una cena veloce su cui andare d’accordo stasera",
+        "lead": "La sera nessuno ha voglia di leggere decine di ricette. Qui trovi 12 classici pronti in poco tempo — oppure scorreteli in segreto per scoprire cosa piace a entrambi.",
+        "cta": "Scegli la cena ora →",
+        "tipsTitle": "12 idee divise per voglia",
+        "tips": [
+          "Padella veloce: pasta cremosa aglio e olio, riso saltato teriyaki o wrap croccanti.",
+          "Comfort food: pizza fatta in casa, curry morbido di verdure o tacos farciti.",
+          "Leggero e fresco: poke bowl, bruschetta caprese calda o Caesar salad.",
+          "Da ordinare senza litigare: box sushi, ramen o pinsa romana."
+        ],
+        "faqs": [
+          {
+            "q": "Come scegliere la cena in coppia velocemente?",
+            "a": "Apri il deck Cena in modalità Duo, scorri in privato e invia il link in chat."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "movie-night-ideas",
+    "deckId": "streaming",
+    "gouacheImg": "options_gallery/gouache/movies.webp",
+    "lastmod": "2026-12-11",
+    "locales": {
+      "de": {
+        "slug": "filmabend-ideen-paare",
+        "title": "Filmabend-Ideen für Paare: Ohne endloses Scrollen einigen | Agreesy",
+        "description": "Stundenlang durch Menüs scrollen, bis niemand mehr Lust hat? Entdeckt die besten Filmabend-Richtungen für Paare & Freunde und matcht euer Genre geheim.",
+        "eyebrow": "Filmabend & Serien",
+        "h1": "Filmabend-Ideen für Paare: Schluss mit endlosem Scrollen",
+        "lead": "Das größte Problem beim Filmabend ist nicht die Auswahl, sondern zu zweit durch hunderte Titel zu zappen, bis es zu spät ist. Matcht zuerst geheim eure Stimmung – danach zeigt euch Agreesy direkt passende Film- und Serien-Tipps.",
+        "cta": "Filmabend-Genre matchen →",
+        "tipsTitle": "Vier Filmabend-Stimmungen, die fast immer zünden",
+        "tips": [
+          "Spannung ohne Albträume: Cleverer Whodunit-Krimi, Heist-Thriller oder Mystery-Miniserie.",
+          "Leicht & unterhaltsam: Moderne Rom-Com, Wohlfühl-Komödie oder scharfsinnige Satire.",
+          "Kino-Gefühl auf dem Sofa: Sci-Fi-Epos, packendes Historiendrama oder bildgewaltiges Abenteuer.",
+          "Echte Geschichten: Kurze Sport-Doku, True-Crime-Serie oder Musik-Biopic."
+        ],
+        "faqs": [
+          {
+            "q": "Wie verhindert Agreesy das ewige Durchscrollen?",
+            "a": "Ihr entscheidet euch zuerst geheim für 1 von 8 Genres. Erst beim gemeinsamen Match seht ihr handverlesene Film- und Serienvorschläge genau für diese Stimmung."
+          },
+          {
+            "q": "Kann man gesehene Filme ausblenden?",
+            "a": "Ja, bereits gesehene Tipps lassen sich direkt auf der Karte abhaken, damit sie in künftigen Runden nicht mehr stören."
+          }
+        ]
+      },
+      "en": {
+        "slug": "movie-night-ideas-couples",
+        "title": "Movie Night Ideas for Couples: Stop Scrolling, Start Watching | Agreesy",
+        "description": "Tired of scrolling streaming menus for hours? Match on your movie vibe privately with your partner and unlock curated film & series picks.",
+        "eyebrow": "Movie & Series Night",
+        "h1": "Movie night ideas for couples without endless menu scrolling",
+        "lead": "Most movie nights stall because scrolling hundreds of thumbnails kills the mood. Match privately on the vibe you both want first — then Agreesy unlocks curated movie and series picks tailored to that exact mood.",
+        "cta": "Match tonight’s movie vibe →",
+        "tipsTitle": "Four reliable movie night vibes for two",
+        "tips": [
+          "Edge-of-your-seat fun: clever whodunit mysteries, heist capers, or tight thriller miniseries.",
+          "Easy & feel-good: sharp romantic comedies, cozy comfort films, or witty ensemble shows.",
+          "Big-screen energy at home: grounded sci-fi, gripping historical drama, or adventure epics.",
+          "Real-world stories: punchy sports docs, investigative series, or music biopics."
+        ],
+        "faqs": [
+          {
+            "q": "How does Agreesy stop endless streaming scrolling?",
+            "a": "Both of you swipe 8 mood/genre cards secretly first. As soon as you match, Agreesy reveals curated 2024–2026 picks for that vibe."
+          },
+          {
+            "q": "Can we skip movies we have already watched?",
+            "a": "Yes, you can mark titles as seen so they stay out of your future recommendations."
+          }
+        ]
+      },
+      "es": {
+        "slug": "ideas-noche-pelicula-pareja",
+        "title": "Ideas de noche de cine en pareja: elige sin hacer scroll infinito | Agreesy",
+        "description": "¿Cansados de buscar película durante horas? Coincidid primero en el género en secreto y desbloquead recomendaciones listas para ver.",
+        "eyebrow": "Cine y series",
+        "h1": "Ideas de noche de película en pareja sin scroll eterno",
+        "lead": "Elegir película suele llevar más tiempo que verla. Votad en secreto el género que os apetece y Agreesy os muestra recomendaciones concretas al instante.",
+        "cta": "Elegir película ahora →",
+        "tipsTitle": "Cuatro estilos que casi siempre funcionan",
+        "tips": [
+          "Intriga inteligente: misterio, robos ingeniosos o miniserie de suspense.",
+          "Ligero y divertido: comedia romántica actual o comedia de ritmo rápido.",
+          "Plan épico de sofá: ciencia ficción cuidada o drama histórico envolvente.",
+          "Historias reales: documentales breves o biopics musicales."
+        ],
+        "faqs": [
+          {
+            "q": "¿Cómo funciona la elección en dos pasos?",
+            "a": "Primero coincidís en el género y luego desbloqueáis títulos concretos listos para ver."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "idees-soiree-film-couple",
+        "title": "Idées de soirée film en couple : fini le défilement infini | Agreesy",
+        "description": "Marre de chercher un film pendant des heures ? Matchez votre humeur en secret à deux et débloquez des titres ciblés.",
+        "eyebrow": "Cinéma & séries",
+        "h1": "Idées de soirée film en couple sans scroller sans fin",
+        "lead": "Le plus dur n’est pas de trouver un bon film, mais d’accorder deux envies différentes sans perdre la soirée. Swipez d’abord votre ambiance en secret, puis découvrez des suggestions ciblées.",
+        "cta": "Trouver notre film →",
+        "tipsTitle": "Quatre ambiances qui fonctionnent presque toujours",
+        "tips": [
+          "Suspense malin : enquête à énigme, film de braquage ou mini-série haletante.",
+          "Léger et feel-good : comédie romantique moderne ou comédie de bande.",
+          "Grand spectacle : science-fiction immersive ou drame historique.",
+          "Histoires vraies : documentaire rythmé ou biopic musical."
+        ],
+        "faqs": [
+          {
+            "q": "Comment éviter de passer la soirée à chercher ?",
+            "a": "Vous validez d’abord un genre en secret sur votre téléphone, puis Agreesy affiche des titres précis."
+          }
+        ]
+      },
+      "it": {
+        "slug": "idee-serata-film-coppia",
+        "title": "Idee per una serata film in coppia: basta scorrere all’infinito | Agreesy",
+        "description": "Stanchi di cercare un film per ore? Trovate prima il genere in segreto e sbloccate subito titoli selezionati.",
+        "eyebrow": "Film & serie",
+        "h1": "Idee per una serata film in coppia senza scorrere all’infinito",
+        "lead": "Spesso si passa più tempo a cercare il titolo che a guardarlo. Scegliete prima in segreto l’atmosfera giusta e Agreesy vi mostra subito film e serie mirati.",
+        "cta": "Trova il film di stasera →",
+        "tipsTitle": "Quattro atmosfere che mettono d’accordo quasi tutti",
+        "tips": [
+          "Tensione intelligente: gialli, heist movie o miniserie thriller.",
+          "Leggero e brillante: commedia romantica moderna o commedia corale.",
+          "Grande schermo sul divano: sci-fi curata o dramma storico.",
+          "Storie vere: documentari brevi o biopic musicali."
+        ],
+        "faqs": [
+          {
+            "q": "Come evita Agreesy lo scrolling infinito?",
+            "a": "Prima si sceglie in segreto il genere preferito da entrambi, poi compaiono solo titoli adatti."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "chore-schedule-template",
+    "deckId": "chores",
+    "gouacheImg": "options_gallery/gouache/chores.webp",
+    "lastmod": "2026-12-11",
+    "locales": {
+      "de": {
+        "slug": "wg-putzplan-vorlage",
+        "title": "WG-Putzplan Vorlage & Aufgaben fair aufteilen ohne Streit | Agreesy",
+        "description": "Haushalt und WG-Aufgaben fair aufteilen: Jeder wählt zuerst Aufgaben, die am wenigsten stören – den Rest verteilt ein neutrales Roulette.",
+        "eyebrow": "Haushalt & WG-Putzplan",
+        "h1": "WG-Putzplan Vorlage: Aufgaben fair aufteilen ohne Diskussion",
+        "lead": "Starre Putzpläne scheitern oft, weil alle die gleichen ungeliebten Aufgaben hassen. Im Fair-Split-Modus von Agreesy schnappt sich jeder zuerst die To-dos, die am wenigsten stören – nur den ungeliebten Rest lost ein neutrales Roulette gerecht aus.",
+        "cta": "Aufgaben jetzt fair aufteilen →",
+        "tipsTitle": "Typische Haushalts-Aufgaben für einen fairen Wochenplan",
+        "tips": [
+          "Küche & Einkauf: Spülmaschine ausräumen, Arbeitsflächen abwischen, Altglas & Müll rausbringen.",
+          "Bad & Böden: Waschbecken & Spiegel, Staubsaugen, Wischen im Flur.",
+          "Wäsche & Ordnung: Bettwäsche wechseln, Handtücher waschen, Paket- & Papierstapel aufräumen."
+        ],
+        "comparison": {
+          "title": "Klassischer Putzplan vs. Fair-Split-Prinzip",
+          "headers": [
+            "Methode",
+            "Wie aufgeteilt wird",
+            "Stimmung im Haushalt"
+          ],
+          "rows": [
+            [
+              "Fester Wochen-Kalender",
+              "Starr nach Zimmer/Woche",
+              "Oft unfair bei unterschiedlicher Toleranz"
+            ],
+            [
+              "Endloses Ausdiskutieren",
+              "Wer zuerst nachgibt, macht mehr",
+              "Frust und Aufschieberitis"
+            ],
+            [
+              "Agreesy Fair-Split",
+              "Freiwillige zuerst, Rest per Roulette",
+              "Jeder bekommt akzeptable Aufgaben"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "Wie funktioniert der Fair-Split-Modus?",
+            "a": "Jede Person wischt geheim durch die Aufgaben: Alles, was man freiwillig übernimmt, wird fair zugeteilt. Aufgaben, die beide ablehnen, verteilt ein neutrales Zufalls-Roulette gleichmäßig."
+          },
+          {
+            "q": "Kann man eigene WG-Aufgaben eintragen?",
+            "a": "Ja, über „Eigene Abstimmung“ lassen sich individuelle Haushaltsaufgaben in Sekunden anlegen."
+          }
+        ]
+      },
+      "en": {
+        "slug": "roommate-chore-chart-template",
+        "title": "Fair Roommate Chore Chart Template – Split Tasks Without Drama | Agreesy",
+        "description": "Split household chores fairly with your partner or roommates: everyone claims tasks they mind least first, and a neutral roulette divides leftovers.",
+        "eyebrow": "Chores & Roommates",
+        "h1": "Fair roommate chore chart: split household tasks without drama",
+        "lead": "Rigid chore charts fail because everyone hates different tasks. In Agreesy’s Fair Split mode, each person privately claims the chores they mind least first — and only the tasks nobody wants get divided evenly by a neutral roulette.",
+        "cta": "Split chores fairly now →",
+        "tipsTitle": "Core tasks to include in a weekly chore split",
+        "tips": [
+          "Kitchen & trash: unloading the dishwasher, wiping counters, taking out trash and recycling.",
+          "Bath & floors: cleaning sinks and mirrors, vacuuming common rooms, mopping the hallway.",
+          "Laundry & resets: washing towels, changing sheets, clearing clutter and cardboard boxes."
+        ],
+        "comparison": {
+          "title": "Static Chore Chart vs. Agreesy Fair Split",
+          "headers": [
+            "Approach",
+            "How tasks get assigned",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Fixed spreadsheet",
+              "Rigid rotation",
+              "Ignores personal preferences"
+            ],
+            [
+              "Debating every weekend",
+              "Whoever gives in does more",
+              "Resentment builds up"
+            ],
+            [
+              "Agreesy Fair Split",
+              "Voluntary claims + neutral roulette",
+              "Fast, balanced, zero drama"
+            ]
+          ]
+        },
+        "faqs": [
+          {
+            "q": "How does Fair Split work?",
+            "a": "Each person swipes privately on what they are willing to take. Tasks nobody claims are split evenly by a neutral tiebreaker."
+          },
+          {
+            "q": "Can we customize the chore list?",
+            "a": "Yes! Use Custom Poll to enter your apartment’s exact chores."
+          }
+        ]
+      },
+      "es": {
+        "slug": "plantilla-tareas-piso-compartido",
+        "title": "Plantilla de tareas del hogar: reparto justo sin discusiones | Agreesy",
+        "description": "Reparte las tareas en pareja o piso compartido sin dramas: cada uno elige primero lo que menos le molesta y una ruleta reparte el resto.",
+        "eyebrow": "Hogar y convivencia",
+        "h1": "Reparto justo de tareas del hogar sin discusiones",
+        "lead": "Los cuadrantes rígidos suelen fallar porque cada persona odia tareas distintas. En el modo Fair-Split de Agreesy cada uno elige en secreto lo que menos le cuesta y el resto se reparte de forma neutral.",
+        "cta": "Repartir tareas ahora →",
+        "tipsTitle": "Tareas básicas para un reparto semanal",
+        "tips": [
+          "Cocina y basura: lavavajillas, encimeras, basura y reciclaje.",
+          "Baño y suelos: lavabo, espejos, aspirar y fregar.",
+          "Ropa y orden: toallas, sábanas y ordenar zonas comunes."
+        ],
+        "faqs": [
+          {
+            "q": "¿Cómo funciona el reparto justo?",
+            "a": "Cada persona acepta en privado las tareas que menos le molestan y el resto se asigna equitativamente."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "modele-planning-menage-coloc",
+        "title": "Planning ménage coloc & couple : répartir les tâches sans conflit | Agreesy",
+        "description": "Répartissez les tâches ménagères équitablement : chacun choisit d’abord ce qui le dérange le moins, une roulette neutre partage le reste.",
+        "eyebrow": "Maison & colocation",
+        "h1": "Planning ménage équitable : répartir les tâches sans prise de tête",
+        "lead": "Les tableaux fixes frustrent parce que chacun déteste des corvées différentes. Avec le mode Fair-Split d’Agreesy, chacun prend d’abord ce qui lui pèse le moins, puis la roulette partage équitablement le reste.",
+        "cta": "Répartir les tâches →",
+        "tipsTitle": "Les tâches clés d’un planning hebdomadaire",
+        "tips": [
+          "Cuisine & poubelles : lave-vaisselle, plan de travail, tri et poubelles.",
+          "Salle de bain & sols : lavabo, miroirs, aspirateur et serpillière.",
+          "Linge & rangement : serviettes, draps et cartons."
+        ],
+        "faqs": [
+          {
+            "q": "Comment fonctionne le mode Fair-Split ?",
+            "a": "Chacun swipe en privé les tâches acceptables, et le reste est réparti de façon neutre."
+          }
+        ]
+      },
+      "it": {
+        "slug": "modello-turni-pulizie-casa",
+        "title": "Turni pulizie casa & coinquilini: dividere i compiti senza litigi | Agreesy",
+        "description": "Dividi le faccende domestiche in modo equo: ognuno sceglie prima ciò che gli pesa meno e una roulette neutrale divide il resto.",
+        "eyebrow": "Casa & coinquilini",
+        "h1": "Turni pulizie equi: dividere i compiti senza discussioni",
+        "lead": "Le tabelle rigide spesso falliscono perché ognuno odia faccende diverse. Nella modalità Fair-Split di Agreesy ognuno sceglie in segreto ciò che gli pesa meno e il resto viene diviso in modo neutrale.",
+        "cta": "Dividi i compiti ora →",
+        "tipsTitle": "Compiti principali per una settimana equilibrata",
+        "tips": [
+          "Cucina e rifiuti: lavastoviglie, piani cucina, raccolta differenziata.",
+          "Bagno e pavimenti: lavandino, specchi, aspirapolvere e lavaggio pavimenti.",
+          "Bucato e ordine: asciugamani, lenzuola e riordino zone comuni."
+        ],
+        "faqs": [
+          {
+            "q": "Come funziona Fair-Split?",
+            "a": "Ognuno accetta in privato i compiti che preferisce e il resto viene suddiviso equamente."
+          }
+        ]
+      }
+    }
   }
 ]
