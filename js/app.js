@@ -5245,6 +5245,16 @@ function renderHomeOnboardingAndInfo(lang) {
             <ul class="space-y-2.5">${whyList}</ul>
         </article>
         <article class="rounded-[22px] p-4 surface text-left">
+            <h2 class="font-editorial text-[18px] font-bold text-primary-role leading-snug mb-1.5">${info.videoTitle}</h2>
+            <p class="text-[12.5px] text-secondary-role leading-relaxed mb-3">${info.videoSub}</p>
+            <div class="w-full flex flex-col items-center">
+                <video controls preload="metadata" playsinline poster="social/reels/26_notebook_dinner_poster.jpg" class="w-full max-w-[260px] rounded-[16px] shadow-md bg-black aspect-[9/16]">
+                    <source src="social/reels/26_notebook_dinner_en.mp4" type="video/mp4">
+                </video>
+                ${info.videoNote ? `<p class="text-[11px] text-muted-role mt-2 text-center">${info.videoNote}</p>` : ''}
+            </div>
+        </article>
+        <article class="rounded-[22px] p-4 surface text-left">
             <h2 class="font-editorial text-[18px] font-bold text-primary-role leading-snug mb-2.5">${info.whoTitle}</h2>
             <ul class="space-y-2.5">${whoList}</ul>
         </article>
