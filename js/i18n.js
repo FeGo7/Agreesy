@@ -15,7 +15,7 @@ const I18N = {
     de: {
         badge: "Kostenlos · Kein Login · Direkt im Browser",
         heroTitle: "Schluss mit <span class=\"text-[#E05A3A] italic\">„Mir egal, such du aus“</span>",
-        heroSub: "Karten wischen für Essen, Filmabend & Alltag: Beide wählen geheim auf dem eigenen Handy — nur euer gemeinsames Match gewinnt.",
+        heroSub: "Karten wischen für Essen, Filmabend & Alltag. Beide wählen geheim auf dem eigenen Handy, am Ende zählt nur euer Match.",
         p2Badge: "Einladung aktiv",
         p2Title: "Dein Gegenüber hat bereits gewählt",
         p2Sub: "Starte die Runde und finde heraus, wo ihr übereinstimmt",
@@ -382,7 +382,7 @@ const I18N = {
     en: {
         badge: "Free · No Login · Browser Web App",
         heroTitle: "End the <span class=\"text-[#E05A3A] italic\">“I don’t care, you pick”</span> loop",
-        heroSub: "Swipe cards for dinner, movie night & daily plans: both pick secretly on your own phones — only what you both like matches.",
+        heroSub: "Swipe cards for dinner, movie night & daily plans. Both pick secretly on your own phones, and only your match wins.",
         p2Badge: "Invite active",
         p2Title: "Your partner has already chosen",
         p2Sub: "Start the round to see where your picks overlap",
@@ -1859,20 +1859,20 @@ const HOME_INFO_I18N = {
         tileStart: "Starten →",
         divider: "Wofür wir da sind & warum es funktioniert",
         whyTitle: "Warum Agreesy besser funktioniert als Diskussionen oder Glücksräder",
-        whyLead: "Schluss mit „Mir egal, such du aus“: Im Alltag scheitern Entscheidungen selten an fehlenden Ideen — sondern an der Angst, einen Vorschlag zu machen, der sofort abgelehnt wird.",
+        whyLead: "Schluss mit „Mir egal, such du aus“: Im Alltag scheitern Entscheidungen selten an fehlenden Ideen, sondern daran, dass niemand gern einen Vorschlag macht, der direkt abgelehnt wird.",
         videoTitle: "In einer Minute erklärt: So funktioniert Agreesy",
         videoSub: "Sieh dir im kurzen Erklärvideo an, wie ihr vom ewigen „Such du aus“ zum schnellen Match kommt.",
         videoNote: "Hinweis: Das Erklärvideo ist aktuell auf Englisch.",
         whyItems: [
             ["🔒", "Geheimes Wischen statt Rechtfertigen:", "Niemand sieht, was du wegwischst. Erst wenn ihr euch beide einig seid, erscheint das Match."],
             ["⚖️", "Fairer als ein Glücksrad:", "Ein Zufallsrad landet oft auf etwas, das einer von euch gar nicht will. Bei uns gewinnen nur echte Überschneidungen."],
-            ["⚡", "Kein Konto, kein App-Download:", "Funktioniert sofort auf Smartphone & Desktop — Link im Chat teilen und loslegen."],
+            ["⚡", "Kein Konto, kein App-Download:", "Funktioniert sofort auf Smartphone & Desktop: Link im Chat teilen und loslegen."],
             ["🛡️", "100 % privat:", "Deine Auswahl steckt direkt im geteilten Link und wird nicht als Nutzerprofil gespeichert."]
         ],
         whoTitle: "Für wen & welche Situationen ist Agreesy gedacht?",
         whoItems: [
             ["💑", "Paare:", "Abendessen, Filmabend, Date-Ideen oder entspannte Wochenendpläne ohne endloses Hin und Her."],
-            ["🏡", "WGs & Familien:", "Im Fair-Split-Modus wählt jeder zuerst Aufgaben, die wenig stören — den Rest teilt ein neutrales Roulette auf."],
+            ["🏡", "WGs & Familien:", "Im Fair-Split-Modus wählt jeder zuerst Aufgaben, die wenig stören. Den Rest teilt ein neutrales Roulette auf."],
             ["🎉", "Freundesgruppen (3–6 Personen):", "Gemeinsame Geschenke, Wichteln, Spieleabende oder Silvesterpläne per Gruppen-Link abstimmen."]
         ],
         faqTitle: "Häufige Fragen",
@@ -1894,20 +1894,20 @@ const HOME_INFO_I18N = {
         tileStart: "Start →",
         divider: "How it works & why it helps",
         whyTitle: "Why Agreesy beats endless debates and random wheels",
-        whyLead: "End the “I don’t care, you pick” loop: daily decisions rarely stall from a lack of options — they stall because nobody wants to pitch the first idea and watch it get rejected.",
+        whyLead: "End the “I don’t care, you pick” loop: daily decisions rarely stall from a lack of options. Usually nobody wants to pitch the first idea and watch it get rejected.",
         videoTitle: "See how Agreesy works in one minute",
         videoSub: "Watch how two people go from endless debating to a quick, stress-free match.",
         videoNote: "",
         whyItems: [
             ["🔒", "Private swiping, zero awkwardness:", "Nobody sees what you skip. Only shared likes are revealed at the end."],
             ["⚖️", "Fairer than a wheel spinner:", "A random wheel often picks something one person hates. Here, only mutual favorites can win."],
-            ["⚡", "No account, no download:", "Works right in your phone or desktop browser — just share one link in your chat."],
+            ["⚡", "No account, no download:", "Works right in your phone or desktop browser: just share one link in your chat."],
             ["🛡️", "Privacy-first:", "Your picks live inside the shareable link rather than in a user database."]
         ],
         whoTitle: "Who uses Agreesy?",
         whoItems: [
             ["💑", "Couples:", "Settle dinner, movie night, date ideas, and weekend plans without going back and forth for hours."],
-            ["🏡", "Roommates & families:", "Use Fair Split to claim chores you mind least first — neutral roulette splits the leftovers."],
+            ["🏡", "Roommates & families:", "Use Fair Split to claim chores you mind least first, and a neutral roulette splits the leftovers."],
             ["🎉", "Friend groups (3–6 players):", "Vote secretly on group gifts, Secret Santa, board game nights, or holiday plans via one link."]
         ],
         faqTitle: "Frequently asked questions",

@@ -3783,6 +3783,8 @@ function initPwaInstall() {
 
 function checkAndShowPwaBanner() {
     if (isRunningStandalone()) return;
+    const hasPlayed = !!localStorage.getItem(DECISION_HISTORY_KEY) || localStorage.getItem('agreesy_played_once') === '1';
+    if (!hasPlayed) return;
     const homeEl = document.getElementById('screen-home');
     if (!homeEl || homeEl.classList.contains('hidden')) return;
     if (isAnyModalOpen()) return;
@@ -5226,11 +5228,11 @@ function renderHomeOnboardingAndInfo(lang) {
     box.dataset.lang = lang;
 
     const whyList = info.whyItems
-        .map(([ic, title, body]) => `<li class="flex gap-2.5 items-start text-[12.5px] text-secondary-role"><span class="w-6 h-6 rounded-lg bg-[#2D6A4F]/10 text-[#2D6A4F] flex items-center justify-center text-[13px] shrink-0 mt-0.5">${ic}</span><span><strong class="text-primary-role">${title}</strong> ${body}</span></li>`)
+        .map(([, title, body], idx) => `<li class="flex gap-2.5 items-start text-[12.5px] text-secondary-role"><span class="w-5 h-5 rounded-full bg-[#2D6A4F]/10 text-[#2D6A4F] font-bold flex items-center justify-center text-[11px] shrink-0 mt-0.5">${idx + 1}</span><span><strong class="text-primary-role">${title}</strong> ${body}</span></li>`)
         .join('');
 
     const whoList = info.whoItems
-        .map(([ic, title, body]) => `<li class="flex gap-2.5 items-start text-[12.5px] text-secondary-role"><span class="w-6 h-6 rounded-lg bg-[#2D6A4F]/10 text-[#2D6A4F] flex items-center justify-center text-[13px] shrink-0 mt-0.5">${ic}</span><span><strong class="text-primary-role">${title}</strong> ${body}</span></li>`)
+        .map(([, title, body]) => `<li class="flex gap-2.5 items-start text-[12.5px] text-secondary-role"><span class="w-5 h-5 rounded-full bg-[#E05A3A]/10 text-[#B83B1D] dark:text-[#F48265] font-bold flex items-center justify-center text-[11px] shrink-0 mt-0.5">→</span><span><strong class="text-primary-role">${title}</strong> ${body}</span></li>`)
         .join('');
 
     const faqList = info.faqs
