@@ -1,12 +1,12 @@
 /**************************************************************
- * Agreesy – Stage 2 Contemporary Movie & Series Engine (2024–2026)
+ * Agreesy – Stage 2 Contemporary Movie & Series Engine (2025–2027)
  * Automatically verified & updated via GitHub Actions.
- * Last updated: 2026-12
+ * Last updated: 2027-01
  **************************************************************/
 
 const MEDIA_PICKS_META = {
-    "lastUpdated": "2026-12",
-    "releaseWindow": "2024–2026"
+    "lastUpdated": "2027-01",
+    "releaseWindow": "2025–2027"
 };
 
 const MEDIA_STAGE2_PICKS = {
@@ -1108,11 +1108,11 @@ const MEDIA_STAGE2_PICKS = {
                 "vibe": "Echtzeit-Drama · 15 Stunden Schicht in der Notaufnahme – jede Folge 1 Stunde"
             },
             {
-                "id": "s4_8",
-                "title": "Mr. & Mrs. Smith",
-                "year": "2024",
-                "emoji": "💼",
-                "vibe": "Prime-Highlight · Donald Glover & Maya Erskine als frisch verheiratete Spione"
+                "id": "s4_auto",
+                "title": "The Trauma Code: Heroes on Call",
+                "year": "2025",
+                "emoji": "👑",
+                "vibe": "IMDb/TVMaze 8 · Hochbewertetes Drama-Highlight (2025)"
             }
         ],
         "5": [
